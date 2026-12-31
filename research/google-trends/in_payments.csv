@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,QR code payment,2,2,true,false
+2024-12-01,UPI payment,19,19,true,false
+2024-12-01,digital payment,10,10,true,false
+2024-12-01,cashless payment,0,<1,true,false
+2024-12-01,payment QR code,2,2,true,false
+2024-12-08,QR code payment,2,2,true,false
+2024-12-08,UPI payment,20,20,true,false
+2024-12-08,digital payment,8,8,true,false
+2024-12-08,cashless payment,0,0,false,false
+2024-12-08,payment QR code,2,2,true,false
+2024-12-15,QR code payment,2,2,true,false
+2024-12-15,UPI payment,18,18,true,false
+2024-12-15,digital payment,5,5,true,false
+2024-12-15,cashless payment,0,0,false,false
+2024-12-15,payment QR code,2,2,true,false
+2024-12-22,QR code payment,2,2,true,false
+2024-12-22,UPI payment,18,18,true,false
+2024-12-22,digital payment,5,5,true,false
+2024-12-22,cashless payment,0,<1,true,false
+2024-12-22,payment QR code,2,2,true,false
+2024-12-29,QR code payment,2,2,true,false
+2024-12-29,UPI payment,20,20,true,false
+2024-12-29,digital payment,5,5,true,false
+2024-12-29,cashless payment,0,0,false,false
+2024-12-29,payment QR code,2,2,true,false
+2025-01-05,QR code payment,2,2,true,false
+2025-01-05,UPI payment,21,21,true,false
+2025-01-05,digital payment,6,6,true,false
+2025-01-05,cashless payment,0,0,false,false
+2025-01-05,payment QR code,2,2,true,false
+2025-01-12,QR code payment,2,2,true,false
+2025-01-12,UPI payment,19,19,true,false
+2025-01-12,digital payment,6,6,true,false
+2025-01-12,cashless payment,0,<1,true,false
+2025-01-12,payment QR code,2,2,true,false
+2025-01-19,QR code payment,2,2,true,false
+2025-01-19,UPI payment,17,17,true,false
+2025-01-19,digital payment,6,6,true,false
+2025-01-19,cashless payment,0,0,false,false
+2025-01-19,payment QR code,2,2,true,false
+2025-01-26,QR code payment,2,2,true,false
+2025-01-26,UPI payment,18,18,true,false
+2025-01-26,digital payment,6,6,true,false
+2025-01-26,cashless payment,0,0,false,false
+2025-01-26,payment QR code,2,2,true,false
+2025-02-02,QR code payment,2,2,true,false
+2025-02-02,UPI payment,19,19,true,false
+2025-02-02,digital payment,6,6,true,false
+2025-02-02,cashless payment,0,<1,true,false
+2025-02-02,payment QR code,2,2,true,false
+2025-02-09,QR code payment,2,2,true,false
+2025-02-09,UPI payment,17,17,true,false
+2025-02-09,digital payment,6,6,true,false
+2025-02-09,cashless payment,0,0,false,false
+2025-02-09,payment QR code,2,2,true,false
+2025-02-16,QR code payment,2,2,true,false
+2025-02-16,UPI payment,17,17,true,false
+2025-02-16,digital payment,6,6,true,false
+2025-02-16,cashless payment,0,0,false,false
+2025-02-16,payment QR code,2,2,true,false
+2025-02-23,QR code payment,2,2,true,false
+2025-02-23,UPI payment,16,16,true,false
+2025-02-23,digital payment,6,6,true,false
+2025-02-23,cashless payment,0,<1,true,false
+2025-02-23,payment QR code,2,2,true,false
+2025-03-02,QR code payment,2,2,true,false
+2025-03-02,UPI payment,18,18,true,false
+2025-03-02,digital payment,6,6,true,false
+2025-03-02,cashless payment,0,0,false,false
+2025-03-02,payment QR code,3,3,true,false
+2025-03-09,QR code payment,2,2,true,false
+2025-03-09,UPI payment,19,19,true,false
+2025-03-09,digital payment,6,6,true,false
+2025-03-09,cashless payment,0,0,false,false
+2025-03-09,payment QR code,1,1,true,false
+2025-03-16,QR code payment,2,2,true,false
+2025-03-16,UPI payment,18,18,true,false
+2025-03-16,digital payment,8,8,true,false
+2025-03-16,cashless payment,0,<1,true,false
+2025-03-16,payment QR code,2,2,true,false
+2025-03-23,QR code payment,2,2,true,false
+2025-03-23,UPI payment,19,19,true,false
+2025-03-23,digital payment,5,5,true,false
+2025-03-23,cashless payment,0,<1,true,false
+2025-03-23,payment QR code,2,2,true,false
+2025-03-30,QR code payment,2,2,true,false
+2025-03-30,UPI payment,23,23,true,false
+2025-03-30,digital payment,6,6,true,false
+2025-03-30,cashless payment,0,0,false,false
+2025-03-30,payment QR code,2,2,true,false
+2025-04-06,QR code payment,2,2,true,false
+2025-04-06,UPI payment,23,23,true,false
+2025-04-06,digital payment,5,5,true,false
+2025-04-06,cashless payment,0,0,false,false
+2025-04-06,payment QR code,2,2,true,false
+2025-04-13,QR code payment,2,2,true,false
+2025-04-13,UPI payment,26,26,true,false
+2025-04-13,digital payment,6,6,true,false
+2025-04-13,cashless payment,0,0,false,false
+2025-04-13,payment QR code,2,2,true,false
+2025-04-20,QR code payment,2,2,true,false
+2025-04-20,UPI payment,17,17,true,false
+2025-04-20,digital payment,5,5,true,false
+2025-04-20,cashless payment,0,0,false,false
+2025-04-20,payment QR code,2,2,true,false
+2025-04-27,QR code payment,2,2,true,false
+2025-04-27,UPI payment,18,18,true,false
+2025-04-27,digital payment,4,4,true,false
+2025-04-27,cashless payment,0,0,false,false
+2025-04-27,payment QR code,2,2,true,false
+2025-05-04,QR code payment,2,2,true,false
+2025-05-04,UPI payment,17,17,true,false
+2025-05-04,digital payment,5,5,true,false
+2025-05-04,cashless payment,0,0,false,false
+2025-05-04,payment QR code,2,2,true,false
+2025-05-11,QR code payment,2,2,true,false
+2025-05-11,UPI payment,17,17,true,false
+2025-05-11,digital payment,5,5,true,false
+2025-05-11,cashless payment,0,0,false,false
+2025-05-11,payment QR code,2,2,true,false
+2025-05-18,QR code payment,2,2,true,false
+2025-05-18,UPI payment,16,16,true,false
+2025-05-18,digital payment,5,5,true,false
+2025-05-18,cashless payment,0,0,false,false
+2025-05-18,payment QR code,2,2,true,false
+2025-05-25,QR code payment,2,2,true,false
+2025-05-25,UPI payment,17,17,true,false
+2025-05-25,digital payment,5,5,true,false
+2025-05-25,cashless payment,0,0,false,false
+2025-05-25,payment QR code,2,2,true,false
+2025-06-01,QR code payment,2,2,true,false
+2025-06-01,UPI payment,18,18,true,false
+2025-06-01,digital payment,5,5,true,false
+2025-06-01,cashless payment,0,0,false,false
+2025-06-01,payment QR code,2,2,true,false
+2025-06-08,QR code payment,2,2,true,false
+2025-06-08,UPI payment,19,19,true,false
+2025-06-08,digital payment,7,7,true,false
+2025-06-08,cashless payment,0,0,false,false
+2025-06-08,payment QR code,2,2,true,false
+2025-06-15,QR code payment,2,2,true,false
+2025-06-15,UPI payment,17,17,true,false
+2025-06-15,digital payment,6,6,true,false
+2025-06-15,cashless payment,0,<1,true,false
+2025-06-15,payment QR code,2,2,true,false
+2025-06-22,QR code payment,2,2,true,false
+2025-06-22,UPI payment,17,17,true,false
+2025-06-22,digital payment,6,6,true,false
+2025-06-22,cashless payment,0,<1,true,false
+2025-06-22,payment QR code,2,2,true,false
+2025-06-29,QR code payment,2,2,true,false
+2025-06-29,UPI payment,19,19,true,false
+2025-06-29,digital payment,5,5,true,false
+2025-06-29,cashless payment,0,0,false,false
+2025-06-29,payment QR code,2,2,true,false
+2025-07-06,QR code payment,2,2,true,false
+2025-07-06,UPI payment,19,19,true,false
+2025-07-06,digital payment,5,5,true,false
+2025-07-06,cashless payment,0,0,false,false
+2025-07-06,payment QR code,2,2,true,false
+2025-07-13,QR code payment,2,2,true,false
+2025-07-13,UPI payment,20,20,true,false
+2025-07-13,digital payment,6,6,true,false
+2025-07-13,cashless payment,0,0,false,false
+2025-07-13,payment QR code,2,2,true,false
+2025-07-20,QR code payment,3,3,true,false
+2025-07-20,UPI payment,21,21,true,false
+2025-07-20,digital payment,5,5,true,false
+2025-07-20,cashless payment,0,0,false,false
+2025-07-20,payment QR code,3,3,true,false
+2025-07-27,QR code payment,2,2,true,false
+2025-07-27,UPI payment,28,28,true,false
+2025-07-27,digital payment,6,6,true,false
+2025-07-27,cashless payment,0,0,false,false
+2025-07-27,payment QR code,2,2,true,false
+2025-08-03,QR code payment,2,2,true,false
+2025-08-03,UPI payment,24,24,true,false
+2025-08-03,digital payment,6,6,true,false
+2025-08-03,cashless payment,0,0,false,false
+2025-08-03,payment QR code,2,2,true,false
+2025-08-10,QR code payment,2,2,true,false
+2025-08-10,UPI payment,21,21,true,false
+2025-08-10,digital payment,5,5,true,false
+2025-08-10,cashless payment,0,0,false,false
+2025-08-10,payment QR code,2,2,true,false
+2025-08-17,QR code payment,2,2,true,false
+2025-08-17,UPI payment,21,21,true,false
+2025-08-17,digital payment,6,6,true,false
+2025-08-17,cashless payment,0,0,false,false
+2025-08-17,payment QR code,2,2,true,false
+2025-08-24,QR code payment,2,2,true,false
+2025-08-24,UPI payment,18,18,true,false
+2025-08-24,digital payment,5,5,true,false
+2025-08-24,cashless payment,0,0,false,false
+2025-08-24,payment QR code,2,2,true,false
+2025-08-31,QR code payment,2,2,true,false
+2025-08-31,UPI payment,22,22,true,false
+2025-08-31,digital payment,6,6,true,false
+2025-08-31,cashless payment,0,0,false,false
+2025-08-31,payment QR code,2,2,true,false
+2025-09-07,QR code payment,2,2,true,false
+2025-09-07,UPI payment,20,20,true,false
+2025-09-07,digital payment,5,5,true,false
+2025-09-07,cashless payment,0,<1,true,false
+2025-09-07,payment QR code,2,2,true,false
+2025-09-14,QR code payment,2,2,true,false
+2025-09-14,UPI payment,20,20,true,false
+2025-09-14,digital payment,5,5,true,false
+2025-09-14,cashless payment,0,<1,true,false
+2025-09-14,payment QR code,2,2,true,false
+2025-09-21,QR code payment,2,2,true,false
+2025-09-21,UPI payment,20,20,true,false
+2025-09-21,digital payment,6,6,true,false
+2025-09-21,cashless payment,0,0,false,false
+2025-09-21,payment QR code,2,2,true,false
+2025-09-28,QR code payment,2,2,true,false
+2025-09-28,UPI payment,20,20,true,false
+2025-09-28,digital payment,6,6,true,false
+2025-09-28,cashless payment,0,0,false,false
+2025-09-28,payment QR code,2,2,true,false
+2025-10-05,QR code payment,3,3,true,false
+2025-10-05,UPI payment,25,25,true,false
+2025-10-05,digital payment,6,6,true,false
+2025-10-05,cashless payment,0,<1,true,false
+2025-10-05,payment QR code,3,3,true,false
+2025-10-12,QR code payment,2,2,true,false
+2025-10-12,UPI payment,22,22,true,false
+2025-10-12,digital payment,7,7,true,false
+2025-10-12,cashless payment,0,0,false,false
+2025-10-12,payment QR code,2,2,true,false
+2025-10-19,QR code payment,2,2,true,false
+2025-10-19,UPI payment,19,19,true,false
+2025-10-19,digital payment,5,5,true,false
+2025-10-19,cashless payment,0,0,false,false
+2025-10-19,payment QR code,2,2,true,false
+2025-10-26,QR code payment,2,2,true,false
+2025-10-26,UPI payment,22,22,true,false
+2025-10-26,digital payment,9,9,true,false
+2025-10-26,cashless payment,0,<1,true,false
+2025-10-26,payment QR code,2,2,true,false
+2025-11-02,QR code payment,3,3,true,false
+2025-11-02,UPI payment,25,25,true,false
+2025-11-02,digital payment,9,9,true,false
+2025-11-02,cashless payment,1,1,true,false
+2025-11-02,payment QR code,3,3,true,false
+2025-11-09,QR code payment,3,3,true,false
+2025-11-09,UPI payment,22,22,true,false
+2025-11-09,digital payment,9,9,true,false
+2025-11-09,cashless payment,0,0,false,false
+2025-11-09,payment QR code,3,3,true,false
+2025-11-16,QR code payment,2,2,true,false
+2025-11-16,UPI payment,22,22,true,false
+2025-11-16,digital payment,9,9,true,false
+2025-11-16,cashless payment,0,<1,true,false
+2025-11-16,payment QR code,2,2,true,false
+2025-11-23,QR code payment,3,3,true,false
+2025-11-23,UPI payment,24,24,true,false
+2025-11-23,digital payment,10,10,true,false
+2025-11-23,cashless payment,1,1,true,false
+2025-11-23,payment QR code,3,3,true,false
+2025-11-30,QR code payment,3,3,true,false
+2025-11-30,UPI payment,24,24,true,false
+2025-11-30,digital payment,12,12,true,false
+2025-11-30,cashless payment,0,<1,true,false
+2025-11-30,payment QR code,3,3,true,false
+2025-12-07,QR code payment,3,3,true,false
+2025-12-07,UPI payment,24,24,true,false
+2025-12-07,digital payment,12,12,true,false
+2025-12-07,cashless payment,0,<1,true,false
+2025-12-07,payment QR code,3,3,true,false
+2025-12-14,QR code payment,3,3,true,false
+2025-12-14,UPI payment,22,22,true,false
+2025-12-14,digital payment,12,12,true,false
+2025-12-14,cashless payment,1,1,true,false
+2025-12-14,payment QR code,3,3,true,false
+2025-12-21,QR code payment,2,2,true,false
+2025-12-21,UPI payment,23,23,true,false
+2025-12-21,digital payment,10,10,true,false
+2025-12-21,cashless payment,0,<1,true,false
+2025-12-21,payment QR code,3,3,true,false
+2025-12-28,QR code payment,3,3,true,false
+2025-12-28,UPI payment,27,27,true,false
+2025-12-28,digital payment,10,10,true,false
+2025-12-28,cashless payment,0,<1,true,false
+2025-12-28,payment QR code,3,3,true,false
+2026-01-04,QR code payment,3,3,true,false
+2026-01-04,UPI payment,26,26,true,false
+2026-01-04,digital payment,10,10,true,false
+2026-01-04,cashless payment,1,1,true,false
+2026-01-04,payment QR code,3,3,true,false
+2026-01-11,QR code payment,3,3,true,false
+2026-01-11,UPI payment,22,22,true,false
+2026-01-11,digital payment,9,9,true,false
+2026-01-11,cashless payment,0,<1,true,false
+2026-01-11,payment QR code,3,3,true,false
+2026-01-18,QR code payment,3,3,true,false
+2026-01-18,UPI payment,20,20,true,false
+2026-01-18,digital payment,10,10,true,false
+2026-01-18,cashless payment,1,1,true,false
+2026-01-18,payment QR code,3,3,true,false
+2026-01-25,QR code payment,3,3,true,false
+2026-01-25,UPI payment,22,22,true,false
+2026-01-25,digital payment,11,11,true,false
+2026-01-25,cashless payment,0,<1,true,false
+2026-01-25,payment QR code,3,3,true,false
+2026-02-01,QR code payment,3,3,true,false
+2026-02-01,UPI payment,23,23,true,false
+2026-02-01,digital payment,10,10,true,false
+2026-02-01,cashless payment,0,<1,true,false
+2026-02-01,payment QR code,3,3,true,false
+2026-02-08,QR code payment,3,3,true,false
+2026-02-08,UPI payment,23,23,true,false
+2026-02-08,digital payment,10,10,true,false
+2026-02-08,cashless payment,0,<1,true,false
+2026-02-08,payment QR code,3,3,true,false
+2026-02-15,QR code payment,3,3,true,false
+2026-02-15,UPI payment,22,22,true,false
+2026-02-15,digital payment,9,9,true,false
+2026-02-15,cashless payment,1,1,true,false
+2026-02-15,payment QR code,3,3,true,false
+2026-02-22,QR code payment,3,3,true,false
+2026-02-22,UPI payment,23,23,true,false
+2026-02-22,digital payment,10,10,true,false
+2026-02-22,cashless payment,0,<1,true,false
+2026-02-22,payment QR code,3,3,true,false
+2026-03-01,QR code payment,2,2,true,false
+2026-03-01,UPI payment,25,25,true,false
+2026-03-01,digital payment,9,9,true,false
+2026-03-01,cashless payment,0,<1,true,false
+2026-03-01,payment QR code,3,3,true,false
+2026-03-08,QR code payment,3,3,true,false
+2026-03-08,UPI payment,26,26,true,false
+2026-03-08,digital payment,9,9,true,false
+2026-03-08,cashless payment,0,<1,true,false
+2026-03-08,payment QR code,3,3,true,false
+2026-03-15,QR code payment,3,3,true,false
+2026-03-15,UPI payment,24,24,true,false
+2026-03-15,digital payment,9,9,true,false
+2026-03-15,cashless payment,1,1,true,false
+2026-03-15,payment QR code,3,3,true,false
+2026-03-22,QR code payment,3,3,true,false
+2026-03-22,UPI payment,22,22,true,false
+2026-03-22,digital payment,7,7,true,false
+2026-03-22,cashless payment,0,<1,true,false
+2026-03-22,payment QR code,3,3,true,false
+2026-03-29,QR code payment,3,3,true,false
+2026-03-29,UPI payment,29,29,true,false
+2026-03-29,digital payment,9,9,true,false
+2026-03-29,cashless payment,0,<1,true,false
+2026-03-29,payment QR code,3,3,true,false
+2026-04-05,QR code payment,3,3,true,false
+2026-04-05,UPI payment,24,24,true,false
+2026-04-05,digital payment,9,9,true,false
+2026-04-05,cashless payment,0,0,false,false
+2026-04-05,payment QR code,3,3,true,false
+2026-04-12,QR code payment,3,3,true,false
+2026-04-12,UPI payment,23,23,true,false
+2026-04-12,digital payment,7,7,true,false
+2026-04-12,cashless payment,0,<1,true,false
+2026-04-12,payment QR code,3,3,true,false
+2026-04-19,QR code payment,2,2,true,false
+2026-04-19,UPI payment,21,21,true,false
+2026-04-19,digital payment,7,7,true,false
+2026-04-19,cashless payment,0,<1,true,false
+2026-04-19,payment QR code,2,2,true,false
+2026-04-26,QR code payment,3,3,true,false
+2026-04-26,UPI payment,21,21,true,false
+2026-04-26,digital payment,7,7,true,false
+2026-04-26,cashless payment,1,1,true,false
+2026-04-26,payment QR code,3,3,true,false
+2026-05-03,QR code payment,2,2,true,false
+2026-05-03,UPI payment,21,21,true,false
+2026-05-03,digital payment,7,7,true,false
+2026-05-03,cashless payment,0,<1,true,false
+2026-05-03,payment QR code,2,2,true,false
+2026-05-10,QR code payment,3,3,true,false
+2026-05-10,UPI payment,22,22,true,false
+2026-05-10,digital payment,7,7,true,false
+2026-05-10,cashless payment,1,1,true,false
+2026-05-10,payment QR code,3,3,true,false
+2026-05-17,QR code payment,2,2,true,false
+2026-05-17,UPI payment,21,21,true,false
+2026-05-17,digital payment,6,6,true,false
+2026-05-17,cashless payment,0,<1,true,false
+2026-05-17,payment QR code,3,3,true,false
+2026-05-24,QR code payment,2,2,true,false
+2026-05-24,UPI payment,22,22,true,false
+2026-05-24,digital payment,7,7,true,false
+2026-05-24,cashless payment,0,<1,true,false
+2026-05-24,payment QR code,2,2,true,false
+2026-05-31,QR code payment,3,3,true,false
+2026-05-31,UPI payment,24,24,true,false
+2026-05-31,digital payment,8,8,true,false
+2026-05-31,cashless payment,0,<1,true,false
+2026-05-31,payment QR code,3,3,true,false
+2026-06-07,QR code payment,3,3,true,false
+2026-06-07,UPI payment,23,23,true,false
+2026-06-07,digital payment,8,8,true,false
+2026-06-07,cashless payment,0,<1,true,false
+2026-06-07,payment QR code,3,3,true,false
+2026-06-14,QR code payment,3,3,true,false
+2026-06-14,UPI payment,22,22,true,false
+2026-06-14,digital payment,7,7,true,false
+2026-06-14,cashless payment,0,0,false,false
+2026-06-14,payment QR code,3,3,true,false
+2026-06-21,QR code payment,3,3,true,false
+2026-06-21,UPI payment,22,22,true,false
+2026-06-21,digital payment,6,6,true,false
+2026-06-21,cashless payment,0,<1,true,false
+2026-06-21,payment QR code,3,3,true,false
+2026-06-28,QR code payment,3,3,true,false
+2026-06-28,UPI payment,26,26,true,false
+2026-06-28,digital payment,9,9,true,false
+2026-06-28,cashless payment,1,1,true,false
+2026-06-28,payment QR code,3,3,true,false
+2026-07-05,QR code payment,3,3,true,false
+2026-07-05,UPI payment,25,25,true,false
+2026-07-05,digital payment,8,8,true,false
+2026-07-05,cashless payment,0,<1,true,false
+2026-07-05,payment QR code,4,4,true,false
+2026-07-12,QR code payment,3,3,true,false
+2026-07-12,UPI payment,27,27,true,false
+2026-07-12,digital payment,5,5,true,false
+2026-07-12,cashless payment,0,<1,true,false
+2026-07-12,payment QR code,3,3,true,false
+2026-07-19,QR code payment,3,3,true,false
+2026-07-19,UPI payment,22,22,true,false
+2026-07-19,digital payment,6,6,true,false
+2026-07-19,cashless payment,0,<1,true,false
+2026-07-19,payment QR code,3,3,true,false
+2026-07-26,QR code payment,3,3,true,false
+2026-07-26,UPI payment,26,26,true,false
+2026-07-26,digital payment,6,6,true,false
+2026-07-26,cashless payment,0,<1,true,false
+2026-07-26,payment QR code,3,3,true,false
+2026-08-02,QR code payment,3,3,true,false
+2026-08-02,UPI payment,35,35,true,false
+2026-08-02,digital payment,6,6,true,false
+2026-08-02,cashless payment,0,0,false,false
+2026-08-02,payment QR code,3,3,true,false
+2026-08-09,QR code payment,3,3,true,false
+2026-08-09,UPI payment,33,33,true,false
+2026-08-09,digital payment,7,7,true,false
+2026-08-09,cashless payment,0,<1,true,false
+2026-08-09,payment QR code,3,3,true,false
+2026-08-16,QR code payment,3,3,true,false
+2026-08-16,UPI payment,28,28,true,false
+2026-08-16,digital payment,6,6,true,false
+2026-08-16,cashless payment,0,<1,true,false
+2026-08-16,payment QR code,3,3,true,false
+2026-08-23,QR code payment,3,3,true,false
+2026-08-23,UPI payment,28,28,true,false
+2026-08-23,digital payment,7,7,true,false
+2026-08-23,cashless payment,0,<1,true,false
+2026-08-23,payment QR code,3,3,true,false
+2026-08-30,QR code payment,4,4,true,false
+2026-08-30,UPI payment,31,31,true,false
+2026-08-30,digital payment,9,9,true,false
+2026-08-30,cashless payment,0,<1,true,false
+2026-08-30,payment QR code,4,4,true,false
+2026-09-06,QR code payment,3,3,true,false
+2026-09-06,UPI payment,30,30,true,false
+2026-09-06,digital payment,9,9,true,false
+2026-09-06,cashless payment,0,0,false,false
+2026-09-06,payment QR code,3,3,true,false
+2026-09-13,QR code payment,4,4,true,false
+2026-09-13,UPI payment,100,100,true,false
+2026-09-13,digital payment,9,9,true,false
+2026-09-13,cashless payment,0,<1,true,false
+2026-09-13,payment QR code,4,4,true,false
+2026-09-20,QR code payment,2,2,true,false
+2026-09-20,UPI payment,42,42,true,false
+2026-09-20,digital payment,7,7,true,false
+2026-09-20,cashless payment,0,<1,true,false
+2026-09-20,payment QR code,3,3,true,false
+2026-09-27,QR code payment,3,3,true,false
+2026-09-27,UPI payment,46,46,true,false
+2026-09-27,digital payment,6,6,true,false
+2026-09-27,cashless payment,0,<1,true,false
+2026-09-27,payment QR code,3,3,true,false
+2026-10-04,QR code payment,3,3,true,false
+2026-10-04,UPI payment,39,39,true,false
+2026-10-04,digital payment,6,6,true,false
+2026-10-04,cashless payment,0,0,false,false
+2026-10-04,payment QR code,3,3,true,false
+2026-10-11,QR code payment,3,3,true,false
+2026-10-11,UPI payment,34,34,true,false
+2026-10-11,digital payment,6,6,true,false
+2026-10-11,cashless payment,0,0,false,false
+2026-10-11,payment QR code,3,3,true,false
+2026-10-18,QR code payment,3,3,true,false
+2026-10-18,UPI payment,29,29,true,false
+2026-10-18,digital payment,5,5,true,false
+2026-10-18,cashless payment,0,0,false,false
+2026-10-18,payment QR code,3,3,true,false
+2026-10-25,QR code payment,3,3,true,false
+2026-10-25,UPI payment,28,28,true,false
+2026-10-25,digital payment,5,5,true,false
+2026-10-25,cashless payment,0,0,false,false
+2026-10-25,payment QR code,3,3,true,false
+2026-11-01,QR code payment,3,3,true,false
+2026-11-01,UPI payment,31,31,true,false
+2026-11-01,digital payment,5,5,true,false
+2026-11-01,cashless payment,0,<1,true,false
+2026-11-01,payment QR code,3,3,true,false
+2026-11-08,QR code payment,3,3,true,false
+2026-11-08,UPI payment,27,27,true,false
+2026-11-08,digital payment,5,5,true,false
+2026-11-08,cashless payment,0,0,false,false
+2026-11-08,payment QR code,3,3,true,false
+2026-11-15,QR code payment,3,3,true,false
+2026-11-15,UPI payment,26,26,true,false
+2026-11-15,digital payment,6,6,true,false
+2026-11-15,cashless payment,0,0,false,false
+2026-11-15,payment QR code,3,3,true,false
+2026-11-22,QR code payment,3,3,true,false
+2026-11-22,UPI payment,27,27,true,false
+2026-11-22,digital payment,5,5,true,false
+2026-11-22,cashless payment,0,<1,true,false
+2026-11-22,payment QR code,3,3,true,false

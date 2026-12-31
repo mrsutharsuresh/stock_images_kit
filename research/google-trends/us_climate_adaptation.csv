@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,flood barrier,0,<1,true,false
+2024-12-01,door flood barrier,0,0,false,false
+2024-12-01,window shade,2,2,true,false
+2024-12-01,heat wave,3,3,true,false
+2024-12-01,portable power station,3,3,true,false
+2024-12-08,flood barrier,0,<1,true,false
+2024-12-08,door flood barrier,0,0,false,false
+2024-12-08,window shade,2,2,true,false
+2024-12-08,heat wave,3,3,true,false
+2024-12-08,portable power station,2,2,true,false
+2024-12-15,flood barrier,0,<1,true,false
+2024-12-15,door flood barrier,0,0,false,false
+2024-12-15,window shade,2,2,true,false
+2024-12-15,heat wave,3,3,true,false
+2024-12-15,portable power station,2,2,true,false
+2024-12-22,flood barrier,0,<1,true,false
+2024-12-22,door flood barrier,0,0,false,false
+2024-12-22,window shade,2,2,true,false
+2024-12-22,heat wave,2,2,true,false
+2024-12-22,portable power station,2,2,true,false
+2024-12-29,flood barrier,0,<1,true,false
+2024-12-29,door flood barrier,0,0,false,false
+2024-12-29,window shade,2,2,true,false
+2024-12-29,heat wave,1,1,true,false
+2024-12-29,portable power station,2,2,true,false
+2025-01-05,flood barrier,0,<1,true,false
+2025-01-05,door flood barrier,0,0,false,false
+2025-01-05,window shade,2,2,true,false
+2025-01-05,heat wave,2,2,true,false
+2025-01-05,portable power station,3,3,true,false
+2025-01-12,flood barrier,0,<1,true,false
+2025-01-12,door flood barrier,0,0,false,false
+2025-01-12,window shade,2,2,true,false
+2025-01-12,heat wave,2,2,true,false
+2025-01-12,portable power station,3,3,true,false
+2025-01-19,flood barrier,0,<1,true,false
+2025-01-19,door flood barrier,0,0,false,false
+2025-01-19,window shade,2,2,true,false
+2025-01-19,heat wave,2,2,true,false
+2025-01-19,portable power station,2,2,true,false
+2025-01-26,flood barrier,0,<1,true,false
+2025-01-26,door flood barrier,0,0,false,false
+2025-01-26,window shade,2,2,true,false
+2025-01-26,heat wave,2,2,true,false
+2025-01-26,portable power station,2,2,true,false
+2025-02-02,flood barrier,0,<1,true,false
+2025-02-02,door flood barrier,0,0,false,false
+2025-02-02,window shade,2,2,true,false
+2025-02-02,heat wave,3,3,true,false
+2025-02-02,portable power station,2,2,true,false
+2025-02-09,flood barrier,0,<1,true,false
+2025-02-09,door flood barrier,0,0,false,false
+2025-02-09,window shade,2,2,true,false
+2025-02-09,heat wave,3,3,true,false
+2025-02-09,portable power station,2,2,true,false
+2025-02-16,flood barrier,0,<1,true,false
+2025-02-16,door flood barrier,0,0,false,false
+2025-02-16,window shade,2,2,true,false
+2025-02-16,heat wave,3,3,true,false
+2025-02-16,portable power station,2,2,true,false
+2025-02-23,flood barrier,0,<1,true,false
+2025-02-23,door flood barrier,0,0,false,false
+2025-02-23,window shade,3,3,true,false
+2025-02-23,heat wave,3,3,true,false
+2025-02-23,portable power station,2,2,true,false
+2025-03-02,flood barrier,0,<1,true,false
+2025-03-02,door flood barrier,0,0,false,false
+2025-03-02,window shade,3,3,true,false
+2025-03-02,heat wave,4,4,true,false
+2025-03-02,portable power station,2,2,true,false
+2025-03-09,flood barrier,0,<1,true,false
+2025-03-09,door flood barrier,0,0,false,false
+2025-03-09,window shade,3,3,true,false
+2025-03-09,heat wave,6,6,true,false
+2025-03-09,portable power station,2,2,true,false
+2025-03-16,flood barrier,0,<1,true,false
+2025-03-16,door flood barrier,0,0,false,false
+2025-03-16,window shade,3,3,true,false
+2025-03-16,heat wave,7,7,true,false
+2025-03-16,portable power station,2,2,true,false
+2025-03-23,flood barrier,0,<1,true,false
+2025-03-23,door flood barrier,0,0,false,false
+2025-03-23,window shade,3,3,true,false
+2025-03-23,heat wave,5,5,true,false
+2025-03-23,portable power station,2,2,true,false
+2025-03-30,flood barrier,1,1,true,false
+2025-03-30,door flood barrier,0,<1,true,false
+2025-03-30,window shade,3,3,true,false
+2025-03-30,heat wave,5,5,true,false
+2025-03-30,portable power station,2,2,true,false
+2025-04-06,flood barrier,1,1,true,false
+2025-04-06,door flood barrier,0,0,false,false
+2025-04-06,window shade,3,3,true,false
+2025-04-06,heat wave,4,4,true,false
+2025-04-06,portable power station,2,2,true,false
+2025-04-13,flood barrier,0,<1,true,false
+2025-04-13,door flood barrier,0,0,false,false
+2025-04-13,window shade,3,3,true,false
+2025-04-13,heat wave,4,4,true,false
+2025-04-13,portable power station,2,2,true,false
+2025-04-20,flood barrier,0,<1,true,false
+2025-04-20,door flood barrier,0,0,false,false
+2025-04-20,window shade,3,3,true,false
+2025-04-20,heat wave,4,4,true,false
+2025-04-20,portable power station,2,2,true,false
+2025-04-27,flood barrier,0,<1,true,false
+2025-04-27,door flood barrier,0,0,false,false
+2025-04-27,window shade,4,4,true,false
+2025-04-27,heat wave,4,4,true,false
+2025-04-27,portable power station,2,2,true,false
+2025-05-04,flood barrier,0,<1,true,false
+2025-05-04,door flood barrier,0,0,false,false
+2025-05-04,window shade,3,3,true,false
+2025-05-04,heat wave,4,4,true,false
+2025-05-04,portable power station,2,2,true,false
+2025-05-11,flood barrier,0,<1,true,false
+2025-05-11,door flood barrier,0,0,false,false
+2025-05-11,window shade,4,4,true,false
+2025-05-11,heat wave,5,5,true,false
+2025-05-11,portable power station,2,2,true,false
+2025-05-18,flood barrier,0,<1,true,false
+2025-05-18,door flood barrier,0,0,false,false
+2025-05-18,window shade,4,4,true,false
+2025-05-18,heat wave,4,4,true,false
+2025-05-18,portable power station,3,3,true,false
+2025-05-25,flood barrier,0,<1,true,false
+2025-05-25,door flood barrier,0,0,false,false
+2025-05-25,window shade,4,4,true,false
+2025-05-25,heat wave,4,4,true,false
+2025-05-25,portable power station,2,2,true,false
+2025-06-01,flood barrier,0,<1,true,false
+2025-06-01,door flood barrier,0,0,false,false
+2025-06-01,window shade,4,4,true,false
+2025-06-01,heat wave,3,3,true,false
+2025-06-01,portable power station,3,3,true,false
+2025-06-08,flood barrier,0,<1,true,false
+2025-06-08,door flood barrier,0,0,false,false
+2025-06-08,window shade,4,4,true,false
+2025-06-08,heat wave,4,4,true,false
+2025-06-08,portable power station,3,3,true,false
+2025-06-15,flood barrier,0,<1,true,false
+2025-06-15,door flood barrier,0,0,false,false
+2025-06-15,window shade,4,4,true,false
+2025-06-15,heat wave,14,14,true,false
+2025-06-15,portable power station,3,3,true,false
+2025-06-22,flood barrier,0,<1,true,false
+2025-06-22,door flood barrier,0,0,false,false
+2025-06-22,window shade,5,5,true,false
+2025-06-22,heat wave,36,36,true,false
+2025-06-22,portable power station,3,3,true,false
+2025-06-29,flood barrier,1,1,true,false
+2025-06-29,door flood barrier,0,0,false,false
+2025-06-29,window shade,4,4,true,false
+2025-06-29,heat wave,10,10,true,false
+2025-06-29,portable power station,3,3,true,false
+2025-07-06,flood barrier,1,1,true,false
+2025-07-06,door flood barrier,0,<1,true,false
+2025-07-06,window shade,4,4,true,false
+2025-07-06,heat wave,7,7,true,false
+2025-07-06,portable power station,4,4,true,false
+2025-07-13,flood barrier,1,1,true,false
+2025-07-13,door flood barrier,0,0,false,false
+2025-07-13,window shade,4,4,true,false
+2025-07-13,heat wave,7,7,true,false
+2025-07-13,portable power station,3,3,true,false
+2025-07-20,flood barrier,1,1,true,false
+2025-07-20,door flood barrier,0,0,false,false
+2025-07-20,window shade,4,4,true,false
+2025-07-20,heat wave,13,13,true,false
+2025-07-20,portable power station,3,3,true,false
+2025-07-27,flood barrier,1,1,true,false
+2025-07-27,door flood barrier,0,<1,true,false
+2025-07-27,window shade,5,5,true,false
+2025-07-27,heat wave,14,14,true,false
+2025-07-27,portable power station,4,4,true,false
+2025-08-03,flood barrier,0,<1,true,false
+2025-08-03,door flood barrier,0,0,false,false
+2025-08-03,window shade,4,4,true,false
+2025-08-03,heat wave,6,6,true,false
+2025-08-03,portable power station,3,3,true,false
+2025-08-10,flood barrier,1,1,true,false
+2025-08-10,door flood barrier,0,0,false,false
+2025-08-10,window shade,4,4,true,false
+2025-08-10,heat wave,6,6,true,false
+2025-08-10,portable power station,3,3,true,false
+2025-08-17,flood barrier,0,<1,true,false
+2025-08-17,door flood barrier,0,0,false,false
+2025-08-17,window shade,4,4,true,false
+2025-08-17,heat wave,6,6,true,false
+2025-08-17,portable power station,3,3,true,false
+2025-08-24,flood barrier,0,<1,true,false
+2025-08-24,door flood barrier,0,<1,true,false
+2025-08-24,window shade,3,3,true,false
+2025-08-24,heat wave,4,4,true,false
+2025-08-24,portable power station,3,3,true,false
+2025-08-31,flood barrier,0,<1,true,false
+2025-08-31,door flood barrier,0,0,false,false
+2025-08-31,window shade,3,3,true,false
+2025-08-31,heat wave,4,4,true,false
+2025-08-31,portable power station,2,2,true,false
+2025-09-07,flood barrier,0,<1,true,false
+2025-09-07,door flood barrier,0,0,false,false
+2025-09-07,window shade,3,3,true,false
+2025-09-07,heat wave,3,3,true,false
+2025-09-07,portable power station,2,2,true,false
+2025-09-14,flood barrier,0,<1,true,false
+2025-09-14,door flood barrier,0,0,false,false
+2025-09-14,window shade,3,3,true,false
+2025-09-14,heat wave,3,3,true,false
+2025-09-14,portable power station,2,2,true,false
+2025-09-21,flood barrier,0,<1,true,false
+2025-09-21,door flood barrier,0,0,false,false
+2025-09-21,window shade,3,3,true,false
+2025-09-21,heat wave,3,3,true,false
+2025-09-21,portable power station,2,2,true,false
+2025-09-28,flood barrier,0,<1,true,false
+2025-09-28,door flood barrier,0,0,false,false
+2025-09-28,window shade,3,3,true,false
+2025-09-28,heat wave,3,3,true,false
+2025-09-28,portable power station,2,2,true,false
+2025-10-05,flood barrier,0,<1,true,false
+2025-10-05,door flood barrier,0,0,false,false
+2025-10-05,window shade,3,3,true,false
+2025-10-05,heat wave,3,3,true,false
+2025-10-05,portable power station,3,3,true,false
+2025-10-12,flood barrier,0,<1,true,false
+2025-10-12,door flood barrier,0,0,false,false
+2025-10-12,window shade,3,3,true,false
+2025-10-12,heat wave,3,3,true,false
+2025-10-12,portable power station,2,2,true,false
+2025-10-19,flood barrier,0,<1,true,false
+2025-10-19,door flood barrier,0,0,false,false
+2025-10-19,window shade,3,3,true,false
+2025-10-19,heat wave,3,3,true,false
+2025-10-19,portable power station,3,3,true,false
+2025-10-26,flood barrier,0,<1,true,false
+2025-10-26,door flood barrier,0,<1,true,false
+2025-10-26,window shade,3,3,true,false
+2025-10-26,heat wave,3,3,true,false
+2025-10-26,portable power station,3,3,true,false
+2025-11-02,flood barrier,0,<1,true,false
+2025-11-02,door flood barrier,0,0,false,false
+2025-11-02,window shade,3,3,true,false
+2025-11-02,heat wave,3,3,true,false
+2025-11-02,portable power station,3,3,true,false
+2025-11-09,flood barrier,0,<1,true,false
+2025-11-09,door flood barrier,0,0,false,false
+2025-11-09,window shade,3,3,true,false
+2025-11-09,heat wave,3,3,true,false
+2025-11-09,portable power station,4,4,true,false
+2025-11-16,flood barrier,0,<1,true,false
+2025-11-16,door flood barrier,0,0,false,false
+2025-11-16,window shade,3,3,true,false
+2025-11-16,heat wave,3,3,true,false
+2025-11-16,portable power station,3,3,true,false
+2025-11-23,flood barrier,0,<1,true,false
+2025-11-23,door flood barrier,0,0,false,false
+2025-11-23,window shade,3,3,true,false
+2025-11-23,heat wave,3,3,true,false
+2025-11-23,portable power station,4,4,true,false
+2025-11-30,flood barrier,0,<1,true,false
+2025-11-30,door flood barrier,0,0,false,false
+2025-11-30,window shade,2,2,true,false
+2025-11-30,heat wave,3,3,true,false
+2025-11-30,portable power station,4,4,true,false
+2025-12-07,flood barrier,0,<1,true,false
+2025-12-07,door flood barrier,0,0,false,false
+2025-12-07,window shade,2,2,true,false
+2025-12-07,heat wave,4,4,true,false
+2025-12-07,portable power station,3,3,true,false
+2025-12-14,flood barrier,0,<1,true,false
+2025-12-14,door flood barrier,0,0,false,false
+2025-12-14,window shade,2,2,true,false
+2025-12-14,heat wave,4,4,true,false
+2025-12-14,portable power station,3,3,true,false
+2025-12-21,flood barrier,0,<1,true,false
+2025-12-21,door flood barrier,0,0,false,false
+2025-12-21,window shade,2,2,true,false
+2025-12-21,heat wave,3,3,true,false
+2025-12-21,portable power station,3,3,true,false
+2025-12-28,flood barrier,0,<1,true,false
+2025-12-28,door flood barrier,0,0,false,false
+2025-12-28,window shade,3,3,true,false
+2025-12-28,heat wave,2,2,true,false
+2025-12-28,portable power station,3,3,true,false
+2026-01-04,flood barrier,0,<1,true,false
+2026-01-04,door flood barrier,0,0,false,false
+2026-01-04,window shade,2,2,true,false
+2026-01-04,heat wave,3,3,true,false
+2026-01-04,portable power station,3,3,true,false
+2026-01-11,flood barrier,0,<1,true,false
+2026-01-11,door flood barrier,0,0,false,false
+2026-01-11,window shade,3,3,true,false
+2026-01-11,heat wave,3,3,true,false
+2026-01-11,portable power station,3,3,true,false
+2026-01-18,flood barrier,0,<1,true,false
+2026-01-18,door flood barrier,0,0,false,false
+2026-01-18,window shade,3,3,true,false
+2026-01-18,heat wave,3,3,true,false
+2026-01-18,portable power station,14,14,true,false
+2026-01-25,flood barrier,0,<1,true,false
+2026-01-25,door flood barrier,0,0,false,false
+2026-01-25,window shade,2,2,true,false
+2026-01-25,heat wave,4,4,true,false
+2026-01-25,portable power station,6,6,true,false
+2026-02-01,flood barrier,0,<1,true,false
+2026-02-01,door flood barrier,0,0,false,false
+2026-02-01,window shade,3,3,true,false
+2026-02-01,heat wave,4,4,true,false
+2026-02-01,portable power station,3,3,true,false
+2026-02-08,flood barrier,0,<1,true,false
+2026-02-08,door flood barrier,0,0,false,false
+2026-02-08,window shade,5,5,true,false
+2026-02-08,heat wave,4,4,true,false
+2026-02-08,portable power station,3,3,true,false
+2026-02-15,flood barrier,0,<1,true,false
+2026-02-15,door flood barrier,0,0,false,false
+2026-02-15,window shade,5,5,true,false
+2026-02-15,heat wave,4,4,true,false
+2026-02-15,portable power station,3,3,true,false
+2026-02-22,flood barrier,0,<1,true,false
+2026-02-22,door flood barrier,0,0,false,false
+2026-02-22,window shade,4,4,true,false
+2026-02-22,heat wave,5,5,true,false
+2026-02-22,portable power station,3,3,true,false
+2026-03-01,flood barrier,1,1,true,false
+2026-03-01,door flood barrier,0,0,false,false
+2026-03-01,window shade,3,3,true,false
+2026-03-01,heat wave,4,4,true,false
+2026-03-01,portable power station,4,4,true,false
+2026-03-08,flood barrier,1,1,true,false
+2026-03-08,door flood barrier,0,0,false,false
+2026-03-08,window shade,4,4,true,false
+2026-03-08,heat wave,7,7,true,false
+2026-03-08,portable power station,5,5,true,false
+2026-03-15,flood barrier,0,<1,true,false
+2026-03-15,door flood barrier,0,0,false,false
+2026-03-15,window shade,4,4,true,false
+2026-03-15,heat wave,13,13,true,false
+2026-03-15,portable power station,6,6,true,false
+2026-03-22,flood barrier,0,<1,true,false
+2026-03-22,door flood barrier,0,0,false,false
+2026-03-22,window shade,5,5,true,false
+2026-03-22,heat wave,8,8,true,false
+2026-03-22,portable power station,12,12,true,false
+2026-03-29,flood barrier,1,1,true,false
+2026-03-29,door flood barrier,0,<1,true,false
+2026-03-29,window shade,7,7,true,false
+2026-03-29,heat wave,7,7,true,false
+2026-03-29,portable power station,26,26,true,false
+2026-04-05,flood barrier,1,1,true,false
+2026-04-05,door flood barrier,0,<1,true,false
+2026-04-05,window shade,10,10,true,false
+2026-04-05,heat wave,9,9,true,false
+2026-04-05,portable power station,33,33,true,false
+2026-04-12,flood barrier,1,1,true,false
+2026-04-12,door flood barrier,0,<1,true,false
+2026-04-12,window shade,12,12,true,false
+2026-04-12,heat wave,10,10,true,false
+2026-04-12,portable power station,32,32,true,false
+2026-04-19,flood barrier,1,1,true,false
+2026-04-19,door flood barrier,0,<1,true,false
+2026-04-19,window shade,8,8,true,false
+2026-04-19,heat wave,8,8,true,false
+2026-04-19,portable power station,20,20,true,false
+2026-04-26,flood barrier,1,1,true,false
+2026-04-26,door flood barrier,0,<1,true,false
+2026-04-26,window shade,6,6,true,false
+2026-04-26,heat wave,7,7,true,false
+2026-04-26,portable power station,13,13,true,false
+2026-05-03,flood barrier,1,1,true,false
+2026-05-03,door flood barrier,0,<1,true,false
+2026-05-03,window shade,6,6,true,false
+2026-05-03,heat wave,7,7,true,false
+2026-05-03,portable power station,13,13,true,false
+2026-05-10,flood barrier,1,1,true,false
+2026-05-10,door flood barrier,0,<1,true,false
+2026-05-10,window shade,8,8,true,false
+2026-05-10,heat wave,8,8,true,false
+2026-05-10,portable power station,24,24,true,false
+2026-05-17,flood barrier,1,1,true,false
+2026-05-17,door flood barrier,0,<1,true,false
+2026-05-17,window shade,11,11,true,false
+2026-05-17,heat wave,10,10,true,false
+2026-05-17,portable power station,32,32,true,false
+2026-05-24,flood barrier,1,1,true,false
+2026-05-24,door flood barrier,0,<1,true,false
+2026-05-24,window shade,7,7,true,false
+2026-05-24,heat wave,10,10,true,false
+2026-05-24,portable power station,23,23,true,false
+2026-05-31,flood barrier,1,1,true,false
+2026-05-31,door flood barrier,0,<1,true,false
+2026-05-31,window shade,8,8,true,false
+2026-05-31,heat wave,8,8,true,false
+2026-05-31,portable power station,26,26,true,false
+2026-06-07,flood barrier,1,1,true,false
+2026-06-07,door flood barrier,0,0,false,false
+2026-06-07,window shade,9,9,true,false
+2026-06-07,heat wave,11,11,true,false
+2026-06-07,portable power station,33,33,true,false
+2026-06-14,flood barrier,1,1,true,false
+2026-06-14,door flood barrier,0,<1,true,false
+2026-06-14,window shade,9,9,true,false
+2026-06-14,heat wave,9,9,true,false
+2026-06-14,portable power station,32,32,true,false
+2026-06-21,flood barrier,1,1,true,false
+2026-06-21,door flood barrier,0,<1,true,false
+2026-06-21,window shade,7,7,true,false
+2026-06-21,heat wave,30,30,true,false
+2026-06-21,portable power station,33,33,true,false
+2026-06-28,flood barrier,0,<1,true,false
+2026-06-28,door flood barrier,0,0,false,false
+2026-06-28,window shade,7,7,true,false
+2026-06-28,heat wave,100,100,true,false
+2026-06-28,portable power station,12,12,true,false
+2026-07-05,flood barrier,1,1,true,false
+2026-07-05,door flood barrier,0,<1,true,false
+2026-07-05,window shade,6,6,true,false
+2026-07-05,heat wave,28,28,true,false
+2026-07-05,portable power station,10,10,true,false
+2026-07-12,flood barrier,0,<1,true,false
+2026-07-12,door flood barrier,0,0,false,false
+2026-07-12,window shade,5,5,true,false
+2026-07-12,heat wave,16,16,true,false
+2026-07-12,portable power station,4,4,true,false
+2026-07-19,flood barrier,0,<1,true,false
+2026-07-19,door flood barrier,0,0,false,false
+2026-07-19,window shade,5,5,true,false
+2026-07-19,heat wave,12,12,true,false
+2026-07-19,portable power station,4,4,true,false
+2026-07-26,flood barrier,0,<1,true,false
+2026-07-26,door flood barrier,0,0,false,false
+2026-07-26,window shade,5,5,true,false
+2026-07-26,heat wave,16,16,true,false
+2026-07-26,portable power station,5,5,true,false
+2026-08-02,flood barrier,0,<1,true,false
+2026-08-02,door flood barrier,0,0,false,false
+2026-08-02,window shade,5,5,true,false
+2026-08-02,heat wave,9,9,true,false
+2026-08-02,portable power station,4,4,true,false
+2026-08-09,flood barrier,0,<1,true,false
+2026-08-09,door flood barrier,0,0,false,false
+2026-08-09,window shade,4,4,true,false
+2026-08-09,heat wave,9,9,true,false
+2026-08-09,portable power station,5,5,true,false
+2026-08-16,flood barrier,0,<1,true,false
+2026-08-16,door flood barrier,0,0,false,false
+2026-08-16,window shade,4,4,true,false
+2026-08-16,heat wave,10,10,true,false
+2026-08-16,portable power station,4,4,true,false
+2026-08-23,flood barrier,0,<1,true,false
+2026-08-23,door flood barrier,0,0,false,false
+2026-08-23,window shade,4,4,true,false
+2026-08-23,heat wave,10,10,true,false
+2026-08-23,portable power station,5,5,true,false
+2026-08-30,flood barrier,0,<1,true,false
+2026-08-30,door flood barrier,0,0,false,false
+2026-08-30,window shade,4,4,true,false
+2026-08-30,heat wave,9,9,true,false
+2026-08-30,portable power station,5,5,true,false
+2026-09-06,flood barrier,0,<1,true,false
+2026-09-06,door flood barrier,0,0,false,false
+2026-09-06,window shade,4,4,true,false
+2026-09-06,heat wave,9,9,true,false
+2026-09-06,portable power station,5,5,true,false
+2026-09-13,flood barrier,0,<1,true,false
+2026-09-13,door flood barrier,0,0,false,false
+2026-09-13,window shade,3,3,true,false
+2026-09-13,heat wave,5,5,true,false
+2026-09-13,portable power station,4,4,true,false
+2026-09-20,flood barrier,1,1,true,false
+2026-09-20,door flood barrier,0,0,false,false
+2026-09-20,window shade,3,3,true,false
+2026-09-20,heat wave,4,4,true,false
+2026-09-20,portable power station,5,5,true,false
+2026-09-27,flood barrier,0,<1,true,false
+2026-09-27,door flood barrier,0,0,false,false
+2026-09-27,window shade,3,3,true,false
+2026-09-27,heat wave,8,8,true,false
+2026-09-27,portable power station,5,5,true,false
+2026-10-04,flood barrier,1,1,true,false
+2026-10-04,door flood barrier,0,0,false,false
+2026-10-04,window shade,3,3,true,false
+2026-10-04,heat wave,9,9,true,false
+2026-10-04,portable power station,5,5,true,false
+2026-10-11,flood barrier,1,1,true,false
+2026-10-11,door flood barrier,0,0,false,false
+2026-10-11,window shade,3,3,true,false
+2026-10-11,heat wave,4,4,true,false
+2026-10-11,portable power station,5,5,true,false
+2026-10-18,flood barrier,0,<1,true,false
+2026-10-18,door flood barrier,0,0,false,false
+2026-10-18,window shade,3,3,true,false
+2026-10-18,heat wave,3,3,true,false
+2026-10-18,portable power station,4,4,true,false
+2026-10-25,flood barrier,0,<1,true,false
+2026-10-25,door flood barrier,0,0,false,false
+2026-10-25,window shade,3,3,true,false
+2026-10-25,heat wave,3,3,true,false
+2026-10-25,portable power station,7,7,true,false
+2026-11-01,flood barrier,0,<1,true,false
+2026-11-01,door flood barrier,0,0,false,false
+2026-11-01,window shade,3,3,true,false
+2026-11-01,heat wave,3,3,true,false
+2026-11-01,portable power station,9,9,true,false
+2026-11-08,flood barrier,0,<1,true,false
+2026-11-08,door flood barrier,0,0,false,false
+2026-11-08,window shade,3,3,true,false
+2026-11-08,heat wave,3,3,true,false
+2026-11-08,portable power station,7,7,true,false
+2026-11-15,flood barrier,1,1,true,false
+2026-11-15,door flood barrier,0,0,false,false
+2026-11-15,window shade,3,3,true,false
+2026-11-15,heat wave,3,3,true,false
+2026-11-15,portable power station,10,10,true,false
+2026-11-22,flood barrier,1,1,true,false
+2026-11-22,door flood barrier,0,<1,true,false
+2026-11-22,window shade,3,3,true,false
+2026-11-22,heat wave,3,3,true,false
+2026-11-22,portable power station,8,8,true,false

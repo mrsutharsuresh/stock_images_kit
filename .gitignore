@@ -1,0 +1,19 @@
+# Heavy image assets & backups (stored in StockImages_Assets_<Mon><YY> repos)
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+DailyBatches/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Office / OS temp files
+~$*.xlsx
+.DS_Store
+Thumbs.db

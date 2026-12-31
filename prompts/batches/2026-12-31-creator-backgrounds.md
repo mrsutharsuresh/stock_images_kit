@@ -1,0 +1,64 @@
+# Creator background prompts · December 31, 2026
+
+Eight original backgrounds plus two independent wide additions. The generated source is smaller than the delivered exact UHD JPEG. On every image, a separate reviewer checked the 4K framing, visible materials, optical logic and quiet space for copy.
+
+## 20261231-446 · Peach plaster wall and floor background with angled light
+
+Vertical 9:16 creator product photography background, full-frame DSLR studio capture of an empty warm pale terracotta lime-plaster niche. Flat quietly textured clay plaster wall, an actual broad horizontal matching stucco floor joins it with a subtle straight shadow at bottom quarter, no props, plinth or shelves. Left side and upper center are one large low-detail uninterrupted surface for typography. Real diagonal afternoon side-window light restrained to far right edge and floor, soft edge and quiet near-neutral luminosity across middle. Natural healed trowel texture small and matte, no speckle grids, cracks, heavy grain or fake brush patterns. Understated dusty peach and clay cream rather than orange, accurate perspective at roughly eye level for product compositing, normal 50mm optics and professional exposure. No letters, numbers, graphics, objects, vignette, bloom or watermarks. The central vertical 60% remains calm from top to bottom, frame vertical as close to 9:16 as available.
+
+Independent review by market_demand. PASS. Final 2160 × 3840 shows a credible floor join and tactile plaster with a broad quiet upper field. Upscaled from 941 × 1672 generation source.
+
+## 20261231-447 · Pale aqua background with fluted glass at the right edge
+
+Wide 16:9 originally photographed physical studio background, minimalist frost-blue fluted glass edge detail. One real translucent pale ice-blue ribbed glass slab starts only at the right third of image and extends out of right edge, vertical optical ribs with coherent linear distortion, visible smooth polished edge and plausible thickness. Underneath a smooth pale-blue paper backdrop, seamless with no horizon. A broad diffused source upper left casts a single soft slightly refracted cool shadow to the right; do not put any material or line across the left two thirds, which stay quiet clean light blue for text or a product cutout. One subtly bent light stripe visible near edge of actual glass, restrained scientific honesty, premium commercial lens, no computer bloom, no moire, no fine stripes across copy space. Palette ice blue and pale teal. All surfaces understood photographically, no interior scenery or other objects, brand or text, full-bleed wide crop.
+
+Independent review by adobe_rules. PASS. Final 3840 × 2160 shows a rounded glass edge and realistic rib refraction. Broad quiet area through the left and center. Upscaled from 1672 × 941 generation source.
+
+## 20261231-448 · Graphite studio backdrop with soft light across the floor
+
+Wide 16:9 empty photographic studio backdrop for a cinematic title or composited product. Real charcoal matte slightly textured painted sweep curves smoothly from upright diffuse background down to the floor without any hard corner or stage pedestal. One large softbox out of frame overhead left creates a long restrained naturally fading cool neutral soft light pool on the floor in the bottom 25 percent, center to upper thirds stay smooth dark charcoal with room for readable light typography. The shadow area retains real subtle gray tonal values, no true solid black clipping, no busy speckles or industrial dust. Faint realistic roughness in the material in the light, coherent soft falloff of actual area source, no fog, smoke, literal lights, blur effects or visible props. Straight horizontally level camera, modest low product height perspective, mid-tele lens realism, neutral to slate color. Quiet wide 16:9, high highlight and shadow latitude, no people, product, text, border or logos.
+
+Independent review by technical_qa. PASS. Final 3840 × 2160 has a broad low-detail center, soft continuous sweep and credible floor lighting. Native detail checks showed no obvious seam or banding. Upscaled from 1672 × 941 generation source.
+
+## 20261231-449 · Ivory linen background with a diagonal fold
+
+Photographed flat lay background, portrait 9:16 full bleed. One expanse of warm ivory unprinted natural linen with authentic fine irregular warp and weft. Broad center and upper two thirds almost flat, continuous quiet even exposure for title, wedding stationery or brand graphic. One and only one simple gentle diagonal fold starting from right edge toward lower right corner, true thickness and coherent soft contact shading; tiny selvedge only at extreme bottom edge with no frayed messy strings, no extra prop, paper card, lettering, logo, pasted frame or preset overlay. Soft morning window from upper left, 60mm macro lens stopped down, enough micro-detail to read fabric without overpowering typography, visible material subtle variation, no repeated cloned patches, no blur gradient, no gradient banding. Keep key fold low and far right within 9:16 composition.
+
+Independent review by market_demand. PASS. Final 2160 × 3840 makes the continuous weave and soft low-right fold visible while keeping the upper field clear. Upscaled from 941 × 1672 generation source.
+
+## 20261231-450 · Misty coastal headlands beyond calm blue water
+
+Landscape 16:9 completely real-looking coastal environment background for creator title cards and video graphics. Calm immobile camera, natural fine grain low on subject at a remote fictional coast. Broad low-contrast cool gray-blue overcast sky and diffuse late-morning fog fill upper 68 percent with a steady mostly smooth tone, no bright sun or dramatic clouds. Horizon real and level at lower third, two subtle distant headland silhouettes extend in from far lower right and repeat gently smaller into mist; modest flat blue-gray water and very low ripples below. No people, pier, buildings, plants in foreground, damage or travel landmark. Strong empty area for central and upper-left headlines. Soft real aerial haze with natural spectral depths, level 70mm landscape camera perspective, restrained slate desaturated blue, subtle neutral warm bottom. No text, graphics, watermarks, obvious photo filter, or artificial vignetting.
+
+Independent review by technical_qa. PASS. Final 3840 × 2160 preserves a level soft horizon, receding atmospheric layers and broad open sky for copy. Upscaled from 1672 × 941 generation source.
+
+## 20261231-451 · Coral teal and yellow layered paper background
+
+Vertical 9:16 product-neutral handmade collage background photographed from overhead on a studio table. Three sheets of unprinted matte colored fiber paper: base warm peach muted coral completely fills frame, with two physically stacked large cut sheets in pale golden cream and dark teal entering only from lower-left and the far right edge. Their edges bow only slightly like actual paper cut at a gentle curve, genuine subtle edge thickness, coherent shadow and no overlap paradox. Center and top sixty percent are uninterrupted muted peach with almost invisible material fiber, open for typography, announcement or podcast graphics. Gentle softbox light from upper left, 50mm f7.1 level top down, bright natural paper pigment without neon, no impossible procedural curves or too many pieces, no lettering, logos, dots, tape, glue, recognizable motif, or border. Pressed texture remains subtle and photographic, generous 9:16 central safe area.
+
+Independent review by market_demand. PASS. Final 2160 × 3840 shows physically coherent overlaps and leaves the upper and left coral field quiet. Upscaled from 941 × 1672 generation source.
+
+## 20261231-452 · Sage green wall between a window and a wooden bookcase
+
+Wide 16:9 daylight virtual meeting background, photo-real contemporary lived-in small creative home office, generic and unbranded. Eye-level stationary webcam point of view where a video host could be composited at center, no foreground desk or chair blocking their silhouette. Broad warm gray-green painted wall spanning middle 60 percent, gently reflected window light, no artwork or decorations behind host center. At far left quiet partial window with translucent cream roller shade visibly attached inside casing. At far right one narrow grounded blond wood bookcase, realistically aligned and modest few books with edges toward camera and unmarked small plant in plain clay pot, every item supported. Simple soft warm wall joins wood floor naturally low in frame and shelf feet show contact. Real interior perspective and subtle daylight, common clap, 35mm rectilinear lens, retaining useful sharpness without aggressive synthetic blur. All potentially identifying graphic details out of view. No people, furniture duplications, mirrors, text, flags, logo or signs. Main quiet color and edge structures deliberately compose at full 16:9 landscape crop.
+
+Independent review by adobe_rules. PASS. Final 3840 × 2160 has coherent daylight and baseboard joins, grounded furniture and low central detail. Upscaled from 1672 × 941 generation source.
+
+## 20261231-453 · Sage green tile backsplash above an empty stone countertop
+
+Wide 16:9 realistic food creator and recipe graphic background, empty modest daylight kitchen set shot straight-on with actual camera. A clean pale honed stone countertop with slight natural grain extends across lower third, clearly horizontal and usable as a compositing surface. Continuous small rectangular pale muted sage ceramic backsplash tiles above in a coherent level running-bond pattern, naturally consistent grouted joins, visible very slight surface variation and realistic wall to counter joint, but no shelves, stove, tap, outlet, bowls or ingredients. One broad indirect daylight source on left with restrained soft light on counter and quietly diffuse, low-contrast top half ideal for a headline. Tactile thumb-level detail but grout lines no contrast enough to compete with type. 50mm squared view, crisp edge without digital oversharpening, natural material. No manufactured text, patterns beyond tiles, trademarks, steam, overlays, border or watermark. Photograph composes at full 16:9 ratio.
+
+Independent review by adobe_rules. PASS. Final 3840 × 2160 keeps straight staggered tile courses, an empty level counter and realistic side light. Upscaled from 1672 × 941 generation source.
+
+## 20261231-454 · Burgundy velvet background with a diagonal fold
+
+A real studio photograph, wide 16:9, full-bleed background in deep burgundy wine velvet for premium editorial design. One large unprinted piece of real short-pile velvet fabric laid flat. The left two thirds and central area remain open and mostly even dark burgundy, visually quiet for light typography. A single graceful diagonal fold crosses only the far right quarter with convincing soft dark crease and directional fine velvet fibers, one gentle rim highlight from a large diffuse studio source top right, actual contact shadows and no shiny plastic look. No props, diamonds, hands, borders, large color gradient banding, shape or logo. Macro-ish camera at slight angle to the material, f7.1 to show consistent fine fiber realistic detail, richly saturated but tonal clipping absent, premium dark soft tactile background. Physical geometry continuous and ordinary, ready for video captions or product comps. Compose in 16:9.
+
+Independent review by adobe_rules. PASS. Final 3840 × 2160 shows coherent directional highlights and material pile following the fold. The dark left and center support light type. Upscaled from 1672 × 941 generation source.
+
+## 20261231-455 · Pale sand background with wind ripples and copy space
+
+A photographic wide 16:9 background from a low oblique view across ordinary wind-rippled pale coastal sand, in real soft warm morning sidelight. No horizon or water, only the actual sand surface. A shallow band of fine gently uneven wind ripples crosses the bottom and far right. Toward upper and left half, there is a broad smoother flat area of the same warm sunlit sand, with coherent continuation for overlaid headline, no fake depth blur. Tiny grains and believable local variation, every ripple grounds into continuous real surface, lean repeated pattern naturally irregular without exact tiled replication. Gentle consistent cast shadows falling left from a clear light source on right, restrained fresh beige. No footprints, animals, people, shells, rocks, words, logo, frame, unrelated material or places. Editorial and travel graphic background, quiet center. 60mm photographic texture and natural color, compose across all of 16:9.
+
+Independent review by adobe_rules. PASS. Final 3840 × 2160 has organically varying crests, coherent raking light and a low-detail upper-left field. Upscaled from 1672 × 941 generation source.
+

@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,heat pump,35,35,true,false
+2024-12-01,EV charger,8,8,true,false
+2024-12-01,solar panels,17,17,true,false
+2024-12-01,electric panel upgrade,0,<1,true,false
+2024-12-01,home energy audit,0,<1,true,false
+2024-12-08,heat pump,26,26,true,false
+2024-12-08,EV charger,8,8,true,false
+2024-12-08,solar panels,17,17,true,false
+2024-12-08,electric panel upgrade,0,<1,true,false
+2024-12-08,home energy audit,0,<1,true,false
+2024-12-15,heat pump,22,22,true,false
+2024-12-15,EV charger,9,9,true,false
+2024-12-15,solar panels,15,15,true,false
+2024-12-15,electric panel upgrade,0,0,false,false
+2024-12-15,home energy audit,0,<1,true,false
+2024-12-22,heat pump,22,22,true,false
+2024-12-22,EV charger,9,9,true,false
+2024-12-22,solar panels,14,14,true,false
+2024-12-22,electric panel upgrade,0,0,false,false
+2024-12-22,home energy audit,0,<1,true,false
+2024-12-29,heat pump,23,23,true,false
+2024-12-29,EV charger,9,9,true,false
+2024-12-29,solar panels,17,17,true,false
+2024-12-29,electric panel upgrade,0,<1,true,false
+2024-12-29,home energy audit,0,<1,true,false
+2025-01-05,heat pump,41,41,true,false
+2025-01-05,EV charger,9,9,true,false
+2025-01-05,solar panels,18,18,true,false
+2025-01-05,electric panel upgrade,0,<1,true,false
+2025-01-05,home energy audit,0,<1,true,false
+2025-01-12,heat pump,35,35,true,false
+2025-01-12,EV charger,9,9,true,false
+2025-01-12,solar panels,19,19,true,false
+2025-01-12,electric panel upgrade,0,<1,true,false
+2025-01-12,home energy audit,0,<1,true,false
+2025-01-19,heat pump,49,49,true,false
+2025-01-19,EV charger,9,9,true,false
+2025-01-19,solar panels,21,21,true,false
+2025-01-19,electric panel upgrade,0,<1,true,false
+2025-01-19,home energy audit,0,<1,true,false
+2025-01-26,heat pump,30,30,true,false
+2025-01-26,EV charger,9,9,true,false
+2025-01-26,solar panels,20,20,true,false
+2025-01-26,electric panel upgrade,0,<1,true,false
+2025-01-26,home energy audit,0,<1,true,false
+2025-02-02,heat pump,28,28,true,false
+2025-02-02,EV charger,8,8,true,false
+2025-02-02,solar panels,19,19,true,false
+2025-02-02,electric panel upgrade,0,<1,true,false
+2025-02-02,home energy audit,0,<1,true,false
+2025-02-09,heat pump,29,29,true,false
+2025-02-09,EV charger,8,8,true,false
+2025-02-09,solar panels,19,19,true,false
+2025-02-09,electric panel upgrade,0,<1,true,false
+2025-02-09,home energy audit,0,<1,true,false
+2025-02-16,heat pump,34,34,true,false
+2025-02-16,EV charger,9,9,true,false
+2025-02-16,solar panels,19,19,true,false
+2025-02-16,electric panel upgrade,0,<1,true,false
+2025-02-16,home energy audit,0,<1,true,false
+2025-02-23,heat pump,26,26,true,false
+2025-02-23,EV charger,8,8,true,false
+2025-02-23,solar panels,21,21,true,false
+2025-02-23,electric panel upgrade,0,<1,true,false
+2025-02-23,home energy audit,0,<1,true,false
+2025-03-02,heat pump,25,25,true,false
+2025-03-02,EV charger,9,9,true,false
+2025-03-02,solar panels,22,22,true,false
+2025-03-02,electric panel upgrade,0,<1,true,false
+2025-03-02,home energy audit,0,<1,true,false
+2025-03-09,heat pump,23,23,true,false
+2025-03-09,EV charger,9,9,true,false
+2025-03-09,solar panels,21,21,true,false
+2025-03-09,electric panel upgrade,0,<1,true,false
+2025-03-09,home energy audit,0,<1,true,false
+2025-03-16,heat pump,24,24,true,false
+2025-03-16,EV charger,10,10,true,false
+2025-03-16,solar panels,28,28,true,false
+2025-03-16,electric panel upgrade,0,<1,true,false
+2025-03-16,home energy audit,0,<1,true,false
+2025-03-23,heat pump,24,24,true,false
+2025-03-23,EV charger,10,10,true,false
+2025-03-23,solar panels,28,28,true,false
+2025-03-23,electric panel upgrade,0,<1,true,false
+2025-03-23,home energy audit,0,<1,true,false
+2025-03-30,heat pump,26,26,true,false
+2025-03-30,EV charger,9,9,true,false
+2025-03-30,solar panels,26,26,true,false
+2025-03-30,electric panel upgrade,0,<1,true,false
+2025-03-30,home energy audit,0,<1,true,false
+2025-04-06,heat pump,26,26,true,false
+2025-04-06,EV charger,10,10,true,false
+2025-04-06,solar panels,21,21,true,false
+2025-04-06,electric panel upgrade,0,<1,true,false
+2025-04-06,home energy audit,0,<1,true,false
+2025-04-13,heat pump,23,23,true,false
+2025-04-13,EV charger,9,9,true,false
+2025-04-13,solar panels,19,19,true,false
+2025-04-13,electric panel upgrade,0,<1,true,false
+2025-04-13,home energy audit,0,<1,true,false
+2025-04-20,heat pump,25,25,true,false
+2025-04-20,EV charger,9,9,true,false
+2025-04-20,solar panels,24,24,true,false
+2025-04-20,electric panel upgrade,0,<1,true,false
+2025-04-20,home energy audit,0,<1,true,false
+2025-04-27,heat pump,28,28,true,false
+2025-04-27,EV charger,10,10,true,false
+2025-04-27,solar panels,27,27,true,false
+2025-04-27,electric panel upgrade,0,<1,true,false
+2025-04-27,home energy audit,0,<1,true,false
+2025-05-04,heat pump,27,27,true,false
+2025-05-04,EV charger,9,9,true,false
+2025-05-04,solar panels,26,26,true,false
+2025-05-04,electric panel upgrade,0,<1,true,false
+2025-05-04,home energy audit,0,<1,true,false
+2025-05-11,heat pump,28,28,true,false
+2025-05-11,EV charger,10,10,true,false
+2025-05-11,solar panels,25,25,true,false
+2025-05-11,electric panel upgrade,0,<1,true,false
+2025-05-11,home energy audit,0,<1,true,false
+2025-05-18,heat pump,25,25,true,false
+2025-05-18,EV charger,10,10,true,false
+2025-05-18,solar panels,24,24,true,false
+2025-05-18,electric panel upgrade,0,<1,true,false
+2025-05-18,home energy audit,0,<1,true,false
+2025-05-25,heat pump,22,22,true,false
+2025-05-25,EV charger,10,10,true,false
+2025-05-25,solar panels,22,22,true,false
+2025-05-25,electric panel upgrade,0,0,false,false
+2025-05-25,home energy audit,0,<1,true,false
+2025-06-01,heat pump,28,28,true,false
+2025-06-01,EV charger,9,9,true,false
+2025-06-01,solar panels,22,22,true,false
+2025-06-01,electric panel upgrade,0,<1,true,false
+2025-06-01,home energy audit,0,<1,true,false
+2025-06-08,heat pump,34,34,true,false
+2025-06-08,EV charger,10,10,true,false
+2025-06-08,solar panels,22,22,true,false
+2025-06-08,electric panel upgrade,0,0,false,false
+2025-06-08,home energy audit,0,<1,true,false
+2025-06-15,heat pump,31,31,true,false
+2025-06-15,EV charger,10,10,true,false
+2025-06-15,solar panels,23,23,true,false
+2025-06-15,electric panel upgrade,0,<1,true,false
+2025-06-15,home energy audit,0,<1,true,false
+2025-06-22,heat pump,38,38,true,false
+2025-06-22,EV charger,11,11,true,false
+2025-06-22,solar panels,26,26,true,false
+2025-06-22,electric panel upgrade,0,<1,true,false
+2025-06-22,home energy audit,0,<1,true,false
+2025-06-29,heat pump,34,34,true,false
+2025-06-29,EV charger,11,11,true,false
+2025-06-29,solar panels,26,26,true,false
+2025-06-29,electric panel upgrade,0,<1,true,false
+2025-06-29,home energy audit,0,<1,true,false
+2025-07-06,heat pump,36,36,true,false
+2025-07-06,EV charger,12,12,true,false
+2025-07-06,solar panels,30,30,true,false
+2025-07-06,electric panel upgrade,0,<1,true,false
+2025-07-06,home energy audit,0,<1,true,false
+2025-07-13,heat pump,37,37,true,false
+2025-07-13,EV charger,12,12,true,false
+2025-07-13,solar panels,28,28,true,false
+2025-07-13,electric panel upgrade,0,<1,true,false
+2025-07-13,home energy audit,0,<1,true,false
+2025-07-20,heat pump,41,41,true,false
+2025-07-20,EV charger,13,13,true,false
+2025-07-20,solar panels,28,28,true,false
+2025-07-20,electric panel upgrade,0,<1,true,false
+2025-07-20,home energy audit,0,<1,true,false
+2025-07-27,heat pump,36,36,true,false
+2025-07-27,EV charger,14,14,true,false
+2025-07-27,solar panels,25,25,true,false
+2025-07-27,electric panel upgrade,0,<1,true,false
+2025-07-27,home energy audit,1,1,true,false
+2025-08-03,heat pump,33,33,true,false
+2025-08-03,EV charger,16,16,true,false
+2025-08-03,solar panels,26,26,true,false
+2025-08-03,electric panel upgrade,0,<1,true,false
+2025-08-03,home energy audit,0,<1,true,false
+2025-08-10,heat pump,32,32,true,false
+2025-08-10,EV charger,14,14,true,false
+2025-08-10,solar panels,27,27,true,false
+2025-08-10,electric panel upgrade,0,<1,true,false
+2025-08-10,home energy audit,0,<1,true,false
+2025-08-17,heat pump,32,32,true,false
+2025-08-17,EV charger,15,15,true,false
+2025-08-17,solar panels,24,24,true,false
+2025-08-17,electric panel upgrade,0,<1,true,false
+2025-08-17,home energy audit,0,<1,true,false
+2025-08-24,heat pump,31,31,true,false
+2025-08-24,EV charger,12,12,true,false
+2025-08-24,solar panels,22,22,true,false
+2025-08-24,electric panel upgrade,0,<1,true,false
+2025-08-24,home energy audit,0,<1,true,false
+2025-08-31,heat pump,30,30,true,false
+2025-08-31,EV charger,12,12,true,false
+2025-08-31,solar panels,24,24,true,false
+2025-08-31,electric panel upgrade,0,<1,true,false
+2025-08-31,home energy audit,0,<1,true,false
+2025-09-07,heat pump,27,27,true,false
+2025-09-07,EV charger,11,11,true,false
+2025-09-07,solar panels,21,21,true,false
+2025-09-07,electric panel upgrade,0,<1,true,false
+2025-09-07,home energy audit,0,<1,true,false
+2025-09-14,heat pump,30,30,true,false
+2025-09-14,EV charger,11,11,true,false
+2025-09-14,solar panels,21,21,true,false
+2025-09-14,electric panel upgrade,0,<1,true,false
+2025-09-14,home energy audit,0,<1,true,false
+2025-09-21,heat pump,35,35,true,false
+2025-09-21,EV charger,11,11,true,false
+2025-09-21,solar panels,23,23,true,false
+2025-09-21,electric panel upgrade,0,<1,true,false
+2025-09-21,home energy audit,0,<1,true,false
+2025-09-28,heat pump,30,30,true,false
+2025-09-28,EV charger,11,11,true,false
+2025-09-28,solar panels,21,21,true,false
+2025-09-28,electric panel upgrade,0,0,false,false
+2025-09-28,home energy audit,0,<1,true,false
+2025-10-05,heat pump,32,32,true,false
+2025-10-05,EV charger,11,11,true,false
+2025-10-05,solar panels,22,22,true,false
+2025-10-05,electric panel upgrade,0,<1,true,false
+2025-10-05,home energy audit,0,<1,true,false
+2025-10-12,heat pump,32,32,true,false
+2025-10-12,EV charger,9,9,true,false
+2025-10-12,solar panels,20,20,true,false
+2025-10-12,electric panel upgrade,0,<1,true,false
+2025-10-12,home energy audit,0,<1,true,false
+2025-10-19,heat pump,39,39,true,false
+2025-10-19,EV charger,9,9,true,false
+2025-10-19,solar panels,20,20,true,false
+2025-10-19,electric panel upgrade,0,<1,true,false
+2025-10-19,home energy audit,0,<1,true,false
+2025-10-26,heat pump,38,38,true,false
+2025-10-26,EV charger,9,9,true,false
+2025-10-26,solar panels,20,20,true,false
+2025-10-26,electric panel upgrade,0,<1,true,false
+2025-10-26,home energy audit,0,<1,true,false
+2025-11-02,heat pump,36,36,true,false
+2025-11-02,EV charger,10,10,true,false
+2025-11-02,solar panels,21,21,true,false
+2025-11-02,electric panel upgrade,0,0,false,false
+2025-11-02,home energy audit,0,<1,true,false
+2025-11-09,heat pump,44,44,true,false
+2025-11-09,EV charger,10,10,true,false
+2025-11-09,solar panels,22,22,true,false
+2025-11-09,electric panel upgrade,0,<1,true,false
+2025-11-09,home energy audit,0,<1,true,false
+2025-11-16,heat pump,38,38,true,false
+2025-11-16,EV charger,9,9,true,false
+2025-11-16,solar panels,21,21,true,false
+2025-11-16,electric panel upgrade,0,<1,true,false
+2025-11-16,home energy audit,0,<1,true,false
+2025-11-23,heat pump,37,37,true,false
+2025-11-23,EV charger,10,10,true,false
+2025-11-23,solar panels,19,19,true,false
+2025-11-23,electric panel upgrade,0,<1,true,false
+2025-11-23,home energy audit,0,<1,true,false
+2025-11-30,heat pump,46,46,true,false
+2025-11-30,EV charger,11,11,true,false
+2025-11-30,solar panels,20,20,true,false
+2025-11-30,electric panel upgrade,0,<1,true,false
+2025-11-30,home energy audit,1,1,true,false
+2025-12-07,heat pump,46,46,true,false
+2025-12-07,EV charger,10,10,true,false
+2025-12-07,solar panels,20,20,true,false
+2025-12-07,electric panel upgrade,0,<1,true,false
+2025-12-07,home energy audit,0,<1,true,false
+2025-12-14,heat pump,45,45,true,false
+2025-12-14,EV charger,10,10,true,false
+2025-12-14,solar panels,18,18,true,false
+2025-12-14,electric panel upgrade,0,<1,true,false
+2025-12-14,home energy audit,0,<1,true,false
+2025-12-21,heat pump,36,36,true,false
+2025-12-21,EV charger,10,10,true,false
+2025-12-21,solar panels,17,17,true,false
+2025-12-21,electric panel upgrade,0,<1,true,false
+2025-12-21,home energy audit,0,<1,true,false
+2025-12-28,heat pump,37,37,true,false
+2025-12-28,EV charger,11,11,true,false
+2025-12-28,solar panels,18,18,true,false
+2025-12-28,electric panel upgrade,1,1,true,false
+2025-12-28,home energy audit,0,<1,true,false
+2026-01-04,heat pump,37,37,true,false
+2026-01-04,EV charger,9,9,true,false
+2026-01-04,solar panels,20,20,true,false
+2026-01-04,electric panel upgrade,0,<1,true,false
+2026-01-04,home energy audit,0,<1,true,false
+2026-01-11,heat pump,38,38,true,false
+2026-01-11,EV charger,10,10,true,false
+2026-01-11,solar panels,20,20,true,false
+2026-01-11,electric panel upgrade,0,<1,true,false
+2026-01-11,home energy audit,0,<1,true,false
+2026-01-18,heat pump,63,63,true,false
+2026-01-18,EV charger,10,10,true,false
+2026-01-18,solar panels,25,25,true,false
+2026-01-18,electric panel upgrade,0,<1,true,false
+2026-01-18,home energy audit,1,1,true,false
+2026-01-25,heat pump,76,76,true,false
+2026-01-25,EV charger,11,11,true,false
+2026-01-25,solar panels,25,25,true,false
+2026-01-25,electric panel upgrade,0,<1,true,false
+2026-01-25,home energy audit,1,1,true,false
+2026-02-01,heat pump,57,57,true,false
+2026-02-01,EV charger,11,11,true,false
+2026-02-01,solar panels,30,30,true,false
+2026-02-01,electric panel upgrade,0,<1,true,false
+2026-02-01,home energy audit,1,1,true,false
+2026-02-08,heat pump,49,49,true,false
+2026-02-08,EV charger,12,12,true,false
+2026-02-08,solar panels,29,29,true,false
+2026-02-08,electric panel upgrade,0,<1,true,false
+2026-02-08,home energy audit,1,1,true,false
+2026-02-15,heat pump,47,47,true,false
+2026-02-15,EV charger,10,10,true,false
+2026-02-15,solar panels,29,29,true,false
+2026-02-15,electric panel upgrade,0,<1,true,false
+2026-02-15,home energy audit,1,1,true,false
+2026-02-22,heat pump,49,49,true,false
+2026-02-22,EV charger,12,12,true,false
+2026-02-22,solar panels,30,30,true,false
+2026-02-22,electric panel upgrade,0,<1,true,false
+2026-02-22,home energy audit,1,1,true,false
+2026-03-01,heat pump,47,47,true,false
+2026-03-01,EV charger,13,13,true,false
+2026-03-01,solar panels,31,31,true,false
+2026-03-01,electric panel upgrade,0,<1,true,false
+2026-03-01,home energy audit,1,1,true,false
+2026-03-08,heat pump,45,45,true,false
+2026-03-08,EV charger,13,13,true,false
+2026-03-08,solar panels,31,31,true,false
+2026-03-08,electric panel upgrade,0,<1,true,false
+2026-03-08,home energy audit,1,1,true,false
+2026-03-15,heat pump,44,44,true,false
+2026-03-15,EV charger,14,14,true,false
+2026-03-15,solar panels,30,30,true,false
+2026-03-15,electric panel upgrade,0,<1,true,false
+2026-03-15,home energy audit,1,1,true,false
+2026-03-22,heat pump,52,52,true,false
+2026-03-22,EV charger,16,16,true,false
+2026-03-22,solar panels,31,31,true,false
+2026-03-22,electric panel upgrade,0,<1,true,false
+2026-03-22,home energy audit,1,1,true,false
+2026-03-29,heat pump,68,68,true,false
+2026-03-29,EV charger,20,20,true,false
+2026-03-29,solar panels,32,32,true,false
+2026-03-29,electric panel upgrade,0,<1,true,false
+2026-03-29,home energy audit,1,1,true,false
+2026-04-05,heat pump,83,83,true,false
+2026-04-05,EV charger,23,23,true,false
+2026-04-05,solar panels,33,33,true,false
+2026-04-05,electric panel upgrade,0,<1,true,false
+2026-04-05,home energy audit,1,1,true,false
+2026-04-12,heat pump,89,89,true,false
+2026-04-12,EV charger,25,25,true,false
+2026-04-12,solar panels,33,33,true,false
+2026-04-12,electric panel upgrade,0,<1,true,false
+2026-04-12,home energy audit,1,1,true,false
+2026-04-19,heat pump,68,68,true,false
+2026-04-19,EV charger,19,19,true,false
+2026-04-19,solar panels,32,32,true,false
+2026-04-19,electric panel upgrade,0,<1,true,false
+2026-04-19,home energy audit,1,1,true,false
+2026-04-26,heat pump,53,53,true,false
+2026-04-26,EV charger,16,16,true,false
+2026-04-26,solar panels,30,30,true,false
+2026-04-26,electric panel upgrade,0,<1,true,false
+2026-04-26,home energy audit,0,<1,true,false
+2026-05-03,heat pump,54,54,true,false
+2026-05-03,EV charger,17,17,true,false
+2026-05-03,solar panels,30,30,true,false
+2026-05-03,electric panel upgrade,0,<1,true,false
+2026-05-03,home energy audit,1,1,true,false
+2026-05-10,heat pump,77,77,true,false
+2026-05-10,EV charger,19,19,true,false
+2026-05-10,solar panels,32,32,true,false
+2026-05-10,electric panel upgrade,0,<1,true,false
+2026-05-10,home energy audit,1,1,true,false
+2026-05-17,heat pump,100,100,true,false
+2026-05-17,EV charger,25,25,true,false
+2026-05-17,solar panels,34,34,true,false
+2026-05-17,electric panel upgrade,0,<1,true,false
+2026-05-17,home energy audit,0,<1,true,false
+2026-05-24,heat pump,74,74,true,false
+2026-05-24,EV charger,20,20,true,false
+2026-05-24,solar panels,32,32,true,false
+2026-05-24,electric panel upgrade,0,<1,true,false
+2026-05-24,home energy audit,0,<1,true,false
+2026-05-31,heat pump,72,72,true,false
+2026-05-31,EV charger,19,19,true,false
+2026-05-31,solar panels,33,33,true,false
+2026-05-31,electric panel upgrade,0,<1,true,false
+2026-05-31,home energy audit,1,1,true,false
+2026-06-07,heat pump,87,87,true,false
+2026-06-07,EV charger,22,22,true,false
+2026-06-07,solar panels,34,34,true,false
+2026-06-07,electric panel upgrade,0,<1,true,false
+2026-06-07,home energy audit,1,1,true,false
+2026-06-14,heat pump,81,81,true,false
+2026-06-14,EV charger,21,21,true,false
+2026-06-14,solar panels,35,35,true,false
+2026-06-14,electric panel upgrade,0,<1,true,false
+2026-06-14,home energy audit,1,1,true,false
+2026-06-21,heat pump,78,78,true,false
+2026-06-21,EV charger,21,21,true,false
+2026-06-21,solar panels,39,39,true,false
+2026-06-21,electric panel upgrade,0,<1,true,false
+2026-06-21,home energy audit,1,1,true,false
+2026-06-28,heat pump,61,61,true,false
+2026-06-28,EV charger,16,16,true,false
+2026-06-28,solar panels,30,30,true,false
+2026-06-28,electric panel upgrade,0,<1,true,false
+2026-06-28,home energy audit,1,1,true,false
+2026-07-05,heat pump,55,55,true,false
+2026-07-05,EV charger,16,16,true,false
+2026-07-05,solar panels,29,29,true,false
+2026-07-05,electric panel upgrade,0,<1,true,false
+2026-07-05,home energy audit,1,1,true,false
+2026-07-12,heat pump,48,48,true,false
+2026-07-12,EV charger,13,13,true,false
+2026-07-12,solar panels,28,28,true,false
+2026-07-12,electric panel upgrade,0,<1,true,false
+2026-07-12,home energy audit,1,1,true,false
+2026-07-19,heat pump,51,51,true,false
+2026-07-19,EV charger,16,16,true,false
+2026-07-19,solar panels,25,25,true,false
+2026-07-19,electric panel upgrade,0,<1,true,false
+2026-07-19,home energy audit,0,<1,true,false
+2026-07-26,heat pump,44,44,true,false
+2026-07-26,EV charger,14,14,true,false
+2026-07-26,solar panels,28,28,true,false
+2026-07-26,electric panel upgrade,0,<1,true,false
+2026-07-26,home energy audit,0,<1,true,false
+2026-08-02,heat pump,41,41,true,false
+2026-08-02,EV charger,13,13,true,false
+2026-08-02,solar panels,33,33,true,false
+2026-08-02,electric panel upgrade,0,<1,true,false
+2026-08-02,home energy audit,0,<1,true,false
+2026-08-09,heat pump,42,42,true,false
+2026-08-09,EV charger,14,14,true,false
+2026-08-09,solar panels,81,81,true,false
+2026-08-09,electric panel upgrade,0,<1,true,false
+2026-08-09,home energy audit,0,<1,true,false
+2026-08-16,heat pump,40,40,true,false
+2026-08-16,EV charger,12,12,true,false
+2026-08-16,solar panels,51,51,true,false
+2026-08-16,electric panel upgrade,0,<1,true,false
+2026-08-16,home energy audit,0,<1,true,false
+2026-08-23,heat pump,35,35,true,false
+2026-08-23,EV charger,12,12,true,false
+2026-08-23,solar panels,39,39,true,false
+2026-08-23,electric panel upgrade,0,<1,true,false
+2026-08-23,home energy audit,0,<1,true,false
+2026-08-30,heat pump,38,38,true,false
+2026-08-30,EV charger,12,12,true,false
+2026-08-30,solar panels,40,40,true,false
+2026-08-30,electric panel upgrade,0,<1,true,false
+2026-08-30,home energy audit,0,<1,true,false
+2026-09-06,heat pump,37,37,true,false
+2026-09-06,EV charger,11,11,true,false
+2026-09-06,solar panels,64,64,true,false
+2026-09-06,electric panel upgrade,0,<1,true,false
+2026-09-06,home energy audit,0,<1,true,false
+2026-09-13,heat pump,37,37,true,false
+2026-09-13,EV charger,11,11,true,false
+2026-09-13,solar panels,28,28,true,false
+2026-09-13,electric panel upgrade,0,<1,true,false
+2026-09-13,home energy audit,0,<1,true,false
+2026-09-20,heat pump,37,37,true,false
+2026-09-20,EV charger,13,13,true,false
+2026-09-20,solar panels,23,23,true,false
+2026-09-20,electric panel upgrade,0,<1,true,false
+2026-09-20,home energy audit,0,<1,true,false
+2026-09-27,heat pump,30,30,true,false
+2026-09-27,EV charger,12,12,true,false
+2026-09-27,solar panels,21,21,true,false
+2026-09-27,electric panel upgrade,0,<1,true,false
+2026-09-27,home energy audit,0,<1,true,false
+2026-10-04,heat pump,32,32,true,false
+2026-10-04,EV charger,11,11,true,false
+2026-10-04,solar panels,21,21,true,false
+2026-10-04,electric panel upgrade,0,<1,true,false
+2026-10-04,home energy audit,0,<1,true,false
+2026-10-11,heat pump,32,32,true,false
+2026-10-11,EV charger,10,10,true,false
+2026-10-11,solar panels,19,19,true,false
+2026-10-11,electric panel upgrade,0,<1,true,false
+2026-10-11,home energy audit,0,<1,true,false
+2026-10-18,heat pump,34,34,true,false
+2026-10-18,EV charger,10,10,true,false
+2026-10-18,solar panels,19,19,true,false
+2026-10-18,electric panel upgrade,0,<1,true,false
+2026-10-18,home energy audit,0,<1,true,false
+2026-10-25,heat pump,32,32,true,false
+2026-10-25,EV charger,11,11,true,false
+2026-10-25,solar panels,26,26,true,false
+2026-10-25,electric panel upgrade,0,<1,true,false
+2026-10-25,home energy audit,0,<1,true,false
+2026-11-01,heat pump,30,30,true,false
+2026-11-01,EV charger,11,11,true,false
+2026-11-01,solar panels,27,27,true,false
+2026-11-01,electric panel upgrade,0,<1,true,false
+2026-11-01,home energy audit,0,<1,true,false
+2026-11-08,heat pump,34,34,true,false
+2026-11-08,EV charger,9,9,true,false
+2026-11-08,solar panels,25,25,true,false
+2026-11-08,electric panel upgrade,0,<1,true,false
+2026-11-08,home energy audit,0,<1,true,false
+2026-11-15,heat pump,37,37,true,false
+2026-11-15,EV charger,10,10,true,false
+2026-11-15,solar panels,28,28,true,false
+2026-11-15,electric panel upgrade,1,1,true,false
+2026-11-15,home energy audit,0,<1,true,false
+2026-11-22,heat pump,35,35,true,false
+2026-11-22,EV charger,9,9,true,false
+2026-11-22,solar panels,21,21,true,false
+2026-11-22,electric panel upgrade,0,<1,true,false
+2026-11-22,home energy audit,0,<1,true,false

@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,repair cafe,5,5,true,false
+2024-12-01,small appliance repair,7,7,true,false
+2024-12-01,right to repair,22,22,true,false
+2024-12-01,appliance repair shop,1,1,true,false
+2024-12-01,sewing machine repair,25,25,true,false
+2024-12-08,repair cafe,6,6,true,false
+2024-12-08,small appliance repair,4,4,true,false
+2024-12-08,right to repair,22,22,true,false
+2024-12-08,appliance repair shop,0,0,false,false
+2024-12-08,sewing machine repair,23,23,true,false
+2024-12-15,repair cafe,6,6,true,false
+2024-12-15,small appliance repair,5,5,true,false
+2024-12-15,right to repair,19,19,true,false
+2024-12-15,appliance repair shop,3,3,true,false
+2024-12-15,sewing machine repair,21,21,true,false
+2024-12-22,repair cafe,4,4,true,false
+2024-12-22,small appliance repair,5,5,true,false
+2024-12-22,right to repair,15,15,true,false
+2024-12-22,appliance repair shop,2,2,true,false
+2024-12-22,sewing machine repair,21,21,true,false
+2024-12-29,repair cafe,5,5,true,false
+2024-12-29,small appliance repair,6,6,true,false
+2024-12-29,right to repair,15,15,true,false
+2024-12-29,appliance repair shop,2,2,true,false
+2024-12-29,sewing machine repair,28,28,true,false
+2025-01-05,repair cafe,6,6,true,false
+2025-01-05,small appliance repair,5,5,true,false
+2025-01-05,right to repair,17,17,true,false
+2025-01-05,appliance repair shop,0,0,false,false
+2025-01-05,sewing machine repair,24,24,true,false
+2025-01-12,repair cafe,7,7,true,false
+2025-01-12,small appliance repair,6,6,true,false
+2025-01-12,right to repair,22,22,true,false
+2025-01-12,appliance repair shop,2,2,true,false
+2025-01-12,sewing machine repair,26,26,true,false
+2025-01-19,repair cafe,14,14,true,false
+2025-01-19,small appliance repair,6,6,true,false
+2025-01-19,right to repair,21,21,true,false
+2025-01-19,appliance repair shop,2,2,true,false
+2025-01-19,sewing machine repair,26,26,true,false
+2025-01-26,repair cafe,10,10,true,false
+2025-01-26,small appliance repair,5,5,true,false
+2025-01-26,right to repair,20,20,true,false
+2025-01-26,appliance repair shop,0,0,false,false
+2025-01-26,sewing machine repair,26,26,true,false
+2025-02-02,repair cafe,8,8,true,false
+2025-02-02,small appliance repair,5,5,true,false
+2025-02-02,right to repair,22,22,true,false
+2025-02-02,appliance repair shop,2,2,true,false
+2025-02-02,sewing machine repair,23,23,true,false
+2025-02-09,repair cafe,9,9,true,false
+2025-02-09,small appliance repair,5,5,true,false
+2025-02-09,right to repair,25,25,true,false
+2025-02-09,appliance repair shop,2,2,true,false
+2025-02-09,sewing machine repair,23,23,true,false
+2025-02-16,repair cafe,10,10,true,false
+2025-02-16,small appliance repair,5,5,true,false
+2025-02-16,right to repair,23,23,true,false
+2025-02-16,appliance repair shop,0,0,false,false
+2025-02-16,sewing machine repair,25,25,true,false
+2025-02-23,repair cafe,9,9,true,false
+2025-02-23,small appliance repair,5,5,true,false
+2025-02-23,right to repair,26,26,true,false
+2025-02-23,appliance repair shop,2,2,true,false
+2025-02-23,sewing machine repair,24,24,true,false
+2025-03-02,repair cafe,8,8,true,false
+2025-03-02,small appliance repair,5,5,true,false
+2025-03-02,right to repair,26,26,true,false
+2025-03-02,appliance repair shop,0,0,false,false
+2025-03-02,sewing machine repair,28,28,true,false
+2025-03-09,repair cafe,10,10,true,false
+2025-03-09,small appliance repair,6,6,true,false
+2025-03-09,right to repair,23,23,true,false
+2025-03-09,appliance repair shop,2,2,true,false
+2025-03-09,sewing machine repair,23,23,true,false
+2025-03-16,repair cafe,9,9,true,false
+2025-03-16,small appliance repair,5,5,true,false
+2025-03-16,right to repair,21,21,true,false
+2025-03-16,appliance repair shop,2,2,true,false
+2025-03-16,sewing machine repair,25,25,true,false
+2025-03-23,repair cafe,8,8,true,false
+2025-03-23,small appliance repair,4,4,true,false
+2025-03-23,right to repair,24,24,true,false
+2025-03-23,appliance repair shop,0,0,false,false
+2025-03-23,sewing machine repair,23,23,true,false
+2025-03-30,repair cafe,8,8,true,false
+2025-03-30,small appliance repair,5,5,true,false
+2025-03-30,right to repair,23,23,true,false
+2025-03-30,appliance repair shop,2,2,true,false
+2025-03-30,sewing machine repair,21,21,true,false
+2025-04-06,repair cafe,8,8,true,false
+2025-04-06,small appliance repair,5,5,true,false
+2025-04-06,right to repair,26,26,true,false
+2025-04-06,appliance repair shop,0,0,false,false
+2025-04-06,sewing machine repair,25,25,true,false
+2025-04-13,repair cafe,9,9,true,false
+2025-04-13,small appliance repair,5,5,true,false
+2025-04-13,right to repair,21,21,true,false
+2025-04-13,appliance repair shop,0,0,false,false
+2025-04-13,sewing machine repair,20,20,true,false
+2025-04-20,repair cafe,9,9,true,false
+2025-04-20,small appliance repair,4,4,true,false
+2025-04-20,right to repair,22,22,true,false
+2025-04-20,appliance repair shop,2,2,true,false
+2025-04-20,sewing machine repair,20,20,true,false
+2025-04-27,repair cafe,11,11,true,false
+2025-04-27,small appliance repair,4,4,true,false
+2025-04-27,right to repair,25,25,true,false
+2025-04-27,appliance repair shop,2,2,true,false
+2025-04-27,sewing machine repair,22,22,true,false
+2025-05-04,repair cafe,13,13,true,false
+2025-05-04,small appliance repair,5,5,true,false
+2025-05-04,right to repair,25,25,true,false
+2025-05-04,appliance repair shop,3,3,true,false
+2025-05-04,sewing machine repair,22,22,true,false
+2025-05-11,repair cafe,12,12,true,false
+2025-05-11,small appliance repair,4,4,true,false
+2025-05-11,right to repair,22,22,true,false
+2025-05-11,appliance repair shop,0,0,false,false
+2025-05-11,sewing machine repair,19,19,true,false
+2025-05-18,repair cafe,6,6,true,false
+2025-05-18,small appliance repair,4,4,true,false
+2025-05-18,right to repair,18,18,true,false
+2025-05-18,appliance repair shop,1,1,true,false
+2025-05-18,sewing machine repair,22,22,true,false
+2025-05-25,repair cafe,8,8,true,false
+2025-05-25,small appliance repair,6,6,true,false
+2025-05-25,right to repair,23,23,true,false
+2025-05-25,appliance repair shop,2,2,true,false
+2025-05-25,sewing machine repair,22,22,true,false
+2025-06-01,repair cafe,9,9,true,false
+2025-06-01,small appliance repair,6,6,true,false
+2025-06-01,right to repair,23,23,true,false
+2025-06-01,appliance repair shop,0,0,false,false
+2025-06-01,sewing machine repair,22,22,true,false
+2025-06-08,repair cafe,12,12,true,false
+2025-06-08,small appliance repair,4,4,true,false
+2025-06-08,right to repair,24,24,true,false
+2025-06-08,appliance repair shop,2,2,true,false
+2025-06-08,sewing machine repair,23,23,true,false
+2025-06-15,repair cafe,13,13,true,false
+2025-06-15,small appliance repair,5,5,true,false
+2025-06-15,right to repair,29,29,true,false
+2025-06-15,appliance repair shop,2,2,true,false
+2025-06-15,sewing machine repair,22,22,true,false
+2025-06-22,repair cafe,11,11,true,false
+2025-06-22,small appliance repair,7,7,true,false
+2025-06-22,right to repair,27,27,true,false
+2025-06-22,appliance repair shop,0,0,false,false
+2025-06-22,sewing machine repair,24,24,true,false
+2025-06-29,repair cafe,11,11,true,false
+2025-06-29,small appliance repair,6,6,true,false
+2025-06-29,right to repair,21,21,true,false
+2025-06-29,appliance repair shop,0,0,false,false
+2025-06-29,sewing machine repair,22,22,true,false
+2025-07-06,repair cafe,21,21,true,false
+2025-07-06,small appliance repair,7,7,true,false
+2025-07-06,right to repair,27,27,true,false
+2025-07-06,appliance repair shop,3,3,true,false
+2025-07-06,sewing machine repair,25,25,true,false
+2025-07-13,repair cafe,20,20,true,false
+2025-07-13,small appliance repair,7,7,true,false
+2025-07-13,right to repair,26,26,true,false
+2025-07-13,appliance repair shop,4,4,true,false
+2025-07-13,sewing machine repair,28,28,true,false
+2025-07-20,repair cafe,27,27,true,false
+2025-07-20,small appliance repair,6,6,true,false
+2025-07-20,right to repair,32,32,true,false
+2025-07-20,appliance repair shop,3,3,true,false
+2025-07-20,sewing machine repair,23,23,true,false
+2025-07-27,repair cafe,23,23,true,false
+2025-07-27,small appliance repair,7,7,true,false
+2025-07-27,right to repair,31,31,true,false
+2025-07-27,appliance repair shop,2,2,true,false
+2025-07-27,sewing machine repair,26,26,true,false
+2025-08-03,repair cafe,14,14,true,false
+2025-08-03,small appliance repair,7,7,true,false
+2025-08-03,right to repair,28,28,true,false
+2025-08-03,appliance repair shop,2,2,true,false
+2025-08-03,sewing machine repair,23,23,true,false
+2025-08-10,repair cafe,12,12,true,false
+2025-08-10,small appliance repair,6,6,true,false
+2025-08-10,right to repair,28,28,true,false
+2025-08-10,appliance repair shop,3,3,true,false
+2025-08-10,sewing machine repair,25,25,true,false
+2025-08-17,repair cafe,10,10,true,false
+2025-08-17,small appliance repair,6,6,true,false
+2025-08-17,right to repair,26,26,true,false
+2025-08-17,appliance repair shop,3,3,true,false
+2025-08-17,sewing machine repair,26,26,true,false
+2025-08-24,repair cafe,10,10,true,false
+2025-08-24,small appliance repair,5,5,true,false
+2025-08-24,right to repair,27,27,true,false
+2025-08-24,appliance repair shop,2,2,true,false
+2025-08-24,sewing machine repair,24,24,true,false
+2025-08-31,repair cafe,8,8,true,false
+2025-08-31,small appliance repair,5,5,true,false
+2025-08-31,right to repair,27,27,true,false
+2025-08-31,appliance repair shop,2,2,true,false
+2025-08-31,sewing machine repair,23,23,true,false
+2025-09-07,repair cafe,8,8,true,false
+2025-09-07,small appliance repair,7,7,true,false
+2025-09-07,right to repair,25,25,true,false
+2025-09-07,appliance repair shop,0,0,false,false
+2025-09-07,sewing machine repair,24,24,true,false
+2025-09-14,repair cafe,7,7,true,false
+2025-09-14,small appliance repair,6,6,true,false
+2025-09-14,right to repair,36,36,true,false
+2025-09-14,appliance repair shop,2,2,true,false
+2025-09-14,sewing machine repair,23,23,true,false
+2025-09-21,repair cafe,8,8,true,false
+2025-09-21,small appliance repair,5,5,true,false
+2025-09-21,right to repair,37,37,true,false
+2025-09-21,appliance repair shop,3,3,true,false
+2025-09-21,sewing machine repair,23,23,true,false
+2025-09-28,repair cafe,9,9,true,false
+2025-09-28,small appliance repair,7,7,true,false
+2025-09-28,right to repair,36,36,true,false
+2025-09-28,appliance repair shop,3,3,true,false
+2025-09-28,sewing machine repair,21,21,true,false
+2025-10-05,repair cafe,7,7,true,false
+2025-10-05,small appliance repair,5,5,true,false
+2025-10-05,right to repair,35,35,true,false
+2025-10-05,appliance repair shop,2,2,true,false
+2025-10-05,sewing machine repair,24,24,true,false
+2025-10-12,repair cafe,9,9,true,false
+2025-10-12,small appliance repair,4,4,true,false
+2025-10-12,right to repair,32,32,true,false
+2025-10-12,appliance repair shop,2,2,true,false
+2025-10-12,sewing machine repair,24,24,true,false
+2025-10-19,repair cafe,9,9,true,false
+2025-10-19,small appliance repair,5,5,true,false
+2025-10-19,right to repair,37,37,true,false
+2025-10-19,appliance repair shop,0,0,false,false
+2025-10-19,sewing machine repair,24,24,true,false
+2025-10-26,repair cafe,11,11,true,false
+2025-10-26,small appliance repair,6,6,true,false
+2025-10-26,right to repair,37,37,true,false
+2025-10-26,appliance repair shop,2,2,true,false
+2025-10-26,sewing machine repair,23,23,true,false
+2025-11-02,repair cafe,13,13,true,false
+2025-11-02,small appliance repair,6,6,true,false
+2025-11-02,right to repair,42,42,true,false
+2025-11-02,appliance repair shop,3,3,true,false
+2025-11-02,sewing machine repair,25,25,true,false
+2025-11-09,repair cafe,14,14,true,false
+2025-11-09,small appliance repair,6,6,true,false
+2025-11-09,right to repair,40,40,true,false
+2025-11-09,appliance repair shop,3,3,true,false
+2025-11-09,sewing machine repair,26,26,true,false
+2025-11-16,repair cafe,14,14,true,false
+2025-11-16,small appliance repair,6,6,true,false
+2025-11-16,right to repair,42,42,true,false
+2025-11-16,appliance repair shop,3,3,true,false
+2025-11-16,sewing machine repair,22,22,true,false
+2025-11-23,repair cafe,15,15,true,false
+2025-11-23,small appliance repair,6,6,true,false
+2025-11-23,right to repair,32,32,true,false
+2025-11-23,appliance repair shop,4,4,true,false
+2025-11-23,sewing machine repair,23,23,true,false
+2025-11-30,repair cafe,19,19,true,false
+2025-11-30,small appliance repair,8,8,true,false
+2025-11-30,right to repair,40,40,true,false
+2025-11-30,appliance repair shop,3,3,true,false
+2025-11-30,sewing machine repair,27,27,true,false
+2025-12-07,repair cafe,17,17,true,false
+2025-12-07,small appliance repair,8,8,true,false
+2025-12-07,right to repair,47,47,true,false
+2025-12-07,appliance repair shop,0,0,false,false
+2025-12-07,sewing machine repair,23,23,true,false
+2025-12-14,repair cafe,17,17,true,false
+2025-12-14,small appliance repair,5,5,true,false
+2025-12-14,right to repair,39,39,true,false
+2025-12-14,appliance repair shop,2,2,true,false
+2025-12-14,sewing machine repair,22,22,true,false
+2025-12-21,repair cafe,16,16,true,false
+2025-12-21,small appliance repair,5,5,true,false
+2025-12-21,right to repair,29,29,true,false
+2025-12-21,appliance repair shop,2,2,true,false
+2025-12-21,sewing machine repair,21,21,true,false
+2025-12-28,repair cafe,21,21,true,false
+2025-12-28,small appliance repair,7,7,true,false
+2025-12-28,right to repair,37,37,true,false
+2025-12-28,appliance repair shop,3,3,true,false
+2025-12-28,sewing machine repair,28,28,true,false
+2026-01-04,repair cafe,18,18,true,false
+2026-01-04,small appliance repair,6,6,true,false
+2026-01-04,right to repair,37,37,true,false
+2026-01-04,appliance repair shop,2,2,true,false
+2026-01-04,sewing machine repair,27,27,true,false
+2026-01-11,repair cafe,23,23,true,false
+2026-01-11,small appliance repair,6,6,true,false
+2026-01-11,right to repair,40,40,true,false
+2026-01-11,appliance repair shop,2,2,true,false
+2026-01-11,sewing machine repair,27,27,true,false
+2026-01-18,repair cafe,22,22,true,false
+2026-01-18,small appliance repair,5,5,true,false
+2026-01-18,right to repair,40,40,true,false
+2026-01-18,appliance repair shop,2,2,true,false
+2026-01-18,sewing machine repair,22,22,true,false
+2026-01-25,repair cafe,28,28,true,false
+2026-01-25,small appliance repair,8,8,true,false
+2026-01-25,right to repair,48,48,true,false
+2026-01-25,appliance repair shop,3,3,true,false
+2026-01-25,sewing machine repair,25,25,true,false
+2026-02-01,repair cafe,29,29,true,false
+2026-02-01,small appliance repair,6,6,true,false
+2026-02-01,right to repair,48,48,true,false
+2026-02-01,appliance repair shop,3,3,true,false
+2026-02-01,sewing machine repair,24,24,true,false
+2026-02-08,repair cafe,28,28,true,false
+2026-02-08,small appliance repair,7,7,true,false
+2026-02-08,right to repair,49,49,true,false
+2026-02-08,appliance repair shop,2,2,true,false
+2026-02-08,sewing machine repair,23,23,true,false
+2026-02-15,repair cafe,23,23,true,false
+2026-02-15,small appliance repair,5,5,true,false
+2026-02-15,right to repair,54,54,true,false
+2026-02-15,appliance repair shop,2,2,true,false
+2026-02-15,sewing machine repair,24,24,true,false
+2026-02-22,repair cafe,26,26,true,false
+2026-02-22,small appliance repair,7,7,true,false
+2026-02-22,right to repair,58,58,true,false
+2026-02-22,appliance repair shop,2,2,true,false
+2026-02-22,sewing machine repair,25,25,true,false
+2026-03-01,repair cafe,19,19,true,false
+2026-03-01,small appliance repair,7,7,true,false
+2026-03-01,right to repair,52,52,true,false
+2026-03-01,appliance repair shop,2,2,true,false
+2026-03-01,sewing machine repair,24,24,true,false
+2026-03-08,repair cafe,20,20,true,false
+2026-03-08,small appliance repair,6,6,true,false
+2026-03-08,right to repair,47,47,true,false
+2026-03-08,appliance repair shop,2,2,true,false
+2026-03-08,sewing machine repair,24,24,true,false
+2026-03-15,repair cafe,25,25,true,false
+2026-03-15,small appliance repair,6,6,true,false
+2026-03-15,right to repair,53,53,true,false
+2026-03-15,appliance repair shop,3,3,true,false
+2026-03-15,sewing machine repair,23,23,true,false
+2026-03-22,repair cafe,22,22,true,false
+2026-03-22,small appliance repair,10,10,true,false
+2026-03-22,right to repair,53,53,true,false
+2026-03-22,appliance repair shop,2,2,true,false
+2026-03-22,sewing machine repair,26,26,true,false
+2026-03-29,repair cafe,33,33,true,false
+2026-03-29,small appliance repair,15,15,true,false
+2026-03-29,right to repair,57,57,true,false
+2026-03-29,appliance repair shop,1,1,true,false
+2026-03-29,sewing machine repair,33,33,true,false
+2026-04-05,repair cafe,48,48,true,false
+2026-04-05,small appliance repair,12,12,true,false
+2026-04-05,right to repair,75,75,true,false
+2026-04-05,appliance repair shop,2,2,true,false
+2026-04-05,sewing machine repair,34,34,true,false
+2026-04-12,repair cafe,55,55,true,false
+2026-04-12,small appliance repair,13,13,true,false
+2026-04-12,right to repair,69,69,true,false
+2026-04-12,appliance repair shop,6,6,true,false
+2026-04-12,sewing machine repair,35,35,true,false
+2026-04-19,repair cafe,41,41,true,false
+2026-04-19,small appliance repair,13,13,true,false
+2026-04-19,right to repair,62,62,true,false
+2026-04-19,appliance repair shop,4,4,true,false
+2026-04-19,sewing machine repair,33,33,true,false
+2026-04-26,repair cafe,36,36,true,false
+2026-04-26,small appliance repair,11,11,true,false
+2026-04-26,right to repair,61,61,true,false
+2026-04-26,appliance repair shop,3,3,true,false
+2026-04-26,sewing machine repair,28,28,true,false
+2026-05-03,repair cafe,45,45,true,false
+2026-05-03,small appliance repair,10,10,true,false
+2026-05-03,right to repair,63,63,true,false
+2026-05-03,appliance repair shop,4,4,true,false
+2026-05-03,sewing machine repair,28,28,true,false
+2026-05-10,repair cafe,40,40,true,false
+2026-05-10,small appliance repair,10,10,true,false
+2026-05-10,right to repair,66,66,true,false
+2026-05-10,appliance repair shop,4,4,true,false
+2026-05-10,sewing machine repair,32,32,true,false
+2026-05-17,repair cafe,37,37,true,false
+2026-05-17,small appliance repair,14,14,true,false
+2026-05-17,right to repair,67,67,true,false
+2026-05-17,appliance repair shop,2,2,true,false
+2026-05-17,sewing machine repair,35,35,true,false
+2026-05-24,repair cafe,36,36,true,false
+2026-05-24,small appliance repair,12,12,true,false
+2026-05-24,right to repair,66,66,true,false
+2026-05-24,appliance repair shop,3,3,true,false
+2026-05-24,sewing machine repair,32,32,true,false
+2026-05-31,repair cafe,30,30,true,false
+2026-05-31,small appliance repair,10,10,true,false
+2026-05-31,right to repair,71,71,true,false
+2026-05-31,appliance repair shop,2,2,true,false
+2026-05-31,sewing machine repair,26,26,true,false
+2026-06-07,repair cafe,78,78,true,false
+2026-06-07,small appliance repair,13,13,true,false
+2026-06-07,right to repair,100,100,true,false
+2026-06-07,appliance repair shop,6,6,true,false
+2026-06-07,sewing machine repair,28,28,true,false
+2026-06-14,repair cafe,86,86,true,false
+2026-06-14,small appliance repair,13,13,true,false
+2026-06-14,right to repair,100,100,true,false
+2026-06-14,appliance repair shop,6,6,true,false
+2026-06-14,sewing machine repair,32,32,true,false
+2026-06-21,repair cafe,55,55,true,false
+2026-06-21,small appliance repair,10,10,true,false
+2026-06-21,right to repair,68,68,true,false
+2026-06-21,appliance repair shop,5,5,true,false
+2026-06-21,sewing machine repair,33,33,true,false
+2026-06-28,repair cafe,25,25,true,false
+2026-06-28,small appliance repair,11,11,true,false
+2026-06-28,right to repair,86,86,true,false
+2026-06-28,appliance repair shop,4,4,true,false
+2026-06-28,sewing machine repair,23,23,true,false
+2026-07-05,repair cafe,25,25,true,false
+2026-07-05,small appliance repair,12,12,true,false
+2026-07-05,right to repair,65,65,true,false
+2026-07-05,appliance repair shop,3,3,true,false
+2026-07-05,sewing machine repair,25,25,true,false
+2026-07-12,repair cafe,17,17,true,false
+2026-07-12,small appliance repair,12,12,true,false
+2026-07-12,right to repair,46,46,true,false
+2026-07-12,appliance repair shop,2,2,true,false
+2026-07-12,sewing machine repair,26,26,true,false
+2026-07-19,repair cafe,15,15,true,false
+2026-07-19,small appliance repair,11,11,true,false
+2026-07-19,right to repair,40,40,true,false
+2026-07-19,appliance repair shop,3,3,true,false
+2026-07-19,sewing machine repair,24,24,true,false
+2026-07-26,repair cafe,15,15,true,false
+2026-07-26,small appliance repair,10,10,true,false
+2026-07-26,right to repair,36,36,true,false
+2026-07-26,appliance repair shop,4,4,true,false
+2026-07-26,sewing machine repair,24,24,true,false
+2026-08-02,repair cafe,13,13,true,false
+2026-08-02,small appliance repair,9,9,true,false
+2026-08-02,right to repair,33,33,true,false
+2026-08-02,appliance repair shop,3,3,true,false
+2026-08-02,sewing machine repair,25,25,true,false
+2026-08-09,repair cafe,11,11,true,false
+2026-08-09,small appliance repair,9,9,true,false
+2026-08-09,right to repair,39,39,true,false
+2026-08-09,appliance repair shop,3,3,true,false
+2026-08-09,sewing machine repair,23,23,true,false
+2026-08-16,repair cafe,13,13,true,false
+2026-08-16,small appliance repair,10,10,true,false
+2026-08-16,right to repair,33,33,true,false
+2026-08-16,appliance repair shop,3,3,true,false
+2026-08-16,sewing machine repair,24,24,true,false
+2026-08-23,repair cafe,11,11,true,false
+2026-08-23,small appliance repair,9,9,true,false
+2026-08-23,right to repair,34,34,true,false
+2026-08-23,appliance repair shop,2,2,true,false
+2026-08-23,sewing machine repair,22,22,true,false
+2026-08-30,repair cafe,10,10,true,false
+2026-08-30,small appliance repair,7,7,true,false
+2026-08-30,right to repair,64,64,true,false
+2026-08-30,appliance repair shop,0,0,false,false
+2026-08-30,sewing machine repair,27,27,true,false
+2026-09-06,repair cafe,11,11,true,false
+2026-09-06,small appliance repair,8,8,true,false
+2026-09-06,right to repair,39,39,true,false
+2026-09-06,appliance repair shop,2,2,true,false
+2026-09-06,sewing machine repair,22,22,true,false
+2026-09-13,repair cafe,9,9,true,false
+2026-09-13,small appliance repair,6,6,true,false
+2026-09-13,right to repair,41,41,true,false
+2026-09-13,appliance repair shop,0,0,false,false
+2026-09-13,sewing machine repair,22,22,true,false
+2026-09-20,repair cafe,12,12,true,false
+2026-09-20,small appliance repair,7,7,true,false
+2026-09-20,right to repair,47,47,true,false
+2026-09-20,appliance repair shop,0,0,false,false
+2026-09-20,sewing machine repair,23,23,true,false
+2026-09-27,repair cafe,11,11,true,false
+2026-09-27,small appliance repair,7,7,true,false
+2026-09-27,right to repair,44,44,true,false
+2026-09-27,appliance repair shop,3,3,true,false
+2026-09-27,sewing machine repair,19,19,true,false
+2026-10-04,repair cafe,10,10,true,false
+2026-10-04,small appliance repair,5,5,true,false
+2026-10-04,right to repair,38,38,true,false
+2026-10-04,appliance repair shop,3,3,true,false
+2026-10-04,sewing machine repair,21,21,true,false
+2026-10-11,repair cafe,12,12,true,false
+2026-10-11,small appliance repair,6,6,true,false
+2026-10-11,right to repair,44,44,true,false
+2026-10-11,appliance repair shop,2,2,true,false
+2026-10-11,sewing machine repair,25,25,true,false
+2026-10-18,repair cafe,9,9,true,false
+2026-10-18,small appliance repair,5,5,true,false
+2026-10-18,right to repair,41,41,true,false
+2026-10-18,appliance repair shop,2,2,true,false
+2026-10-18,sewing machine repair,22,22,true,false
+2026-10-25,repair cafe,10,10,true,false
+2026-10-25,small appliance repair,4,4,true,false
+2026-10-25,right to repair,38,38,true,false
+2026-10-25,appliance repair shop,2,2,true,false
+2026-10-25,sewing machine repair,19,19,true,false
+2026-11-01,repair cafe,14,14,true,false
+2026-11-01,small appliance repair,6,6,true,false
+2026-11-01,right to repair,46,46,true,false
+2026-11-01,appliance repair shop,3,3,true,false
+2026-11-01,sewing machine repair,23,23,true,false
+2026-11-08,repair cafe,10,10,true,false
+2026-11-08,small appliance repair,6,6,true,false
+2026-11-08,right to repair,40,40,true,false
+2026-11-08,appliance repair shop,2,2,true,false
+2026-11-08,sewing machine repair,26,26,true,false
+2026-11-15,repair cafe,10,10,true,false
+2026-11-15,small appliance repair,7,7,true,false
+2026-11-15,right to repair,36,36,true,false
+2026-11-15,appliance repair shop,2,2,true,false
+2026-11-15,sewing machine repair,20,20,true,false
+2026-11-22,repair cafe,10,10,true,false
+2026-11-22,small appliance repair,6,6,true,false
+2026-11-22,right to repair,29,29,true,false
+2026-11-22,appliance repair shop,3,3,true,false
+2026-11-22,sewing machine repair,21,21,true,false

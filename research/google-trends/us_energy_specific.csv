@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,heat pump water heater,14,14,true,false
+2024-12-01,ductless heat pump,3,3,true,false
+2024-12-01,mini split heat pump,9,9,true,false
+2024-12-01,heat pump installation,5,5,true,false
+2024-12-01,heat pump rebate,3,3,true,false
+2024-12-08,heat pump water heater,13,13,true,false
+2024-12-08,ductless heat pump,3,3,true,false
+2024-12-08,mini split heat pump,7,7,true,false
+2024-12-08,heat pump installation,3,3,true,false
+2024-12-08,heat pump rebate,3,3,true,false
+2024-12-15,heat pump water heater,12,12,true,false
+2024-12-15,ductless heat pump,2,2,true,false
+2024-12-15,mini split heat pump,6,6,true,false
+2024-12-15,heat pump installation,3,3,true,false
+2024-12-15,heat pump rebate,2,2,true,false
+2024-12-22,heat pump water heater,13,13,true,false
+2024-12-22,ductless heat pump,2,2,true,false
+2024-12-22,mini split heat pump,6,6,true,false
+2024-12-22,heat pump installation,3,3,true,false
+2024-12-22,heat pump rebate,3,3,true,false
+2024-12-29,heat pump water heater,12,12,true,false
+2024-12-29,ductless heat pump,3,3,true,false
+2024-12-29,mini split heat pump,7,7,true,false
+2024-12-29,heat pump installation,3,3,true,false
+2024-12-29,heat pump rebate,3,3,true,false
+2025-01-05,heat pump water heater,13,13,true,false
+2025-01-05,ductless heat pump,3,3,true,false
+2025-01-05,mini split heat pump,9,9,true,false
+2025-01-05,heat pump installation,4,4,true,false
+2025-01-05,heat pump rebate,3,3,true,false
+2025-01-12,heat pump water heater,13,13,true,false
+2025-01-12,ductless heat pump,3,3,true,false
+2025-01-12,mini split heat pump,8,8,true,false
+2025-01-12,heat pump installation,7,7,true,false
+2025-01-12,heat pump rebate,3,3,true,false
+2025-01-19,heat pump water heater,14,14,true,false
+2025-01-19,ductless heat pump,3,3,true,false
+2025-01-19,mini split heat pump,11,11,true,false
+2025-01-19,heat pump installation,9,9,true,false
+2025-01-19,heat pump rebate,3,3,true,false
+2025-01-26,heat pump water heater,13,13,true,false
+2025-01-26,ductless heat pump,3,3,true,false
+2025-01-26,mini split heat pump,8,8,true,false
+2025-01-26,heat pump installation,8,8,true,false
+2025-01-26,heat pump rebate,3,3,true,false
+2025-02-02,heat pump water heater,12,12,true,false
+2025-02-02,ductless heat pump,3,3,true,false
+2025-02-02,mini split heat pump,7,7,true,false
+2025-02-02,heat pump installation,7,7,true,false
+2025-02-02,heat pump rebate,3,3,true,false
+2025-02-09,heat pump water heater,12,12,true,false
+2025-02-09,ductless heat pump,2,2,true,false
+2025-02-09,mini split heat pump,7,7,true,false
+2025-02-09,heat pump installation,8,8,true,false
+2025-02-09,heat pump rebate,2,2,true,false
+2025-02-16,heat pump water heater,14,14,true,false
+2025-02-16,ductless heat pump,3,3,true,false
+2025-02-16,mini split heat pump,8,8,true,false
+2025-02-16,heat pump installation,10,10,true,false
+2025-02-16,heat pump rebate,3,3,true,false
+2025-02-23,heat pump water heater,12,12,true,false
+2025-02-23,ductless heat pump,2,2,true,false
+2025-02-23,mini split heat pump,6,6,true,false
+2025-02-23,heat pump installation,8,8,true,false
+2025-02-23,heat pump rebate,3,3,true,false
+2025-03-02,heat pump water heater,12,12,true,false
+2025-03-02,ductless heat pump,2,2,true,false
+2025-03-02,mini split heat pump,7,7,true,false
+2025-03-02,heat pump installation,9,9,true,false
+2025-03-02,heat pump rebate,3,3,true,false
+2025-03-09,heat pump water heater,11,11,true,false
+2025-03-09,ductless heat pump,2,2,true,false
+2025-03-09,mini split heat pump,7,7,true,false
+2025-03-09,heat pump installation,7,7,true,false
+2025-03-09,heat pump rebate,2,2,true,false
+2025-03-16,heat pump water heater,12,12,true,false
+2025-03-16,ductless heat pump,3,3,true,false
+2025-03-16,mini split heat pump,7,7,true,false
+2025-03-16,heat pump installation,8,8,true,false
+2025-03-16,heat pump rebate,3,3,true,false
+2025-03-23,heat pump water heater,11,11,true,false
+2025-03-23,ductless heat pump,3,3,true,false
+2025-03-23,mini split heat pump,7,7,true,false
+2025-03-23,heat pump installation,9,9,true,false
+2025-03-23,heat pump rebate,3,3,true,false
+2025-03-30,heat pump water heater,12,12,true,false
+2025-03-30,ductless heat pump,3,3,true,false
+2025-03-30,mini split heat pump,8,8,true,false
+2025-03-30,heat pump installation,8,8,true,false
+2025-03-30,heat pump rebate,3,3,true,false
+2025-04-06,heat pump water heater,13,13,true,false
+2025-04-06,ductless heat pump,3,3,true,false
+2025-04-06,mini split heat pump,7,7,true,false
+2025-04-06,heat pump installation,8,8,true,false
+2025-04-06,heat pump rebate,3,3,true,false
+2025-04-13,heat pump water heater,12,12,true,false
+2025-04-13,ductless heat pump,3,3,true,false
+2025-04-13,mini split heat pump,7,7,true,false
+2025-04-13,heat pump installation,8,8,true,false
+2025-04-13,heat pump rebate,3,3,true,false
+2025-04-20,heat pump water heater,11,11,true,false
+2025-04-20,ductless heat pump,3,3,true,false
+2025-04-20,mini split heat pump,8,8,true,false
+2025-04-20,heat pump installation,9,9,true,false
+2025-04-20,heat pump rebate,3,3,true,false
+2025-04-27,heat pump water heater,10,10,true,false
+2025-04-27,ductless heat pump,3,3,true,false
+2025-04-27,mini split heat pump,9,9,true,false
+2025-04-27,heat pump installation,12,12,true,false
+2025-04-27,heat pump rebate,4,4,true,false
+2025-05-04,heat pump water heater,11,11,true,false
+2025-05-04,ductless heat pump,4,4,true,false
+2025-05-04,mini split heat pump,8,8,true,false
+2025-05-04,heat pump installation,12,12,true,false
+2025-05-04,heat pump rebate,3,3,true,false
+2025-05-11,heat pump water heater,11,11,true,false
+2025-05-11,ductless heat pump,3,3,true,false
+2025-05-11,mini split heat pump,8,8,true,false
+2025-05-11,heat pump installation,11,11,true,false
+2025-05-11,heat pump rebate,2,2,true,false
+2025-05-18,heat pump water heater,11,11,true,false
+2025-05-18,ductless heat pump,3,3,true,false
+2025-05-18,mini split heat pump,7,7,true,false
+2025-05-18,heat pump installation,9,9,true,false
+2025-05-18,heat pump rebate,3,3,true,false
+2025-05-25,heat pump water heater,10,10,true,false
+2025-05-25,ductless heat pump,3,3,true,false
+2025-05-25,mini split heat pump,7,7,true,false
+2025-05-25,heat pump installation,8,8,true,false
+2025-05-25,heat pump rebate,2,2,true,false
+2025-06-01,heat pump water heater,11,11,true,false
+2025-06-01,ductless heat pump,4,4,true,false
+2025-06-01,mini split heat pump,9,9,true,false
+2025-06-01,heat pump installation,10,10,true,false
+2025-06-01,heat pump rebate,3,3,true,false
+2025-06-08,heat pump water heater,11,11,true,false
+2025-06-08,ductless heat pump,3,3,true,false
+2025-06-08,mini split heat pump,9,9,true,false
+2025-06-08,heat pump installation,16,16,true,false
+2025-06-08,heat pump rebate,3,3,true,false
+2025-06-15,heat pump water heater,10,10,true,false
+2025-06-15,ductless heat pump,3,3,true,false
+2025-06-15,mini split heat pump,9,9,true,false
+2025-06-15,heat pump installation,14,14,true,false
+2025-06-15,heat pump rebate,3,3,true,false
+2025-06-22,heat pump water heater,11,11,true,false
+2025-06-22,ductless heat pump,4,4,true,false
+2025-06-22,mini split heat pump,13,13,true,false
+2025-06-22,heat pump installation,14,14,true,false
+2025-06-22,heat pump rebate,4,4,true,false
+2025-06-29,heat pump water heater,10,10,true,false
+2025-06-29,ductless heat pump,4,4,true,false
+2025-06-29,mini split heat pump,10,10,true,false
+2025-06-29,heat pump installation,16,16,true,false
+2025-06-29,heat pump rebate,4,4,true,false
+2025-07-06,heat pump water heater,12,12,true,false
+2025-07-06,ductless heat pump,4,4,true,false
+2025-07-06,mini split heat pump,9,9,true,false
+2025-07-06,heat pump installation,18,18,true,false
+2025-07-06,heat pump rebate,4,4,true,false
+2025-07-13,heat pump water heater,13,13,true,false
+2025-07-13,ductless heat pump,4,4,true,false
+2025-07-13,mini split heat pump,10,10,true,false
+2025-07-13,heat pump installation,18,18,true,false
+2025-07-13,heat pump rebate,4,4,true,false
+2025-07-20,heat pump water heater,14,14,true,false
+2025-07-20,ductless heat pump,4,4,true,false
+2025-07-20,mini split heat pump,10,10,true,false
+2025-07-20,heat pump installation,20,20,true,false
+2025-07-20,heat pump rebate,4,4,true,false
+2025-07-27,heat pump water heater,11,11,true,false
+2025-07-27,ductless heat pump,4,4,true,false
+2025-07-27,mini split heat pump,9,9,true,false
+2025-07-27,heat pump installation,18,18,true,false
+2025-07-27,heat pump rebate,5,5,true,false
+2025-08-03,heat pump water heater,11,11,true,false
+2025-08-03,ductless heat pump,3,3,true,false
+2025-08-03,mini split heat pump,9,9,true,false
+2025-08-03,heat pump installation,17,17,true,false
+2025-08-03,heat pump rebate,4,4,true,false
+2025-08-10,heat pump water heater,10,10,true,false
+2025-08-10,ductless heat pump,4,4,true,false
+2025-08-10,mini split heat pump,9,9,true,false
+2025-08-10,heat pump installation,16,16,true,false
+2025-08-10,heat pump rebate,3,3,true,false
+2025-08-17,heat pump water heater,11,11,true,false
+2025-08-17,ductless heat pump,3,3,true,false
+2025-08-17,mini split heat pump,7,7,true,false
+2025-08-17,heat pump installation,18,18,true,false
+2025-08-17,heat pump rebate,3,3,true,false
+2025-08-24,heat pump water heater,11,11,true,false
+2025-08-24,ductless heat pump,3,3,true,false
+2025-08-24,mini split heat pump,7,7,true,false
+2025-08-24,heat pump installation,18,18,true,false
+2025-08-24,heat pump rebate,3,3,true,false
+2025-08-31,heat pump water heater,12,12,true,false
+2025-08-31,ductless heat pump,4,4,true,false
+2025-08-31,mini split heat pump,8,8,true,false
+2025-08-31,heat pump installation,18,18,true,false
+2025-08-31,heat pump rebate,3,3,true,false
+2025-09-07,heat pump water heater,10,10,true,false
+2025-09-07,ductless heat pump,3,3,true,false
+2025-09-07,mini split heat pump,7,7,true,false
+2025-09-07,heat pump installation,13,13,true,false
+2025-09-07,heat pump rebate,3,3,true,false
+2025-09-14,heat pump water heater,13,13,true,false
+2025-09-14,ductless heat pump,2,2,true,false
+2025-09-14,mini split heat pump,6,6,true,false
+2025-09-14,heat pump installation,21,21,true,false
+2025-09-14,heat pump rebate,3,3,true,false
+2025-09-21,heat pump water heater,13,13,true,false
+2025-09-21,ductless heat pump,3,3,true,false
+2025-09-21,mini split heat pump,7,7,true,false
+2025-09-21,heat pump installation,23,23,true,false
+2025-09-21,heat pump rebate,3,3,true,false
+2025-09-28,heat pump water heater,12,12,true,false
+2025-09-28,ductless heat pump,2,2,true,false
+2025-09-28,mini split heat pump,6,6,true,false
+2025-09-28,heat pump installation,17,17,true,false
+2025-09-28,heat pump rebate,3,3,true,false
+2025-10-05,heat pump water heater,12,12,true,false
+2025-10-05,ductless heat pump,3,3,true,false
+2025-10-05,mini split heat pump,6,6,true,false
+2025-10-05,heat pump installation,21,21,true,false
+2025-10-05,heat pump rebate,3,3,true,false
+2025-10-12,heat pump water heater,13,13,true,false
+2025-10-12,ductless heat pump,2,2,true,false
+2025-10-12,mini split heat pump,7,7,true,false
+2025-10-12,heat pump installation,19,19,true,false
+2025-10-12,heat pump rebate,3,3,true,false
+2025-10-19,heat pump water heater,14,14,true,false
+2025-10-19,ductless heat pump,3,3,true,false
+2025-10-19,mini split heat pump,7,7,true,false
+2025-10-19,heat pump installation,21,21,true,false
+2025-10-19,heat pump rebate,3,3,true,false
+2025-10-26,heat pump water heater,15,15,true,false
+2025-10-26,ductless heat pump,3,3,true,false
+2025-10-26,mini split heat pump,9,9,true,false
+2025-10-26,heat pump installation,17,17,true,false
+2025-10-26,heat pump rebate,4,4,true,false
+2025-11-02,heat pump water heater,15,15,true,false
+2025-11-02,ductless heat pump,3,3,true,false
+2025-11-02,mini split heat pump,9,9,true,false
+2025-11-02,heat pump installation,17,17,true,false
+2025-11-02,heat pump rebate,4,4,true,false
+2025-11-09,heat pump water heater,16,16,true,false
+2025-11-09,ductless heat pump,4,4,true,false
+2025-11-09,mini split heat pump,8,8,true,false
+2025-11-09,heat pump installation,18,18,true,false
+2025-11-09,heat pump rebate,5,5,true,false
+2025-11-16,heat pump water heater,15,15,true,false
+2025-11-16,ductless heat pump,3,3,true,false
+2025-11-16,mini split heat pump,8,8,true,false
+2025-11-16,heat pump installation,20,20,true,false
+2025-11-16,heat pump rebate,4,4,true,false
+2025-11-23,heat pump water heater,14,14,true,false
+2025-11-23,ductless heat pump,3,3,true,false
+2025-11-23,mini split heat pump,7,7,true,false
+2025-11-23,heat pump installation,19,19,true,false
+2025-11-23,heat pump rebate,3,3,true,false
+2025-11-30,heat pump water heater,17,17,true,false
+2025-11-30,ductless heat pump,4,4,true,false
+2025-11-30,mini split heat pump,10,10,true,false
+2025-11-30,heat pump installation,16,16,true,false
+2025-11-30,heat pump rebate,5,5,true,false
+2025-12-07,heat pump water heater,15,15,true,false
+2025-12-07,ductless heat pump,3,3,true,false
+2025-12-07,mini split heat pump,9,9,true,false
+2025-12-07,heat pump installation,16,16,true,false
+2025-12-07,heat pump rebate,5,5,true,false
+2025-12-14,heat pump water heater,16,16,true,false
+2025-12-14,ductless heat pump,3,3,true,false
+2025-12-14,mini split heat pump,8,8,true,false
+2025-12-14,heat pump installation,17,17,true,false
+2025-12-14,heat pump rebate,4,4,true,false
+2025-12-21,heat pump water heater,15,15,true,false
+2025-12-21,ductless heat pump,3,3,true,false
+2025-12-21,mini split heat pump,7,7,true,false
+2025-12-21,heat pump installation,16,16,true,false
+2025-12-21,heat pump rebate,3,3,true,false
+2025-12-28,heat pump water heater,16,16,true,false
+2025-12-28,ductless heat pump,3,3,true,false
+2025-12-28,mini split heat pump,8,8,true,false
+2025-12-28,heat pump installation,14,14,true,false
+2025-12-28,heat pump rebate,4,4,true,false
+2026-01-04,heat pump water heater,14,14,true,false
+2026-01-04,ductless heat pump,3,3,true,false
+2026-01-04,mini split heat pump,7,7,true,false
+2026-01-04,heat pump installation,15,15,true,false
+2026-01-04,heat pump rebate,4,4,true,false
+2026-01-11,heat pump water heater,14,14,true,false
+2026-01-11,ductless heat pump,3,3,true,false
+2026-01-11,mini split heat pump,7,7,true,false
+2026-01-11,heat pump installation,15,15,true,false
+2026-01-11,heat pump rebate,3,3,true,false
+2026-01-18,heat pump water heater,18,18,true,false
+2026-01-18,ductless heat pump,3,3,true,false
+2026-01-18,mini split heat pump,9,9,true,false
+2026-01-18,heat pump installation,16,16,true,false
+2026-01-18,heat pump rebate,5,5,true,false
+2026-01-25,heat pump water heater,18,18,true,false
+2026-01-25,ductless heat pump,4,4,true,false
+2026-01-25,mini split heat pump,10,10,true,false
+2026-01-25,heat pump installation,17,17,true,false
+2026-01-25,heat pump rebate,3,3,true,false
+2026-02-01,heat pump water heater,17,17,true,false
+2026-02-01,ductless heat pump,3,3,true,false
+2026-02-01,mini split heat pump,9,9,true,false
+2026-02-01,heat pump installation,19,19,true,false
+2026-02-01,heat pump rebate,4,4,true,false
+2026-02-08,heat pump water heater,16,16,true,false
+2026-02-08,ductless heat pump,4,4,true,false
+2026-02-08,mini split heat pump,8,8,true,false
+2026-02-08,heat pump installation,20,20,true,false
+2026-02-08,heat pump rebate,4,4,true,false
+2026-02-15,heat pump water heater,15,15,true,false
+2026-02-15,ductless heat pump,4,4,true,false
+2026-02-15,mini split heat pump,8,8,true,false
+2026-02-15,heat pump installation,21,21,true,false
+2026-02-15,heat pump rebate,4,4,true,false
+2026-02-22,heat pump water heater,15,15,true,false
+2026-02-22,ductless heat pump,4,4,true,false
+2026-02-22,mini split heat pump,8,8,true,false
+2026-02-22,heat pump installation,20,20,true,false
+2026-02-22,heat pump rebate,4,4,true,false
+2026-03-01,heat pump water heater,18,18,true,false
+2026-03-01,ductless heat pump,4,4,true,false
+2026-03-01,mini split heat pump,8,8,true,false
+2026-03-01,heat pump installation,18,18,true,false
+2026-03-01,heat pump rebate,4,4,true,false
+2026-03-08,heat pump water heater,15,15,true,false
+2026-03-08,ductless heat pump,4,4,true,false
+2026-03-08,mini split heat pump,8,8,true,false
+2026-03-08,heat pump installation,19,19,true,false
+2026-03-08,heat pump rebate,4,4,true,false
+2026-03-15,heat pump water heater,15,15,true,false
+2026-03-15,ductless heat pump,6,6,true,false
+2026-03-15,mini split heat pump,11,11,true,false
+2026-03-15,heat pump installation,17,17,true,false
+2026-03-15,heat pump rebate,4,4,true,false
+2026-03-22,heat pump water heater,19,19,true,false
+2026-03-22,ductless heat pump,12,12,true,false
+2026-03-22,mini split heat pump,21,21,true,false
+2026-03-22,heat pump installation,17,17,true,false
+2026-03-22,heat pump rebate,5,5,true,false
+2026-03-29,heat pump water heater,26,26,true,false
+2026-03-29,ductless heat pump,37,37,true,false
+2026-03-29,mini split heat pump,56,56,true,false
+2026-03-29,heat pump installation,17,17,true,false
+2026-03-29,heat pump rebate,5,5,true,false
+2026-04-05,heat pump water heater,32,32,true,false
+2026-04-05,ductless heat pump,46,46,true,false
+2026-04-05,mini split heat pump,76,76,true,false
+2026-04-05,heat pump installation,18,18,true,false
+2026-04-05,heat pump rebate,5,5,true,false
+2026-04-12,heat pump water heater,32,32,true,false
+2026-04-12,ductless heat pump,60,60,true,false
+2026-04-12,mini split heat pump,92,92,true,false
+2026-04-12,heat pump installation,18,18,true,false
+2026-04-12,heat pump rebate,5,5,true,false
+2026-04-19,heat pump water heater,25,25,true,false
+2026-04-19,ductless heat pump,36,36,true,false
+2026-04-19,mini split heat pump,57,57,true,false
+2026-04-19,heat pump installation,17,17,true,false
+2026-04-19,heat pump rebate,5,5,true,false
+2026-04-26,heat pump water heater,21,21,true,false
+2026-04-26,ductless heat pump,22,22,true,false
+2026-04-26,mini split heat pump,37,37,true,false
+2026-04-26,heat pump installation,17,17,true,false
+2026-04-26,heat pump rebate,3,3,true,false
+2026-05-03,heat pump water heater,21,21,true,false
+2026-05-03,ductless heat pump,22,22,true,false
+2026-05-03,mini split heat pump,34,34,true,false
+2026-05-03,heat pump installation,20,20,true,false
+2026-05-03,heat pump rebate,4,4,true,false
+2026-05-10,heat pump water heater,31,31,true,false
+2026-05-10,ductless heat pump,44,44,true,false
+2026-05-10,mini split heat pump,66,66,true,false
+2026-05-10,heat pump installation,20,20,true,false
+2026-05-10,heat pump rebate,4,4,true,false
+2026-05-17,heat pump water heater,34,34,true,false
+2026-05-17,ductless heat pump,64,64,true,false
+2026-05-17,mini split heat pump,100,100,true,false
+2026-05-17,heat pump installation,23,23,true,false
+2026-05-17,heat pump rebate,5,5,true,false
+2026-05-24,heat pump water heater,27,27,true,false
+2026-05-24,ductless heat pump,34,34,true,false
+2026-05-24,mini split heat pump,58,58,true,false
+2026-05-24,heat pump installation,23,23,true,false
+2026-05-24,heat pump rebate,5,5,true,false
+2026-05-31,heat pump water heater,21,21,true,false
+2026-05-31,ductless heat pump,31,31,true,false
+2026-05-31,mini split heat pump,55,55,true,false
+2026-05-31,heat pump installation,22,22,true,false
+2026-05-31,heat pump rebate,5,5,true,false
+2026-06-07,heat pump water heater,28,28,true,false
+2026-06-07,ductless heat pump,51,51,true,false
+2026-06-07,mini split heat pump,85,85,true,false
+2026-06-07,heat pump installation,23,23,true,false
+2026-06-07,heat pump rebate,6,6,true,false
+2026-06-14,heat pump water heater,22,22,true,false
+2026-06-14,ductless heat pump,45,45,true,false
+2026-06-14,mini split heat pump,81,81,true,false
+2026-06-14,heat pump installation,25,25,true,false
+2026-06-14,heat pump rebate,5,5,true,false
+2026-06-21,heat pump water heater,23,23,true,false
+2026-06-21,ductless heat pump,38,38,true,false
+2026-06-21,mini split heat pump,66,66,true,false
+2026-06-21,heat pump installation,26,26,true,false
+2026-06-21,heat pump rebate,4,4,true,false
+2026-06-28,heat pump water heater,18,18,true,false
+2026-06-28,ductless heat pump,17,17,true,false
+2026-06-28,mini split heat pump,29,29,true,false
+2026-06-28,heat pump installation,26,26,true,false
+2026-06-28,heat pump rebate,6,6,true,false
+2026-07-05,heat pump water heater,15,15,true,false
+2026-07-05,ductless heat pump,13,13,true,false
+2026-07-05,mini split heat pump,22,22,true,false
+2026-07-05,heat pump installation,23,23,true,false
+2026-07-05,heat pump rebate,5,5,true,false
+2026-07-12,heat pump water heater,12,12,true,false
+2026-07-12,ductless heat pump,6,6,true,false
+2026-07-12,mini split heat pump,12,12,true,false
+2026-07-12,heat pump installation,20,20,true,false
+2026-07-12,heat pump rebate,4,4,true,false
+2026-07-19,heat pump water heater,15,15,true,false
+2026-07-19,ductless heat pump,7,7,true,false
+2026-07-19,mini split heat pump,13,13,true,false
+2026-07-19,heat pump installation,24,24,true,false
+2026-07-19,heat pump rebate,4,4,true,false
+2026-07-26,heat pump water heater,12,12,true,false
+2026-07-26,ductless heat pump,7,7,true,false
+2026-07-26,mini split heat pump,11,11,true,false
+2026-07-26,heat pump installation,26,26,true,false
+2026-07-26,heat pump rebate,3,3,true,false
+2026-08-02,heat pump water heater,12,12,true,false
+2026-08-02,ductless heat pump,6,6,true,false
+2026-08-02,mini split heat pump,11,11,true,false
+2026-08-02,heat pump installation,19,19,true,false
+2026-08-02,heat pump rebate,3,3,true,false
+2026-08-09,heat pump water heater,13,13,true,false
+2026-08-09,ductless heat pump,6,6,true,false
+2026-08-09,mini split heat pump,11,11,true,false
+2026-08-09,heat pump installation,21,21,true,false
+2026-08-09,heat pump rebate,4,4,true,false
+2026-08-16,heat pump water heater,13,13,true,false
+2026-08-16,ductless heat pump,6,6,true,false
+2026-08-16,mini split heat pump,11,11,true,false
+2026-08-16,heat pump installation,20,20,true,false
+2026-08-16,heat pump rebate,3,3,true,false
+2026-08-23,heat pump water heater,13,13,true,false
+2026-08-23,ductless heat pump,5,5,true,false
+2026-08-23,mini split heat pump,9,9,true,false
+2026-08-23,heat pump installation,18,18,true,false
+2026-08-23,heat pump rebate,3,3,true,false
+2026-08-30,heat pump water heater,12,12,true,false
+2026-08-30,ductless heat pump,6,6,true,false
+2026-08-30,mini split heat pump,10,10,true,false
+2026-08-30,heat pump installation,20,20,true,false
+2026-08-30,heat pump rebate,3,3,true,false
+2026-09-06,heat pump water heater,10,10,true,false
+2026-09-06,ductless heat pump,5,5,true,false
+2026-09-06,mini split heat pump,10,10,true,false
+2026-09-06,heat pump installation,18,18,true,false
+2026-09-06,heat pump rebate,2,2,true,false
+2026-09-13,heat pump water heater,12,12,true,false
+2026-09-13,ductless heat pump,5,5,true,false
+2026-09-13,mini split heat pump,9,9,true,false
+2026-09-13,heat pump installation,19,19,true,false
+2026-09-13,heat pump rebate,3,3,true,false
+2026-09-20,heat pump water heater,11,11,true,false
+2026-09-20,ductless heat pump,6,6,true,false
+2026-09-20,mini split heat pump,11,11,true,false
+2026-09-20,heat pump installation,20,20,true,false
+2026-09-20,heat pump rebate,3,3,true,false
+2026-09-27,heat pump water heater,12,12,true,false
+2026-09-27,ductless heat pump,5,5,true,false
+2026-09-27,mini split heat pump,9,9,true,false
+2026-09-27,heat pump installation,15,15,true,false
+2026-09-27,heat pump rebate,3,3,true,false
+2026-10-04,heat pump water heater,12,12,true,false
+2026-10-04,ductless heat pump,5,5,true,false
+2026-10-04,mini split heat pump,9,9,true,false
+2026-10-04,heat pump installation,15,15,true,false
+2026-10-04,heat pump rebate,3,3,true,false
+2026-10-11,heat pump water heater,13,13,true,false
+2026-10-11,ductless heat pump,6,6,true,false
+2026-10-11,mini split heat pump,10,10,true,false
+2026-10-11,heat pump installation,16,16,true,false
+2026-10-11,heat pump rebate,3,3,true,false
+2026-10-18,heat pump water heater,12,12,true,false
+2026-10-18,ductless heat pump,5,5,true,false
+2026-10-18,mini split heat pump,9,9,true,false
+2026-10-18,heat pump installation,17,17,true,false
+2026-10-18,heat pump rebate,3,3,true,false
+2026-10-25,heat pump water heater,12,12,true,false
+2026-10-25,ductless heat pump,6,6,true,false
+2026-10-25,mini split heat pump,9,9,true,false
+2026-10-25,heat pump installation,17,17,true,false
+2026-10-25,heat pump rebate,2,2,true,false
+2026-11-01,heat pump water heater,13,13,true,false
+2026-11-01,ductless heat pump,5,5,true,false
+2026-11-01,mini split heat pump,8,8,true,false
+2026-11-01,heat pump installation,17,17,true,false
+2026-11-01,heat pump rebate,3,3,true,false
+2026-11-08,heat pump water heater,12,12,true,false
+2026-11-08,ductless heat pump,5,5,true,false
+2026-11-08,mini split heat pump,9,9,true,false
+2026-11-08,heat pump installation,17,17,true,false
+2026-11-08,heat pump rebate,3,3,true,false
+2026-11-15,heat pump water heater,11,11,true,false
+2026-11-15,ductless heat pump,5,5,true,false
+2026-11-15,mini split heat pump,9,9,true,false
+2026-11-15,heat pump installation,18,18,true,false
+2026-11-15,heat pump rebate,2,2,true,false
+2026-11-22,heat pump water heater,11,11,true,false
+2026-11-22,ductless heat pump,5,5,true,false
+2026-11-22,mini split heat pump,8,8,true,false
+2026-11-22,heat pump installation,19,19,true,false
+2026-11-22,heat pump rebate,2,2,true,false

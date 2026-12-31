@@ -1,0 +1,38 @@
+[
+  {
+    "geo": "IE",
+    "terms": [
+      "St Brigid's cross",
+      "St Brigid's Day"
+    ],
+    "window": "2022-01-01 2026-12-26",
+    "search_type": "web",
+    "category": 0,
+    "checked_utc": "2026-12-31T00:31:41.006319+00:00",
+    "explore_http": 429
+  },
+  {
+    "geo": "JP",
+    "terms": [
+      "七草粥",
+      "春の七草"
+    ],
+    "window": "2022-01-01 2026-12-26",
+    "search_type": "web",
+    "category": 0,
+    "checked_utc": "2026-12-31T00:31:41.007277+00:00",
+    "explore_http": 429
+  },
+  {
+    "geo": "JP",
+    "terms": [
+      "バレンタイン チョコ",
+      "ボンボンショコラ"
+    ],
+    "window": "2022-01-01 2026-12-26",
+    "search_type": "web",
+    "category": 0,
+    "checked_utc": "2026-12-31T00:31:41.007952+00:00",
+    "explore_http": 429
+  }
+]

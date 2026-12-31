@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,flood barrier,15,15,true,false
+2024-12-01,door flood barrier,0,0,false,false
+2024-12-01,flood barriers for home,0,0,false,false
+2024-12-01,garage flood barrier,0,0,false,false
+2024-12-01,flood protection for home,0,0,false,false
+2024-12-08,flood barrier,25,25,true,false
+2024-12-08,door flood barrier,0,0,false,false
+2024-12-08,flood barriers for home,0,0,false,false
+2024-12-08,garage flood barrier,0,0,false,false
+2024-12-08,flood protection for home,0,0,false,false
+2024-12-15,flood barrier,12,12,true,false
+2024-12-15,door flood barrier,0,0,false,false
+2024-12-15,flood barriers for home,0,0,false,false
+2024-12-15,garage flood barrier,0,0,false,false
+2024-12-15,flood protection for home,0,0,false,false
+2024-12-22,flood barrier,21,21,true,false
+2024-12-22,door flood barrier,0,0,false,false
+2024-12-22,flood barriers for home,0,0,false,false
+2024-12-22,garage flood barrier,0,0,false,false
+2024-12-22,flood protection for home,0,0,false,false
+2024-12-29,flood barrier,15,15,true,false
+2024-12-29,door flood barrier,0,0,false,false
+2024-12-29,flood barriers for home,0,0,false,false
+2024-12-29,garage flood barrier,0,0,false,false
+2024-12-29,flood protection for home,0,0,false,false
+2025-01-05,flood barrier,19,19,true,false
+2025-01-05,door flood barrier,0,0,false,false
+2025-01-05,flood barriers for home,0,0,false,false
+2025-01-05,garage flood barrier,0,0,false,false
+2025-01-05,flood protection for home,0,0,false,false
+2025-01-12,flood barrier,22,22,true,false
+2025-01-12,door flood barrier,0,0,false,false
+2025-01-12,flood barriers for home,0,0,false,false
+2025-01-12,garage flood barrier,0,0,false,false
+2025-01-12,flood protection for home,0,0,false,false
+2025-01-19,flood barrier,16,16,true,false
+2025-01-19,door flood barrier,0,0,false,false
+2025-01-19,flood barriers for home,0,0,false,false
+2025-01-19,garage flood barrier,0,0,false,false
+2025-01-19,flood protection for home,0,0,false,false
+2025-01-26,flood barrier,25,25,true,false
+2025-01-26,door flood barrier,0,0,false,false
+2025-01-26,flood barriers for home,0,0,false,false
+2025-01-26,garage flood barrier,0,0,false,false
+2025-01-26,flood protection for home,0,0,false,false
+2025-02-02,flood barrier,25,25,true,false
+2025-02-02,door flood barrier,0,0,false,false
+2025-02-02,flood barriers for home,0,0,false,false
+2025-02-02,garage flood barrier,0,0,false,false
+2025-02-02,flood protection for home,0,0,false,false
+2025-02-09,flood barrier,28,28,true,false
+2025-02-09,door flood barrier,0,0,false,false
+2025-02-09,flood barriers for home,0,0,false,false
+2025-02-09,garage flood barrier,6,6,true,false
+2025-02-09,flood protection for home,0,0,false,false
+2025-02-16,flood barrier,26,26,true,false
+2025-02-16,door flood barrier,0,0,false,false
+2025-02-16,flood barriers for home,0,0,false,false
+2025-02-16,garage flood barrier,0,0,false,false
+2025-02-16,flood protection for home,0,0,false,false
+2025-02-23,flood barrier,24,24,true,false
+2025-02-23,door flood barrier,0,0,false,false
+2025-02-23,flood barriers for home,0,0,false,false
+2025-02-23,garage flood barrier,0,0,false,false
+2025-02-23,flood protection for home,0,0,false,false
+2025-03-02,flood barrier,21,21,true,false
+2025-03-02,door flood barrier,0,0,false,false
+2025-03-02,flood barriers for home,0,0,false,false
+2025-03-02,garage flood barrier,0,0,false,false
+2025-03-02,flood protection for home,0,0,false,false
+2025-03-09,flood barrier,24,24,true,false
+2025-03-09,door flood barrier,0,0,false,false
+2025-03-09,flood barriers for home,0,0,false,false
+2025-03-09,garage flood barrier,0,0,false,false
+2025-03-09,flood protection for home,0,0,false,false
+2025-03-16,flood barrier,21,21,true,false
+2025-03-16,door flood barrier,0,0,false,false
+2025-03-16,flood barriers for home,0,0,false,false
+2025-03-16,garage flood barrier,0,0,false,false
+2025-03-16,flood protection for home,0,0,false,false
+2025-03-23,flood barrier,28,28,true,false
+2025-03-23,door flood barrier,0,0,false,false
+2025-03-23,flood barriers for home,0,0,false,false
+2025-03-23,garage flood barrier,0,0,false,false
+2025-03-23,flood protection for home,0,0,false,false
+2025-03-30,flood barrier,49,49,true,false
+2025-03-30,door flood barrier,6,6,true,false
+2025-03-30,flood barriers for home,0,0,false,false
+2025-03-30,garage flood barrier,0,0,false,false
+2025-03-30,flood protection for home,0,0,false,false
+2025-04-06,flood barrier,36,36,true,false
+2025-04-06,door flood barrier,0,0,false,false
+2025-04-06,flood barriers for home,0,0,false,false
+2025-04-06,garage flood barrier,0,0,false,false
+2025-04-06,flood protection for home,0,0,false,false
+2025-04-13,flood barrier,29,29,true,false
+2025-04-13,door flood barrier,0,0,false,false
+2025-04-13,flood barriers for home,0,0,false,false
+2025-04-13,garage flood barrier,0,0,false,false
+2025-04-13,flood protection for home,0,0,false,false
+2025-04-20,flood barrier,26,26,true,false
+2025-04-20,door flood barrier,0,0,false,false
+2025-04-20,flood barriers for home,0,0,false,false
+2025-04-20,garage flood barrier,0,0,false,false
+2025-04-20,flood protection for home,0,0,false,false
+2025-04-27,flood barrier,29,29,true,false
+2025-04-27,door flood barrier,0,0,false,false
+2025-04-27,flood barriers for home,0,0,false,false
+2025-04-27,garage flood barrier,0,0,false,false
+2025-04-27,flood protection for home,0,0,false,false
+2025-05-04,flood barrier,33,33,true,false
+2025-05-04,door flood barrier,0,0,false,false
+2025-05-04,flood barriers for home,0,0,false,false
+2025-05-04,garage flood barrier,0,0,false,false
+2025-05-04,flood protection for home,0,0,false,false
+2025-05-11,flood barrier,27,27,true,false
+2025-05-11,door flood barrier,0,0,false,false
+2025-05-11,flood barriers for home,0,0,false,false
+2025-05-11,garage flood barrier,0,0,false,false
+2025-05-11,flood protection for home,0,0,false,false
+2025-05-18,flood barrier,28,28,true,false
+2025-05-18,door flood barrier,0,0,false,false
+2025-05-18,flood barriers for home,0,0,false,false
+2025-05-18,garage flood barrier,0,0,false,false
+2025-05-18,flood protection for home,0,0,false,false
+2025-05-25,flood barrier,26,26,true,false
+2025-05-25,door flood barrier,0,0,false,false
+2025-05-25,flood barriers for home,0,0,false,false
+2025-05-25,garage flood barrier,0,0,false,false
+2025-05-25,flood protection for home,0,0,false,false
+2025-06-01,flood barrier,26,26,true,false
+2025-06-01,door flood barrier,0,0,false,false
+2025-06-01,flood barriers for home,0,0,false,false
+2025-06-01,garage flood barrier,0,0,false,false
+2025-06-01,flood protection for home,0,0,false,false
+2025-06-08,flood barrier,31,31,true,false
+2025-06-08,door flood barrier,0,0,false,false
+2025-06-08,flood barriers for home,0,0,false,false
+2025-06-08,garage flood barrier,0,0,false,false
+2025-06-08,flood protection for home,0,0,false,false
+2025-06-15,flood barrier,25,25,true,false
+2025-06-15,door flood barrier,0,0,false,false
+2025-06-15,flood barriers for home,0,0,false,false
+2025-06-15,garage flood barrier,0,0,false,false
+2025-06-15,flood protection for home,0,0,false,false
+2025-06-22,flood barrier,26,26,true,false
+2025-06-22,door flood barrier,0,0,false,false
+2025-06-22,flood barriers for home,0,0,false,false
+2025-06-22,garage flood barrier,0,0,false,false
+2025-06-22,flood protection for home,0,0,false,false
+2025-06-29,flood barrier,47,47,true,false
+2025-06-29,door flood barrier,0,0,false,false
+2025-06-29,flood barriers for home,0,0,false,false
+2025-06-29,garage flood barrier,0,0,false,false
+2025-06-29,flood protection for home,0,0,false,false
+2025-07-06,flood barrier,39,39,true,false
+2025-07-06,door flood barrier,7,7,true,false
+2025-07-06,flood barriers for home,0,0,false,false
+2025-07-06,garage flood barrier,0,0,false,false
+2025-07-06,flood protection for home,0,0,false,false
+2025-07-13,flood barrier,48,48,true,false
+2025-07-13,door flood barrier,0,0,false,false
+2025-07-13,flood barriers for home,0,0,false,false
+2025-07-13,garage flood barrier,0,0,false,false
+2025-07-13,flood protection for home,0,0,false,false
+2025-07-20,flood barrier,41,41,true,false
+2025-07-20,door flood barrier,0,0,false,false
+2025-07-20,flood barriers for home,0,0,false,false
+2025-07-20,garage flood barrier,0,0,false,false
+2025-07-20,flood protection for home,0,0,false,false
+2025-07-27,flood barrier,38,38,true,false
+2025-07-27,door flood barrier,6,6,true,false
+2025-07-27,flood barriers for home,0,0,false,false
+2025-07-27,garage flood barrier,0,0,false,false
+2025-07-27,flood protection for home,0,0,false,false
+2025-08-03,flood barrier,34,34,true,false
+2025-08-03,door flood barrier,0,0,false,false
+2025-08-03,flood barriers for home,0,0,false,false
+2025-08-03,garage flood barrier,0,0,false,false
+2025-08-03,flood protection for home,0,0,false,false
+2025-08-10,flood barrier,40,40,true,false
+2025-08-10,door flood barrier,0,0,false,false
+2025-08-10,flood barriers for home,0,0,false,false
+2025-08-10,garage flood barrier,0,0,false,false
+2025-08-10,flood protection for home,0,0,false,false
+2025-08-17,flood barrier,28,28,true,false
+2025-08-17,door flood barrier,0,0,false,false
+2025-08-17,flood barriers for home,0,0,false,false
+2025-08-17,garage flood barrier,0,0,false,false
+2025-08-17,flood protection for home,0,0,false,false
+2025-08-24,flood barrier,25,25,true,false
+2025-08-24,door flood barrier,6,6,true,false
+2025-08-24,flood barriers for home,0,0,false,false
+2025-08-24,garage flood barrier,0,0,false,false
+2025-08-24,flood protection for home,0,0,false,false
+2025-08-31,flood barrier,22,22,true,false
+2025-08-31,door flood barrier,0,0,false,false
+2025-08-31,flood barriers for home,0,0,false,false
+2025-08-31,garage flood barrier,0,0,false,false
+2025-08-31,flood protection for home,0,0,false,false
+2025-09-07,flood barrier,16,16,true,false
+2025-09-07,door flood barrier,0,0,false,false
+2025-09-07,flood barriers for home,0,0,false,false
+2025-09-07,garage flood barrier,0,0,false,false
+2025-09-07,flood protection for home,0,0,false,false
+2025-09-14,flood barrier,20,20,true,false
+2025-09-14,door flood barrier,0,0,false,false
+2025-09-14,flood barriers for home,0,0,false,false
+2025-09-14,garage flood barrier,0,0,false,false
+2025-09-14,flood protection for home,0,0,false,false
+2025-09-21,flood barrier,20,20,true,false
+2025-09-21,door flood barrier,0,0,false,false
+2025-09-21,flood barriers for home,0,0,false,false
+2025-09-21,garage flood barrier,0,0,false,false
+2025-09-21,flood protection for home,0,0,false,false
+2025-09-28,flood barrier,22,22,true,false
+2025-09-28,door flood barrier,0,0,false,false
+2025-09-28,flood barriers for home,0,0,false,false
+2025-09-28,garage flood barrier,0,0,false,false
+2025-09-28,flood protection for home,0,0,false,false
+2025-10-05,flood barrier,29,29,true,false
+2025-10-05,door flood barrier,0,0,false,false
+2025-10-05,flood barriers for home,0,0,false,false
+2025-10-05,garage flood barrier,0,0,false,false
+2025-10-05,flood protection for home,0,0,false,false
+2025-10-12,flood barrier,28,28,true,false
+2025-10-12,door flood barrier,0,0,false,false
+2025-10-12,flood barriers for home,0,0,false,false
+2025-10-12,garage flood barrier,0,0,false,false
+2025-10-12,flood protection for home,0,0,false,false
+2025-10-19,flood barrier,17,17,true,false
+2025-10-19,door flood barrier,0,0,false,false
+2025-10-19,flood barriers for home,0,0,false,false
+2025-10-19,garage flood barrier,0,0,false,false
+2025-10-19,flood protection for home,0,0,false,false
+2025-10-26,flood barrier,26,26,true,false
+2025-10-26,door flood barrier,7,7,true,false
+2025-10-26,flood barriers for home,0,0,false,false
+2025-10-26,garage flood barrier,0,0,false,false
+2025-10-26,flood protection for home,0,0,false,false
+2025-11-02,flood barrier,22,22,true,false
+2025-11-02,door flood barrier,0,0,false,false
+2025-11-02,flood barriers for home,0,0,false,false
+2025-11-02,garage flood barrier,0,0,false,false
+2025-11-02,flood protection for home,0,0,false,false
+2025-11-09,flood barrier,27,27,true,false
+2025-11-09,door flood barrier,0,0,false,false
+2025-11-09,flood barriers for home,0,0,false,false
+2025-11-09,garage flood barrier,0,0,false,false
+2025-11-09,flood protection for home,0,0,false,false
+2025-11-16,flood barrier,25,25,true,false
+2025-11-16,door flood barrier,0,0,false,false
+2025-11-16,flood barriers for home,0,0,false,false
+2025-11-16,garage flood barrier,0,0,false,false
+2025-11-16,flood protection for home,0,0,false,false
+2025-11-23,flood barrier,17,17,true,false
+2025-11-23,door flood barrier,0,0,false,false
+2025-11-23,flood barriers for home,0,0,false,false
+2025-11-23,garage flood barrier,0,0,false,false
+2025-11-23,flood protection for home,7,7,true,false
+2025-11-30,flood barrier,22,22,true,false
+2025-11-30,door flood barrier,0,0,false,false
+2025-11-30,flood barriers for home,0,0,false,false
+2025-11-30,garage flood barrier,0,0,false,false
+2025-11-30,flood protection for home,0,0,false,false
+2025-12-07,flood barrier,24,24,true,false
+2025-12-07,door flood barrier,0,0,false,false
+2025-12-07,flood barriers for home,0,0,false,false
+2025-12-07,garage flood barrier,0,0,false,false
+2025-12-07,flood protection for home,5,5,true,false
+2025-12-14,flood barrier,27,27,true,false
+2025-12-14,door flood barrier,0,0,false,false
+2025-12-14,flood barriers for home,0,0,false,false
+2025-12-14,garage flood barrier,0,0,false,false
+2025-12-14,flood protection for home,0,0,false,false
+2025-12-21,flood barrier,28,28,true,false
+2025-12-21,door flood barrier,0,0,false,false
+2025-12-21,flood barriers for home,0,0,false,false
+2025-12-21,garage flood barrier,0,0,false,false
+2025-12-21,flood protection for home,0,0,false,false
+2025-12-28,flood barrier,24,24,true,false
+2025-12-28,door flood barrier,0,0,false,false
+2025-12-28,flood barriers for home,0,0,false,false
+2025-12-28,garage flood barrier,0,0,false,false
+2025-12-28,flood protection for home,6,6,true,false
+2026-01-04,flood barrier,16,16,true,false
+2026-01-04,door flood barrier,0,0,false,false
+2026-01-04,flood barriers for home,0,0,false,false
+2026-01-04,garage flood barrier,0,0,false,false
+2026-01-04,flood protection for home,0,0,false,false
+2026-01-11,flood barrier,19,19,true,false
+2026-01-11,door flood barrier,0,0,false,false
+2026-01-11,flood barriers for home,0,0,false,false
+2026-01-11,garage flood barrier,0,0,false,false
+2026-01-11,flood protection for home,0,0,false,false
+2026-01-18,flood barrier,20,20,true,false
+2026-01-18,door flood barrier,0,0,false,false
+2026-01-18,flood barriers for home,0,0,false,false
+2026-01-18,garage flood barrier,0,0,false,false
+2026-01-18,flood protection for home,6,6,true,false
+2026-01-25,flood barrier,21,21,true,false
+2026-01-25,door flood barrier,0,0,false,false
+2026-01-25,flood barriers for home,0,0,false,false
+2026-01-25,garage flood barrier,0,0,false,false
+2026-01-25,flood protection for home,0,0,false,false
+2026-02-01,flood barrier,25,25,true,false
+2026-02-01,door flood barrier,0,0,false,false
+2026-02-01,flood barriers for home,0,0,false,false
+2026-02-01,garage flood barrier,0,0,false,false
+2026-02-01,flood protection for home,0,0,false,false
+2026-02-08,flood barrier,27,27,true,false
+2026-02-08,door flood barrier,0,0,false,false
+2026-02-08,flood barriers for home,0,0,false,false
+2026-02-08,garage flood barrier,0,0,false,false
+2026-02-08,flood protection for home,5,5,true,false
+2026-02-15,flood barrier,35,35,true,false
+2026-02-15,door flood barrier,0,0,false,false
+2026-02-15,flood barriers for home,0,0,false,false
+2026-02-15,garage flood barrier,0,0,false,false
+2026-02-15,flood protection for home,0,0,false,false
+2026-02-22,flood barrier,23,23,true,false
+2026-02-22,door flood barrier,0,0,false,false
+2026-02-22,flood barriers for home,0,0,false,false
+2026-02-22,garage flood barrier,0,0,false,false
+2026-02-22,flood protection for home,0,0,false,false
+2026-03-01,flood barrier,37,37,true,false
+2026-03-01,door flood barrier,0,0,false,false
+2026-03-01,flood barriers for home,0,0,false,false
+2026-03-01,garage flood barrier,0,0,false,false
+2026-03-01,flood protection for home,0,0,false,false
+2026-03-08,flood barrier,37,37,true,false
+2026-03-08,door flood barrier,0,0,false,false
+2026-03-08,flood barriers for home,0,0,false,false
+2026-03-08,garage flood barrier,0,0,false,false
+2026-03-08,flood protection for home,0,0,false,false
+2026-03-15,flood barrier,32,32,true,false
+2026-03-15,door flood barrier,0,0,false,false
+2026-03-15,flood barriers for home,0,0,false,false
+2026-03-15,garage flood barrier,0,0,false,false
+2026-03-15,flood protection for home,0,0,false,false
+2026-03-22,flood barrier,35,35,true,false
+2026-03-22,door flood barrier,0,0,false,false
+2026-03-22,flood barriers for home,0,0,false,false
+2026-03-22,garage flood barrier,0,0,false,false
+2026-03-22,flood protection for home,0,0,false,false
+2026-03-29,flood barrier,53,53,true,false
+2026-03-29,door flood barrier,6,6,true,false
+2026-03-29,flood barriers for home,0,0,false,false
+2026-03-29,garage flood barrier,0,0,false,false
+2026-03-29,flood protection for home,5,5,true,false
+2026-04-05,flood barrier,64,64,true,false
+2026-04-05,door flood barrier,7,7,true,false
+2026-04-05,flood barriers for home,0,0,false,false
+2026-04-05,garage flood barrier,0,0,false,false
+2026-04-05,flood protection for home,10,10,true,false
+2026-04-12,flood barrier,78,78,true,false
+2026-04-12,door flood barrier,9,9,true,false
+2026-04-12,flood barriers for home,0,0,false,false
+2026-04-12,garage flood barrier,0,0,false,false
+2026-04-12,flood protection for home,8,8,true,false
+2026-04-19,flood barrier,52,52,true,false
+2026-04-19,door flood barrier,7,7,true,false
+2026-04-19,flood barriers for home,0,0,false,false
+2026-04-19,garage flood barrier,0,0,false,false
+2026-04-19,flood protection for home,6,6,true,false
+2026-04-26,flood barrier,37,37,true,false
+2026-04-26,door flood barrier,6,6,true,false
+2026-04-26,flood barriers for home,0,0,false,false
+2026-04-26,garage flood barrier,0,0,false,false
+2026-04-26,flood protection for home,7,7,true,false
+2026-05-03,flood barrier,37,37,true,false
+2026-05-03,door flood barrier,6,6,true,false
+2026-05-03,flood barriers for home,0,0,false,false
+2026-05-03,garage flood barrier,0,0,false,false
+2026-05-03,flood protection for home,0,0,false,false
+2026-05-10,flood barrier,42,42,true,false
+2026-05-10,door flood barrier,8,8,true,false
+2026-05-10,flood barriers for home,0,0,false,false
+2026-05-10,garage flood barrier,0,0,false,false
+2026-05-10,flood protection for home,6,6,true,false
+2026-05-17,flood barrier,60,60,true,false
+2026-05-17,door flood barrier,14,14,true,false
+2026-05-17,flood barriers for home,0,0,false,false
+2026-05-17,garage flood barrier,12,12,true,false
+2026-05-17,flood protection for home,0,0,false,false
+2026-05-24,flood barrier,50,50,true,false
+2026-05-24,door flood barrier,6,6,true,false
+2026-05-24,flood barriers for home,0,0,false,false
+2026-05-24,garage flood barrier,0,0,false,false
+2026-05-24,flood protection for home,0,0,false,false
+2026-05-31,flood barrier,47,47,true,false
+2026-05-31,door flood barrier,6,6,true,false
+2026-05-31,flood barriers for home,0,0,false,false
+2026-05-31,garage flood barrier,0,0,false,false
+2026-05-31,flood protection for home,0,0,false,false
+2026-06-07,flood barrier,49,49,true,false
+2026-06-07,door flood barrier,0,0,false,false
+2026-06-07,flood barriers for home,0,0,false,false
+2026-06-07,garage flood barrier,0,0,false,false
+2026-06-07,flood protection for home,0,0,false,false
+2026-06-14,flood barrier,55,55,true,false
+2026-06-14,door flood barrier,7,7,true,false
+2026-06-14,flood barriers for home,0,0,false,false
+2026-06-14,garage flood barrier,0,0,false,false
+2026-06-14,flood protection for home,0,0,false,false
+2026-06-21,flood barrier,44,44,true,false
+2026-06-21,door flood barrier,7,7,true,false
+2026-06-21,flood barriers for home,0,0,false,false
+2026-06-21,garage flood barrier,6,6,true,false
+2026-06-21,flood protection for home,0,0,false,false
+2026-06-28,flood barrier,36,36,true,false
+2026-06-28,door flood barrier,0,0,false,false
+2026-06-28,flood barriers for home,0,0,false,false
+2026-06-28,garage flood barrier,0,0,false,false
+2026-06-28,flood protection for home,0,0,false,false
+2026-07-05,flood barrier,47,47,true,false
+2026-07-05,door flood barrier,6,6,true,false
+2026-07-05,flood barriers for home,0,0,false,false
+2026-07-05,garage flood barrier,0,0,false,false
+2026-07-05,flood protection for home,0,0,false,false
+2026-07-12,flood barrier,34,34,true,false
+2026-07-12,door flood barrier,0,0,false,false
+2026-07-12,flood barriers for home,0,0,false,false
+2026-07-12,garage flood barrier,0,0,false,false
+2026-07-12,flood protection for home,0,0,false,false
+2026-07-19,flood barrier,34,34,true,false
+2026-07-19,door flood barrier,0,0,false,false
+2026-07-19,flood barriers for home,0,0,false,false
+2026-07-19,garage flood barrier,0,0,false,false
+2026-07-19,flood protection for home,0,0,false,false
+2026-07-26,flood barrier,28,28,true,false
+2026-07-26,door flood barrier,0,0,false,false
+2026-07-26,flood barriers for home,0,0,false,false
+2026-07-26,garage flood barrier,0,0,false,false
+2026-07-26,flood protection for home,0,0,false,false
+2026-08-02,flood barrier,21,21,true,false
+2026-08-02,door flood barrier,0,0,false,false
+2026-08-02,flood barriers for home,0,0,false,false
+2026-08-02,garage flood barrier,0,0,false,false
+2026-08-02,flood protection for home,0,0,false,false
+2026-08-09,flood barrier,30,30,true,false
+2026-08-09,door flood barrier,0,0,false,false
+2026-08-09,flood barriers for home,0,0,false,false
+2026-08-09,garage flood barrier,0,0,false,false
+2026-08-09,flood protection for home,0,0,false,false
+2026-08-16,flood barrier,27,27,true,false
+2026-08-16,door flood barrier,0,0,false,false
+2026-08-16,flood barriers for home,0,0,false,false
+2026-08-16,garage flood barrier,0,0,false,false
+2026-08-16,flood protection for home,0,0,false,false
+2026-08-23,flood barrier,31,31,true,false
+2026-08-23,door flood barrier,0,0,false,false
+2026-08-23,flood barriers for home,0,0,false,false
+2026-08-23,garage flood barrier,0,0,false,false
+2026-08-23,flood protection for home,0,0,false,false
+2026-08-30,flood barrier,22,22,true,false
+2026-08-30,door flood barrier,0,0,false,false
+2026-08-30,flood barriers for home,0,0,false,false
+2026-08-30,garage flood barrier,0,0,false,false
+2026-08-30,flood protection for home,0,0,false,false
+2026-09-06,flood barrier,23,23,true,false
+2026-09-06,door flood barrier,0,0,false,false
+2026-09-06,flood barriers for home,0,0,false,false
+2026-09-06,garage flood barrier,0,0,false,false
+2026-09-06,flood protection for home,0,0,false,false
+2026-09-13,flood barrier,21,21,true,false
+2026-09-13,door flood barrier,0,0,false,false
+2026-09-13,flood barriers for home,0,0,false,false
+2026-09-13,garage flood barrier,0,0,false,false
+2026-09-13,flood protection for home,0,0,false,false
+2026-09-20,flood barrier,53,53,true,false
+2026-09-20,door flood barrier,0,0,false,false
+2026-09-20,flood barriers for home,0,0,false,false
+2026-09-20,garage flood barrier,0,0,false,false
+2026-09-20,flood protection for home,0,0,false,false
+2026-09-27,flood barrier,35,35,true,false
+2026-09-27,door flood barrier,0,0,false,false
+2026-09-27,flood barriers for home,0,0,false,false
+2026-09-27,garage flood barrier,0,0,false,false
+2026-09-27,flood protection for home,0,0,false,false
+2026-10-04,flood barrier,100,100,true,false
+2026-10-04,door flood barrier,0,0,false,false
+2026-10-04,flood barriers for home,0,0,false,false
+2026-10-04,garage flood barrier,0,0,false,false
+2026-10-04,flood protection for home,0,0,false,false
+2026-10-11,flood barrier,45,45,true,false
+2026-10-11,door flood barrier,0,0,false,false
+2026-10-11,flood barriers for home,0,0,false,false
+2026-10-11,garage flood barrier,0,0,false,false
+2026-10-11,flood protection for home,0,0,false,false
+2026-10-18,flood barrier,22,22,true,false
+2026-10-18,door flood barrier,0,0,false,false
+2026-10-18,flood barriers for home,0,0,false,false
+2026-10-18,garage flood barrier,0,0,false,false
+2026-10-18,flood protection for home,0,0,false,false
+2026-10-25,flood barrier,27,27,true,false
+2026-10-25,door flood barrier,0,0,false,false
+2026-10-25,flood barriers for home,0,0,false,false
+2026-10-25,garage flood barrier,0,0,false,false
+2026-10-25,flood protection for home,0,0,false,false
+2026-11-01,flood barrier,28,28,true,false
+2026-11-01,door flood barrier,0,0,false,false
+2026-11-01,flood barriers for home,0,0,false,false
+2026-11-01,garage flood barrier,0,0,false,false
+2026-11-01,flood protection for home,0,0,false,false
+2026-11-08,flood barrier,24,24,true,false
+2026-11-08,door flood barrier,0,0,false,false
+2026-11-08,flood barriers for home,0,0,false,false
+2026-11-08,garage flood barrier,0,0,false,false
+2026-11-08,flood protection for home,8,8,true,false
+2026-11-15,flood barrier,45,45,true,false
+2026-11-15,door flood barrier,0,0,false,false
+2026-11-15,flood barriers for home,0,0,false,false
+2026-11-15,garage flood barrier,0,0,false,false
+2026-11-15,flood protection for home,0,0,false,false
+2026-11-22,flood barrier,39,39,true,false
+2026-11-22,door flood barrier,8,8,true,false
+2026-11-22,flood barriers for home,0,0,false,false
+2026-11-22,garage flood barrier,0,0,false,false
+2026-11-22,flood protection for home,0,0,false,false

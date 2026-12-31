@@ -1,0 +1,143 @@
+[
+  {
+    "geo": "IE",
+    "checked_utc": "2026-12-31T00:33:07.916227+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "dunnes stores",
+        "time": "Wed, 30 Dec 2026 16:20:00 -0800"
+      },
+      {
+        "term": "new year's eve",
+        "time": "Wed, 30 Dec 2026 16:10:00 -0800"
+      },
+      {
+        "term": "florian wirtz",
+        "time": "Wed, 30 Dec 2026 15:10:00 -0800"
+      },
+      {
+        "term": "el nino",
+        "time": "Wed, 30 Dec 2026 14:50:00 -0800"
+      },
+      {
+        "term": "aston villa vs liverpool f.c. standings",
+        "time": "Wed, 30 Dec 2026 14:30:00 -0800"
+      },
+      {
+        "term": "fantasy football",
+        "time": "Wed, 30 Dec 2026 14:20:00 -0800"
+      },
+      {
+        "term": "ryan joyce",
+        "time": "Wed, 30 Dec 2026 14:00:00 -0800"
+      },
+      {
+        "term": "crystal palace f.c. vs afc bournemouth standings",
+        "time": "Wed, 30 Dec 2026 13:50:00 -0800"
+      },
+      {
+        "term": "manchester united f.c. standings",
+        "time": "Wed, 30 Dec 2026 13:30:00 -0800"
+      },
+      {
+        "term": "epl table",
+        "time": "Wed, 30 Dec 2026 13:20:00 -0800"
+      }
+    ]
+  },
+  {
+    "geo": "JP",
+    "checked_utc": "2026-12-31T00:33:07.916717+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "賀来千香子",
+        "time": "Wed, 30 Dec 2026 16:20:00 -0800"
+      },
+      {
+        "term": "リブート ドラマ",
+        "time": "Wed, 30 Dec 2026 16:20:00 -0800"
+      },
+      {
+        "term": "河本結",
+        "time": "Wed, 30 Dec 2026 16:20:00 -0800"
+      },
+      {
+        "term": "鈴木誠也",
+        "time": "Wed, 30 Dec 2026 16:20:00 -0800"
+      },
+      {
+        "term": "土屋太鳳",
+        "time": "Wed, 30 Dec 2026 16:20:00 -0800"
+      },
+      {
+        "term": "日曜劇場",
+        "time": "Wed, 30 Dec 2026 16:10:00 -0800"
+      },
+      {
+        "term": "アストン・ヴィラfc 対 リヴァプールfc",
+        "time": "Wed, 30 Dec 2026 16:10:00 -0800"
+      },
+      {
+        "term": "高速鉄道",
+        "time": "Wed, 30 Dec 2026 16:10:00 -0800"
+      },
+      {
+        "term": "かまいたち山内",
+        "time": "Wed, 30 Dec 2026 16:10:00 -0800"
+      },
+      {
+        "term": "長嶋 一茂",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      }
+    ]
+  },
+  {
+    "geo": "AU",
+    "checked_utc": "2026-12-31T00:33:07.917009+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "bulls vs celtics",
+        "time": "Wed, 30 Dec 2026 16:10:00 -0800"
+      },
+      {
+        "term": "surfing",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "raptors vs wizards",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "debt",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "aston villa vs liverpool f.c.",
+        "time": "Wed, 30 Dec 2026 15:40:00 -0800"
+      },
+      {
+        "term": "arrest warrant",
+        "time": "Wed, 30 Dec 2026 15:40:00 -0800"
+      },
+      {
+        "term": "pistons vs pelicans",
+        "time": "Wed, 30 Dec 2026 15:20:00 -0800"
+      },
+      {
+        "term": "nikita kucherov",
+        "time": "Wed, 30 Dec 2026 15:10:00 -0800"
+      },
+      {
+        "term": "airline",
+        "time": "Wed, 30 Dec 2026 15:10:00 -0800"
+      },
+      {
+        "term": "equifax",
+        "time": "Wed, 30 Dec 2026 14:50:00 -0800"
+      }
+    ]
+  }
+]

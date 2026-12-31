@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,aging in place,8,8,true,false
+2024-12-01,bathroom grab bar,4,4,true,false
+2024-12-01,grab bars,31,31,true,false
+2024-12-01,fall prevention,19,19,true,false
+2024-12-01,walk-in shower,8,8,true,false
+2024-12-08,aging in place,12,12,true,false
+2024-12-08,bathroom grab bar,3,3,true,false
+2024-12-08,grab bars,34,34,true,false
+2024-12-08,fall prevention,21,21,true,false
+2024-12-08,walk-in shower,7,7,true,false
+2024-12-15,aging in place,8,8,true,false
+2024-12-15,bathroom grab bar,3,3,true,false
+2024-12-15,grab bars,31,31,true,false
+2024-12-15,fall prevention,18,18,true,false
+2024-12-15,walk-in shower,7,7,true,false
+2024-12-22,aging in place,5,5,true,false
+2024-12-22,bathroom grab bar,3,3,true,false
+2024-12-22,grab bars,28,28,true,false
+2024-12-22,fall prevention,10,10,true,false
+2024-12-22,walk-in shower,7,7,true,false
+2024-12-29,aging in place,4,4,true,false
+2024-12-29,bathroom grab bar,3,3,true,false
+2024-12-29,grab bars,33,33,true,false
+2024-12-29,fall prevention,13,13,true,false
+2024-12-29,walk-in shower,11,11,true,false
+2025-01-05,aging in place,8,8,true,false
+2025-01-05,bathroom grab bar,3,3,true,false
+2025-01-05,grab bars,31,31,true,false
+2025-01-05,fall prevention,17,17,true,false
+2025-01-05,walk-in shower,13,13,true,false
+2025-01-12,aging in place,8,8,true,false
+2025-01-12,bathroom grab bar,3,3,true,false
+2025-01-12,grab bars,38,38,true,false
+2025-01-12,fall prevention,21,21,true,false
+2025-01-12,walk-in shower,9,9,true,false
+2025-01-19,aging in place,9,9,true,false
+2025-01-19,bathroom grab bar,4,4,true,false
+2025-01-19,grab bars,36,36,true,false
+2025-01-19,fall prevention,20,20,true,false
+2025-01-19,walk-in shower,10,10,true,false
+2025-01-26,aging in place,9,9,true,false
+2025-01-26,bathroom grab bar,3,3,true,false
+2025-01-26,grab bars,33,33,true,false
+2025-01-26,fall prevention,20,20,true,false
+2025-01-26,walk-in shower,11,11,true,false
+2025-02-02,aging in place,11,11,true,false
+2025-02-02,bathroom grab bar,2,2,true,false
+2025-02-02,grab bars,39,39,true,false
+2025-02-02,fall prevention,25,25,true,false
+2025-02-02,walk-in shower,11,11,true,false
+2025-02-09,aging in place,12,12,true,false
+2025-02-09,bathroom grab bar,3,3,true,false
+2025-02-09,grab bars,34,34,true,false
+2025-02-09,fall prevention,22,22,true,false
+2025-02-09,walk-in shower,11,11,true,false
+2025-02-16,aging in place,13,13,true,false
+2025-02-16,bathroom grab bar,3,3,true,false
+2025-02-16,grab bars,39,39,true,false
+2025-02-16,fall prevention,23,23,true,false
+2025-02-16,walk-in shower,12,12,true,false
+2025-02-23,aging in place,10,10,true,false
+2025-02-23,bathroom grab bar,4,4,true,false
+2025-02-23,grab bars,40,40,true,false
+2025-02-23,fall prevention,24,24,true,false
+2025-02-23,walk-in shower,11,11,true,false
+2025-03-02,aging in place,11,11,true,false
+2025-03-02,bathroom grab bar,4,4,true,false
+2025-03-02,grab bars,35,35,true,false
+2025-03-02,fall prevention,23,23,true,false
+2025-03-02,walk-in shower,11,11,true,false
+2025-03-09,aging in place,12,12,true,false
+2025-03-09,bathroom grab bar,4,4,true,false
+2025-03-09,grab bars,35,35,true,false
+2025-03-09,fall prevention,22,22,true,false
+2025-03-09,walk-in shower,10,10,true,false
+2025-03-16,aging in place,11,11,true,false
+2025-03-16,bathroom grab bar,3,3,true,false
+2025-03-16,grab bars,42,42,true,false
+2025-03-16,fall prevention,23,23,true,false
+2025-03-16,walk-in shower,9,9,true,false
+2025-03-23,aging in place,12,12,true,false
+2025-03-23,bathroom grab bar,4,4,true,false
+2025-03-23,grab bars,38,38,true,false
+2025-03-23,fall prevention,24,24,true,false
+2025-03-23,walk-in shower,11,11,true,false
+2025-03-30,aging in place,10,10,true,false
+2025-03-30,bathroom grab bar,3,3,true,false
+2025-03-30,grab bars,38,38,true,false
+2025-03-30,fall prevention,21,21,true,false
+2025-03-30,walk-in shower,10,10,true,false
+2025-04-06,aging in place,13,13,true,false
+2025-04-06,bathroom grab bar,3,3,true,false
+2025-04-06,grab bars,37,37,true,false
+2025-04-06,fall prevention,23,23,true,false
+2025-04-06,walk-in shower,12,12,true,false
+2025-04-13,aging in place,10,10,true,false
+2025-04-13,bathroom grab bar,4,4,true,false
+2025-04-13,grab bars,36,36,true,false
+2025-04-13,fall prevention,18,18,true,false
+2025-04-13,walk-in shower,9,9,true,false
+2025-04-20,aging in place,12,12,true,false
+2025-04-20,bathroom grab bar,3,3,true,false
+2025-04-20,grab bars,38,38,true,false
+2025-04-20,fall prevention,24,24,true,false
+2025-04-20,walk-in shower,9,9,true,false
+2025-04-27,aging in place,12,12,true,false
+2025-04-27,bathroom grab bar,4,4,true,false
+2025-04-27,grab bars,37,37,true,false
+2025-04-27,fall prevention,23,23,true,false
+2025-04-27,walk-in shower,10,10,true,false
+2025-05-04,aging in place,12,12,true,false
+2025-05-04,bathroom grab bar,4,4,true,false
+2025-05-04,grab bars,37,37,true,false
+2025-05-04,fall prevention,23,23,true,false
+2025-05-04,walk-in shower,8,8,true,false
+2025-05-11,aging in place,13,13,true,false
+2025-05-11,bathroom grab bar,4,4,true,false
+2025-05-11,grab bars,34,34,true,false
+2025-05-11,fall prevention,23,23,true,false
+2025-05-11,walk-in shower,8,8,true,false
+2025-05-18,aging in place,9,9,true,false
+2025-05-18,bathroom grab bar,3,3,true,false
+2025-05-18,grab bars,36,36,true,false
+2025-05-18,fall prevention,17,17,true,false
+2025-05-18,walk-in shower,11,11,true,false
+2025-05-25,aging in place,9,9,true,false
+2025-05-25,bathroom grab bar,4,4,true,false
+2025-05-25,grab bars,38,38,true,false
+2025-05-25,fall prevention,19,19,true,false
+2025-05-25,walk-in shower,8,8,true,false
+2025-06-01,aging in place,10,10,true,false
+2025-06-01,bathroom grab bar,3,3,true,false
+2025-06-01,grab bars,38,38,true,false
+2025-06-01,fall prevention,24,24,true,false
+2025-06-01,walk-in shower,9,9,true,false
+2025-06-08,aging in place,14,14,true,false
+2025-06-08,bathroom grab bar,4,4,true,false
+2025-06-08,grab bars,38,38,true,false
+2025-06-08,fall prevention,25,25,true,false
+2025-06-08,walk-in shower,12,12,true,false
+2025-06-15,aging in place,12,12,true,false
+2025-06-15,bathroom grab bar,3,3,true,false
+2025-06-15,grab bars,41,41,true,false
+2025-06-15,fall prevention,24,24,true,false
+2025-06-15,walk-in shower,12,12,true,false
+2025-06-22,aging in place,13,13,true,false
+2025-06-22,bathroom grab bar,3,3,true,false
+2025-06-22,grab bars,36,36,true,false
+2025-06-22,fall prevention,24,24,true,false
+2025-06-22,walk-in shower,12,12,true,false
+2025-06-29,aging in place,13,13,true,false
+2025-06-29,bathroom grab bar,3,3,true,false
+2025-06-29,grab bars,36,36,true,false
+2025-06-29,fall prevention,25,25,true,false
+2025-06-29,walk-in shower,9,9,true,false
+2025-07-06,aging in place,16,16,true,false
+2025-07-06,bathroom grab bar,5,5,true,false
+2025-07-06,grab bars,40,40,true,false
+2025-07-06,fall prevention,35,35,true,false
+2025-07-06,walk-in shower,16,16,true,false
+2025-07-13,aging in place,12,12,true,false
+2025-07-13,bathroom grab bar,4,4,true,false
+2025-07-13,grab bars,41,41,true,false
+2025-07-13,fall prevention,37,37,true,false
+2025-07-13,walk-in shower,13,13,true,false
+2025-07-20,aging in place,14,14,true,false
+2025-07-20,bathroom grab bar,4,4,true,false
+2025-07-20,grab bars,42,42,true,false
+2025-07-20,fall prevention,39,39,true,false
+2025-07-20,walk-in shower,15,15,true,false
+2025-07-27,aging in place,13,13,true,false
+2025-07-27,bathroom grab bar,3,3,true,false
+2025-07-27,grab bars,42,42,true,false
+2025-07-27,fall prevention,40,40,true,false
+2025-07-27,walk-in shower,13,13,true,false
+2025-08-03,aging in place,13,13,true,false
+2025-08-03,bathroom grab bar,4,4,true,false
+2025-08-03,grab bars,45,45,true,false
+2025-08-03,fall prevention,37,37,true,false
+2025-08-03,walk-in shower,14,14,true,false
+2025-08-10,aging in place,14,14,true,false
+2025-08-10,bathroom grab bar,4,4,true,false
+2025-08-10,grab bars,41,41,true,false
+2025-08-10,fall prevention,36,36,true,false
+2025-08-10,walk-in shower,13,13,true,false
+2025-08-17,aging in place,11,11,true,false
+2025-08-17,bathroom grab bar,4,4,true,false
+2025-08-17,grab bars,43,43,true,false
+2025-08-17,fall prevention,34,34,true,false
+2025-08-17,walk-in shower,15,15,true,false
+2025-08-24,aging in place,11,11,true,false
+2025-08-24,bathroom grab bar,4,4,true,false
+2025-08-24,grab bars,39,39,true,false
+2025-08-24,fall prevention,38,38,true,false
+2025-08-24,walk-in shower,13,13,true,false
+2025-08-31,aging in place,12,12,true,false
+2025-08-31,bathroom grab bar,4,4,true,false
+2025-08-31,grab bars,41,41,true,false
+2025-08-31,fall prevention,37,37,true,false
+2025-08-31,walk-in shower,12,12,true,false
+2025-09-07,aging in place,12,12,true,false
+2025-09-07,bathroom grab bar,5,5,true,false
+2025-09-07,grab bars,41,41,true,false
+2025-09-07,fall prevention,39,39,true,false
+2025-09-07,walk-in shower,13,13,true,false
+2025-09-14,aging in place,14,14,true,false
+2025-09-14,bathroom grab bar,4,4,true,false
+2025-09-14,grab bars,39,39,true,false
+2025-09-14,fall prevention,44,44,true,false
+2025-09-14,walk-in shower,16,16,true,false
+2025-09-21,aging in place,13,13,true,false
+2025-09-21,bathroom grab bar,3,3,true,false
+2025-09-21,grab bars,37,37,true,false
+2025-09-21,fall prevention,46,46,true,false
+2025-09-21,walk-in shower,13,13,true,false
+2025-09-28,aging in place,12,12,true,false
+2025-09-28,bathroom grab bar,3,3,true,false
+2025-09-28,grab bars,35,35,true,false
+2025-09-28,fall prevention,39,39,true,false
+2025-09-28,walk-in shower,12,12,true,false
+2025-10-05,aging in place,12,12,true,false
+2025-10-05,bathroom grab bar,3,3,true,false
+2025-10-05,grab bars,45,45,true,false
+2025-10-05,fall prevention,33,33,true,false
+2025-10-05,walk-in shower,12,12,true,false
+2025-10-12,aging in place,9,9,true,false
+2025-10-12,bathroom grab bar,3,3,true,false
+2025-10-12,grab bars,37,37,true,false
+2025-10-12,fall prevention,34,34,true,false
+2025-10-12,walk-in shower,13,13,true,false
+2025-10-19,aging in place,13,13,true,false
+2025-10-19,bathroom grab bar,3,3,true,false
+2025-10-19,grab bars,35,35,true,false
+2025-10-19,fall prevention,40,40,true,false
+2025-10-19,walk-in shower,13,13,true,false
+2025-10-26,aging in place,14,14,true,false
+2025-10-26,bathroom grab bar,4,4,true,false
+2025-10-26,grab bars,38,38,true,false
+2025-10-26,fall prevention,34,34,true,false
+2025-10-26,walk-in shower,13,13,true,false
+2025-11-02,aging in place,15,15,true,false
+2025-11-02,bathroom grab bar,3,3,true,false
+2025-11-02,grab bars,41,41,true,false
+2025-11-02,fall prevention,37,37,true,false
+2025-11-02,walk-in shower,12,12,true,false
+2025-11-09,aging in place,15,15,true,false
+2025-11-09,bathroom grab bar,4,4,true,false
+2025-11-09,grab bars,37,37,true,false
+2025-11-09,fall prevention,40,40,true,false
+2025-11-09,walk-in shower,14,14,true,false
+2025-11-16,aging in place,14,14,true,false
+2025-11-16,bathroom grab bar,3,3,true,false
+2025-11-16,grab bars,38,38,true,false
+2025-11-16,fall prevention,41,41,true,false
+2025-11-16,walk-in shower,16,16,true,false
+2025-11-23,aging in place,12,12,true,false
+2025-11-23,bathroom grab bar,3,3,true,false
+2025-11-23,grab bars,33,33,true,false
+2025-11-23,fall prevention,36,36,true,false
+2025-11-23,walk-in shower,12,12,true,false
+2025-11-30,aging in place,17,17,true,false
+2025-11-30,bathroom grab bar,2,2,true,false
+2025-11-30,grab bars,34,34,true,false
+2025-11-30,fall prevention,40,40,true,false
+2025-11-30,walk-in shower,12,12,true,false
+2025-12-07,aging in place,16,16,true,false
+2025-12-07,bathroom grab bar,3,3,true,false
+2025-12-07,grab bars,35,35,true,false
+2025-12-07,fall prevention,35,35,true,false
+2025-12-07,walk-in shower,13,13,true,false
+2025-12-14,aging in place,12,12,true,false
+2025-12-14,bathroom grab bar,3,3,true,false
+2025-12-14,grab bars,32,32,true,false
+2025-12-14,fall prevention,32,32,true,false
+2025-12-14,walk-in shower,13,13,true,false
+2025-12-21,aging in place,7,7,true,false
+2025-12-21,bathroom grab bar,2,2,true,false
+2025-12-21,grab bars,31,31,true,false
+2025-12-21,fall prevention,27,27,true,false
+2025-12-21,walk-in shower,11,11,true,false
+2025-12-28,aging in place,11,11,true,false
+2025-12-28,bathroom grab bar,4,4,true,false
+2025-12-28,grab bars,35,35,true,false
+2025-12-28,fall prevention,29,29,true,false
+2025-12-28,walk-in shower,15,15,true,false
+2026-01-04,aging in place,14,14,true,false
+2026-01-04,bathroom grab bar,4,4,true,false
+2026-01-04,grab bars,39,39,true,false
+2026-01-04,fall prevention,30,30,true,false
+2026-01-04,walk-in shower,15,15,true,false
+2026-01-11,aging in place,16,16,true,false
+2026-01-11,bathroom grab bar,3,3,true,false
+2026-01-11,grab bars,36,36,true,false
+2026-01-11,fall prevention,38,38,true,false
+2026-01-11,walk-in shower,15,15,true,false
+2026-01-18,aging in place,17,17,true,false
+2026-01-18,bathroom grab bar,3,3,true,false
+2026-01-18,grab bars,39,39,true,false
+2026-01-18,fall prevention,43,43,true,false
+2026-01-18,walk-in shower,17,17,true,false
+2026-01-25,aging in place,17,17,true,false
+2026-01-25,bathroom grab bar,4,4,true,false
+2026-01-25,grab bars,36,36,true,false
+2026-01-25,fall prevention,48,48,true,false
+2026-01-25,walk-in shower,13,13,true,false
+2026-02-01,aging in place,24,24,true,false
+2026-02-01,bathroom grab bar,4,4,true,false
+2026-02-01,grab bars,42,42,true,false
+2026-02-01,fall prevention,60,60,true,false
+2026-02-01,walk-in shower,14,14,true,false
+2026-02-08,aging in place,21,21,true,false
+2026-02-08,bathroom grab bar,5,5,true,false
+2026-02-08,grab bars,35,35,true,false
+2026-02-08,fall prevention,52,52,true,false
+2026-02-08,walk-in shower,14,14,true,false
+2026-02-15,aging in place,21,21,true,false
+2026-02-15,bathroom grab bar,4,4,true,false
+2026-02-15,grab bars,45,45,true,false
+2026-02-15,fall prevention,56,56,true,false
+2026-02-15,walk-in shower,16,16,true,false
+2026-02-22,aging in place,24,24,true,false
+2026-02-22,bathroom grab bar,5,5,true,false
+2026-02-22,grab bars,43,43,true,false
+2026-02-22,fall prevention,57,57,true,false
+2026-02-22,walk-in shower,17,17,true,false
+2026-03-01,aging in place,22,22,true,false
+2026-03-01,bathroom grab bar,4,4,true,false
+2026-03-01,grab bars,43,43,true,false
+2026-03-01,fall prevention,50,50,true,false
+2026-03-01,walk-in shower,15,15,true,false
+2026-03-08,aging in place,20,20,true,false
+2026-03-08,bathroom grab bar,6,6,true,false
+2026-03-08,grab bars,43,43,true,false
+2026-03-08,fall prevention,51,51,true,false
+2026-03-08,walk-in shower,14,14,true,false
+2026-03-15,aging in place,19,19,true,false
+2026-03-15,bathroom grab bar,4,4,true,false
+2026-03-15,grab bars,44,44,true,false
+2026-03-15,fall prevention,57,57,true,false
+2026-03-15,walk-in shower,18,18,true,false
+2026-03-22,aging in place,22,22,true,false
+2026-03-22,bathroom grab bar,4,4,true,false
+2026-03-22,grab bars,45,45,true,false
+2026-03-22,fall prevention,58,58,true,false
+2026-03-22,walk-in shower,24,24,true,false
+2026-03-29,aging in place,22,22,true,false
+2026-03-29,bathroom grab bar,6,6,true,false
+2026-03-29,grab bars,48,48,true,false
+2026-03-29,fall prevention,57,57,true,false
+2026-03-29,walk-in shower,20,20,true,false
+2026-04-05,aging in place,25,25,true,false
+2026-04-05,bathroom grab bar,6,6,true,false
+2026-04-05,grab bars,45,45,true,false
+2026-04-05,fall prevention,54,54,true,false
+2026-04-05,walk-in shower,19,19,true,false
+2026-04-12,aging in place,24,24,true,false
+2026-04-12,bathroom grab bar,8,8,true,false
+2026-04-12,grab bars,45,45,true,false
+2026-04-12,fall prevention,53,53,true,false
+2026-04-12,walk-in shower,21,21,true,false
+2026-04-19,aging in place,25,25,true,false
+2026-04-19,bathroom grab bar,7,7,true,false
+2026-04-19,grab bars,46,46,true,false
+2026-04-19,fall prevention,50,50,true,false
+2026-04-19,walk-in shower,21,21,true,false
+2026-04-26,aging in place,22,22,true,false
+2026-04-26,bathroom grab bar,5,5,true,false
+2026-04-26,grab bars,46,46,true,false
+2026-04-26,fall prevention,57,57,true,false
+2026-04-26,walk-in shower,18,18,true,false
+2026-05-03,aging in place,24,24,true,false
+2026-05-03,bathroom grab bar,4,4,true,false
+2026-05-03,grab bars,47,47,true,false
+2026-05-03,fall prevention,55,55,true,false
+2026-05-03,walk-in shower,17,17,true,false
+2026-05-10,aging in place,24,24,true,false
+2026-05-10,bathroom grab bar,6,6,true,false
+2026-05-10,grab bars,50,50,true,false
+2026-05-10,fall prevention,58,58,true,false
+2026-05-10,walk-in shower,21,21,true,false
+2026-05-17,aging in place,20,20,true,false
+2026-05-17,bathroom grab bar,7,7,true,false
+2026-05-17,grab bars,49,49,true,false
+2026-05-17,fall prevention,51,51,true,false
+2026-05-17,walk-in shower,23,23,true,false
+2026-05-24,aging in place,21,21,true,false
+2026-05-24,bathroom grab bar,4,4,true,false
+2026-05-24,grab bars,48,48,true,false
+2026-05-24,fall prevention,55,55,true,false
+2026-05-24,walk-in shower,18,18,true,false
+2026-05-31,aging in place,26,26,true,false
+2026-05-31,bathroom grab bar,4,4,true,false
+2026-05-31,grab bars,46,46,true,false
+2026-05-31,fall prevention,56,56,true,false
+2026-05-31,walk-in shower,18,18,true,false
+2026-06-07,aging in place,27,27,true,false
+2026-06-07,bathroom grab bar,6,6,true,false
+2026-06-07,grab bars,47,47,true,false
+2026-06-07,fall prevention,63,63,true,false
+2026-06-07,walk-in shower,19,19,true,false
+2026-06-14,aging in place,28,28,true,false
+2026-06-14,bathroom grab bar,5,5,true,false
+2026-06-14,grab bars,49,49,true,false
+2026-06-14,fall prevention,52,52,true,false
+2026-06-14,walk-in shower,19,19,true,false
+2026-06-21,aging in place,27,27,true,false
+2026-06-21,bathroom grab bar,6,6,true,false
+2026-06-21,grab bars,50,50,true,false
+2026-06-21,fall prevention,53,53,true,false
+2026-06-21,walk-in shower,20,20,true,false
+2026-06-28,aging in place,27,27,true,false
+2026-06-28,bathroom grab bar,4,4,true,false
+2026-06-28,grab bars,45,45,true,false
+2026-06-28,fall prevention,52,52,true,false
+2026-06-28,walk-in shower,16,16,true,false
+2026-07-05,aging in place,23,23,true,false
+2026-07-05,bathroom grab bar,7,7,true,false
+2026-07-05,grab bars,46,46,true,false
+2026-07-05,fall prevention,52,52,true,false
+2026-07-05,walk-in shower,18,18,true,false
+2026-07-12,aging in place,27,27,true,false
+2026-07-12,bathroom grab bar,5,5,true,false
+2026-07-12,grab bars,44,44,true,false
+2026-07-12,fall prevention,40,40,true,false
+2026-07-12,walk-in shower,14,14,true,false
+2026-07-19,aging in place,23,23,true,false
+2026-07-19,bathroom grab bar,5,5,true,false
+2026-07-19,grab bars,49,49,true,false
+2026-07-19,fall prevention,49,49,true,false
+2026-07-19,walk-in shower,18,18,true,false
+2026-07-26,aging in place,13,13,true,false
+2026-07-26,bathroom grab bar,4,4,true,false
+2026-07-26,grab bars,44,44,true,false
+2026-07-26,fall prevention,38,38,true,false
+2026-07-26,walk-in shower,15,15,true,false
+2026-08-02,aging in place,24,24,true,false
+2026-08-02,bathroom grab bar,3,3,true,false
+2026-08-02,grab bars,38,38,true,false
+2026-08-02,fall prevention,34,34,true,false
+2026-08-02,walk-in shower,15,15,true,false
+2026-08-09,aging in place,16,16,true,false
+2026-08-09,bathroom grab bar,5,5,true,false
+2026-08-09,grab bars,47,47,true,false
+2026-08-09,fall prevention,41,41,true,false
+2026-08-09,walk-in shower,17,17,true,false
+2026-08-16,aging in place,15,15,true,false
+2026-08-16,bathroom grab bar,4,4,true,false
+2026-08-16,grab bars,43,43,true,false
+2026-08-16,fall prevention,38,38,true,false
+2026-08-16,walk-in shower,18,18,true,false
+2026-08-23,aging in place,16,16,true,false
+2026-08-23,bathroom grab bar,4,4,true,false
+2026-08-23,grab bars,41,41,true,false
+2026-08-23,fall prevention,39,39,true,false
+2026-08-23,walk-in shower,17,17,true,false
+2026-08-30,aging in place,15,15,true,false
+2026-08-30,bathroom grab bar,4,4,true,false
+2026-08-30,grab bars,40,40,true,false
+2026-08-30,fall prevention,38,38,true,false
+2026-08-30,walk-in shower,16,16,true,false
+2026-09-06,aging in place,17,17,true,false
+2026-09-06,bathroom grab bar,3,3,true,false
+2026-09-06,grab bars,38,38,true,false
+2026-09-06,fall prevention,36,36,true,false
+2026-09-06,walk-in shower,14,14,true,false
+2026-09-13,aging in place,16,16,true,false
+2026-09-13,bathroom grab bar,4,4,true,false
+2026-09-13,grab bars,38,38,true,false
+2026-09-13,fall prevention,43,43,true,false
+2026-09-13,walk-in shower,14,14,true,false
+2026-09-20,aging in place,17,17,true,false
+2026-09-20,bathroom grab bar,4,4,true,false
+2026-09-20,grab bars,41,41,true,false
+2026-09-20,fall prevention,50,50,true,false
+2026-09-20,walk-in shower,12,12,true,false
+2026-09-27,aging in place,100,100,true,false
+2026-09-27,bathroom grab bar,4,4,true,false
+2026-09-27,grab bars,41,41,true,false
+2026-09-27,fall prevention,41,41,true,false
+2026-09-27,walk-in shower,14,14,true,false
+2026-10-04,aging in place,16,16,true,false
+2026-10-04,bathroom grab bar,4,4,true,false
+2026-10-04,grab bars,40,40,true,false
+2026-10-04,fall prevention,37,37,true,false
+2026-10-04,walk-in shower,14,14,true,false
+2026-10-11,aging in place,15,15,true,false
+2026-10-11,bathroom grab bar,4,4,true,false
+2026-10-11,grab bars,36,36,true,false
+2026-10-11,fall prevention,37,37,true,false
+2026-10-11,walk-in shower,14,14,true,false
+2026-10-18,aging in place,15,15,true,false
+2026-10-18,bathroom grab bar,3,3,true,false
+2026-10-18,grab bars,40,40,true,false
+2026-10-18,fall prevention,35,35,true,false
+2026-10-18,walk-in shower,17,17,true,false
+2026-10-25,aging in place,15,15,true,false
+2026-10-25,bathroom grab bar,4,4,true,false
+2026-10-25,grab bars,39,39,true,false
+2026-10-25,fall prevention,32,32,true,false
+2026-10-25,walk-in shower,15,15,true,false
+2026-11-01,aging in place,14,14,true,false
+2026-11-01,bathroom grab bar,3,3,true,false
+2026-11-01,grab bars,40,40,true,false
+2026-11-01,fall prevention,30,30,true,false
+2026-11-01,walk-in shower,12,12,true,false
+2026-11-08,aging in place,14,14,true,false
+2026-11-08,bathroom grab bar,4,4,true,false
+2026-11-08,grab bars,38,38,true,false
+2026-11-08,fall prevention,33,33,true,false
+2026-11-08,walk-in shower,14,14,true,false
+2026-11-15,aging in place,14,14,true,false
+2026-11-15,bathroom grab bar,4,4,true,false
+2026-11-15,grab bars,41,41,true,false
+2026-11-15,fall prevention,31,31,true,false
+2026-11-15,walk-in shower,12,12,true,false
+2026-11-22,aging in place,12,12,true,false
+2026-11-22,bathroom grab bar,3,3,true,false
+2026-11-22,grab bars,34,34,true,false
+2026-11-22,fall prevention,31,31,true,false
+2026-11-22,walk-in shower,13,13,true,false

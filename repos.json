@@ -1,0 +1,18 @@
+{
+  "account": "StockImages",
+  "dailyBatchRoot": "StockImages_Assets_Dec26/AdobeStock",
+  "namingPattern": "StockImages_Assets_<Mon><YY>",
+  "maxArtworksPerRepo": 500,
+  "maxSizeMB": 800,
+  "repos": [
+    {
+      "srNo": 1,
+      "name": "StockImages_Assets_Dec26",
+      "localFolder": "StockImages_Assets_Dec26",
+      "currentRemoteUrl": "https://github.com/mrsutharsuresh/StockImages_Assets_Dec26.git",
+      "status": "active",
+      "artworkCount": 510,
+      "dateRange": "2026-12-31..2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+[
+  {
+    "geo": "US",
+    "retrieved_utc": "2026-12-31T00:15:59.822761+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "steve smith sr",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "celtics vs bulls",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "steve smith",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "kaleena smith",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "ncaa football today",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "sling tv",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "wofford basketball",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "wizards vs raptors",
+        "time": "Wed, 30 Dec 2026 15:40:00 -0800"
+      },
+      {
+        "term": "oilers vs bruins",
+        "time": "Wed, 30 Dec 2026 15:40:00 -0800"
+      },
+      {
+        "term": "hyundai kia 80 million settlement",
+        "time": "Wed, 30 Dec 2026 15:40:00 -0800"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "retrieved_utc": "2026-12-31T00:15:59.823477+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "cyber attacks banks",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "செய்தி",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "अवकाश",
+        "time": "Wed, 30 Dec 2026 15:40:00 -0800"
+      },
+      {
+        "term": "mom and son",
+        "time": "Wed, 30 Dec 2026 15:00:00 -0800"
+      },
+      {
+        "term": "దాదా",
+        "time": "Wed, 30 Dec 2026 14:40:00 -0800"
+      },
+      {
+        "term": "dow jones industrial average",
+        "time": "Wed, 30 Dec 2026 14:40:00 -0800"
+      },
+      {
+        "term": "aston villa vs liverpool f.c. standings",
+        "time": "Wed, 30 Dec 2026 14:30:00 -0800"
+      },
+      {
+        "term": "joão pedro",
+        "time": "Wed, 30 Dec 2026 14:30:00 -0800"
+      },
+      {
+        "term": "aston villa vs liverpool f.c.",
+        "time": "Wed, 30 Dec 2026 14:20:00 -0800"
+      },
+      {
+        "term": "florian wirtz",
+        "time": "Wed, 30 Dec 2026 14:20:00 -0800"
+      }
+    ]
+  },
+  {
+    "geo": "GB",
+    "retrieved_utc": "2026-12-31T00:15:59.823845+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "when is new years",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "dunnes stores",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "paul rudd",
+        "time": "Wed, 30 Dec 2026 15:30:00 -0800"
+      },
+      {
+        "term": "darts live",
+        "time": "Wed, 30 Dec 2026 15:30:00 -0800"
+      },
+      {
+        "term": "new year honours list 2027 full list pdf",
+        "time": "Wed, 30 Dec 2026 15:20:00 -0800"
+      },
+      {
+        "term": "maggie oliver",
+        "time": "Wed, 30 Dec 2026 15:00:00 -0800"
+      },
+      {
+        "term": "camryn manheim",
+        "time": "Wed, 30 Dec 2026 14:50:00 -0800"
+      },
+      {
+        "term": "fpl price changes",
+        "time": "Wed, 30 Dec 2026 14:50:00 -0800"
+      },
+      {
+        "term": "lea seydoux",
+        "time": "Wed, 30 Dec 2026 14:40:00 -0800"
+      },
+      {
+        "term": "lando norris",
+        "time": "Wed, 30 Dec 2026 14:30:00 -0800"
+      }
+    ]
+  },
+  {
+    "geo": "DE",
+    "retrieved_utc": "2026-12-31T00:15:59.824093+00:00",
+    "http": 200,
+    "items": [
+      {
+        "term": "timothee chalamet",
+        "time": "Wed, 30 Dec 2026 16:00:00 -0800"
+      },
+      {
+        "term": "yılbaşı",
+        "time": "Wed, 30 Dec 2026 15:50:00 -0800"
+      },
+      {
+        "term": "christian hecker",
+        "time": "Wed, 30 Dec 2026 15:30:00 -0800"
+      },
+      {
+        "term": "new year's eve",
+        "time": "Wed, 30 Dec 2026 15:10:00 -0800"
+      },
+      {
+        "term": "wann darf man böllern",
+        "time": "Wed, 30 Dec 2026 15:00:00 -0800"
+      },
+      {
+        "term": "tagesspiegel",
+        "time": "Wed, 30 Dec 2026 14:40:00 -0800"
+      },
+      {
+        "term": "aston villa vs liverpool f.c. standings",
+        "time": "Wed, 30 Dec 2026 14:40:00 -0800"
+      },
+      {
+        "term": "eine halbe stunde ist viel zeit",
+        "time": "Wed, 30 Dec 2026 14:30:00 -0800"
+      },
+      {
+        "term": "joyce",
+        "time": "Wed, 30 Dec 2026 14:10:00 -0800"
+      },
+      {
+        "term": "астон вилла – ливерпуль",
+        "time": "Wed, 30 Dec 2026 14:10:00 -0800"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "geo": "FR",
+    "terms": [
+      "galette des rois",
+      "fève galette"
+    ],
+    "window": "2022-01-01 2026-12-26",
+    "search_type": "web",
+    "category": 0,
+    "checked_utc": "2026-12-31T00:39:12.756059+00:00",
+    "explore_http": 429
+  },
+  {
+    "geo": "JP",
+    "terms": [
+      "小樽雪あかりの路",
+      "雪あかり"
+    ],
+    "window": "2022-01-01 2026-12-26",
+    "search_type": "web",
+    "category": 0,
+    "checked_utc": "2026-12-31T00:39:12.756736+00:00",
+    "explore_http": 429
+  },
+  {
+    "geo": "CA",
+    "terms": [
+      "world juniors",
+      "hockey tape"
+    ],
+    "window": "2022-01-01 2026-12-26",
+    "search_type": "web",
+    "category": 0,
+    "checked_utc": "2026-12-31T00:39:12.757084+00:00",
+    "explore_http": 429
+  }
+]

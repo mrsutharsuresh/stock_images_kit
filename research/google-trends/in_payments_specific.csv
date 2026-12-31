@@ -1,0 +1,521 @@
+week_start_utc,search_term,google_trends_index,formatted_index,has_data,google_partial_interval
+2024-12-01,QR code payment,44,44,true,false
+2024-12-01,UPI QR code,53,53,true,false
+2024-12-01,merchant QR code,11,11,true,false
+2024-12-01,scan and pay,20,20,true,false
+2024-12-01,payment scanner,10,10,true,false
+2024-12-08,QR code payment,43,43,true,false
+2024-12-08,UPI QR code,55,55,true,false
+2024-12-08,merchant QR code,10,10,true,false
+2024-12-08,scan and pay,18,18,true,false
+2024-12-08,payment scanner,23,23,true,false
+2024-12-15,QR code payment,45,45,true,false
+2024-12-15,UPI QR code,56,56,true,false
+2024-12-15,merchant QR code,16,16,true,false
+2024-12-15,scan and pay,18,18,true,false
+2024-12-15,payment scanner,17,17,true,false
+2024-12-22,QR code payment,48,48,true,false
+2024-12-22,UPI QR code,50,50,true,false
+2024-12-22,merchant QR code,16,16,true,false
+2024-12-22,scan and pay,17,17,true,false
+2024-12-22,payment scanner,14,14,true,false
+2024-12-29,QR code payment,49,49,true,false
+2024-12-29,UPI QR code,50,50,true,false
+2024-12-29,merchant QR code,13,13,true,false
+2024-12-29,scan and pay,29,29,true,false
+2024-12-29,payment scanner,15,15,true,false
+2025-01-05,QR code payment,45,45,true,false
+2025-01-05,UPI QR code,50,50,true,false
+2025-01-05,merchant QR code,11,11,true,false
+2025-01-05,scan and pay,17,17,true,false
+2025-01-05,payment scanner,13,13,true,false
+2025-01-12,QR code payment,50,50,true,false
+2025-01-12,UPI QR code,47,47,true,false
+2025-01-12,merchant QR code,15,15,true,false
+2025-01-12,scan and pay,14,14,true,false
+2025-01-12,payment scanner,16,16,true,false
+2025-01-19,QR code payment,48,48,true,false
+2025-01-19,UPI QR code,49,49,true,false
+2025-01-19,merchant QR code,13,13,true,false
+2025-01-19,scan and pay,17,17,true,false
+2025-01-19,payment scanner,18,18,true,false
+2025-01-26,QR code payment,41,41,true,false
+2025-01-26,UPI QR code,50,50,true,false
+2025-01-26,merchant QR code,14,14,true,false
+2025-01-26,scan and pay,20,20,true,false
+2025-01-26,payment scanner,17,17,true,false
+2025-02-02,QR code payment,42,42,true,false
+2025-02-02,UPI QR code,51,51,true,false
+2025-02-02,merchant QR code,14,14,true,false
+2025-02-02,scan and pay,11,11,true,false
+2025-02-02,payment scanner,21,21,true,false
+2025-02-09,QR code payment,42,42,true,false
+2025-02-09,UPI QR code,53,53,true,false
+2025-02-09,merchant QR code,13,13,true,false
+2025-02-09,scan and pay,22,22,true,false
+2025-02-09,payment scanner,21,21,true,false
+2025-02-16,QR code payment,37,37,true,false
+2025-02-16,UPI QR code,42,42,true,false
+2025-02-16,merchant QR code,11,11,true,false
+2025-02-16,scan and pay,13,13,true,false
+2025-02-16,payment scanner,20,20,true,false
+2025-02-23,QR code payment,43,43,true,false
+2025-02-23,UPI QR code,38,38,true,false
+2025-02-23,merchant QR code,13,13,true,false
+2025-02-23,scan and pay,13,13,true,false
+2025-02-23,payment scanner,15,15,true,false
+2025-03-02,QR code payment,52,52,true,false
+2025-03-02,UPI QR code,40,40,true,false
+2025-03-02,merchant QR code,14,14,true,false
+2025-03-02,scan and pay,18,18,true,false
+2025-03-02,payment scanner,21,21,true,false
+2025-03-09,QR code payment,28,28,true,false
+2025-03-09,UPI QR code,36,36,true,false
+2025-03-09,merchant QR code,15,15,true,false
+2025-03-09,scan and pay,22,22,true,false
+2025-03-09,payment scanner,28,28,true,false
+2025-03-16,QR code payment,46,46,true,false
+2025-03-16,UPI QR code,52,52,true,false
+2025-03-16,merchant QR code,13,13,true,false
+2025-03-16,scan and pay,21,21,true,false
+2025-03-16,payment scanner,18,18,true,false
+2025-03-23,QR code payment,45,45,true,false
+2025-03-23,UPI QR code,45,45,true,false
+2025-03-23,merchant QR code,12,12,true,false
+2025-03-23,scan and pay,20,20,true,false
+2025-03-23,payment scanner,18,18,true,false
+2025-03-30,QR code payment,39,39,true,false
+2025-03-30,UPI QR code,41,41,true,false
+2025-03-30,merchant QR code,11,11,true,false
+2025-03-30,scan and pay,23,23,true,false
+2025-03-30,payment scanner,17,17,true,false
+2025-04-06,QR code payment,40,40,true,false
+2025-04-06,UPI QR code,42,42,true,false
+2025-04-06,merchant QR code,10,10,true,false
+2025-04-06,scan and pay,24,24,true,false
+2025-04-06,payment scanner,18,18,true,false
+2025-04-13,QR code payment,48,48,true,false
+2025-04-13,UPI QR code,38,38,true,false
+2025-04-13,merchant QR code,14,14,true,false
+2025-04-13,scan and pay,24,24,true,false
+2025-04-13,payment scanner,14,14,true,false
+2025-04-20,QR code payment,36,36,true,false
+2025-04-20,UPI QR code,42,42,true,false
+2025-04-20,merchant QR code,15,15,true,false
+2025-04-20,scan and pay,20,20,true,false
+2025-04-20,payment scanner,16,16,true,false
+2025-04-27,QR code payment,46,46,true,false
+2025-04-27,UPI QR code,44,44,true,false
+2025-04-27,merchant QR code,16,16,true,false
+2025-04-27,scan and pay,13,13,true,false
+2025-04-27,payment scanner,17,17,true,false
+2025-05-04,QR code payment,45,45,true,false
+2025-05-04,UPI QR code,38,38,true,false
+2025-05-04,merchant QR code,13,13,true,false
+2025-05-04,scan and pay,20,20,true,false
+2025-05-04,payment scanner,14,14,true,false
+2025-05-11,QR code payment,48,48,true,false
+2025-05-11,UPI QR code,43,43,true,false
+2025-05-11,merchant QR code,13,13,true,false
+2025-05-11,scan and pay,16,16,true,false
+2025-05-11,payment scanner,26,26,true,false
+2025-05-18,QR code payment,42,42,true,false
+2025-05-18,UPI QR code,34,34,true,false
+2025-05-18,merchant QR code,9,9,true,false
+2025-05-18,scan and pay,19,19,true,false
+2025-05-18,payment scanner,18,18,true,false
+2025-05-25,QR code payment,39,39,true,false
+2025-05-25,UPI QR code,40,40,true,false
+2025-05-25,merchant QR code,22,22,true,false
+2025-05-25,scan and pay,25,25,true,false
+2025-05-25,payment scanner,14,14,true,false
+2025-06-01,QR code payment,39,39,true,false
+2025-06-01,UPI QR code,47,47,true,false
+2025-06-01,merchant QR code,15,15,true,false
+2025-06-01,scan and pay,19,19,true,false
+2025-06-01,payment scanner,24,24,true,false
+2025-06-08,QR code payment,43,43,true,false
+2025-06-08,UPI QR code,47,47,true,false
+2025-06-08,merchant QR code,17,17,true,false
+2025-06-08,scan and pay,20,20,true,false
+2025-06-08,payment scanner,22,22,true,false
+2025-06-15,QR code payment,39,39,true,false
+2025-06-15,UPI QR code,38,38,true,false
+2025-06-15,merchant QR code,12,12,true,false
+2025-06-15,scan and pay,11,11,true,false
+2025-06-15,payment scanner,19,19,true,false
+2025-06-22,QR code payment,34,34,true,false
+2025-06-22,UPI QR code,40,40,true,false
+2025-06-22,merchant QR code,15,15,true,false
+2025-06-22,scan and pay,15,15,true,false
+2025-06-22,payment scanner,22,22,true,false
+2025-06-29,QR code payment,44,44,true,false
+2025-06-29,UPI QR code,54,54,true,false
+2025-06-29,merchant QR code,18,18,true,false
+2025-06-29,scan and pay,24,24,true,false
+2025-06-29,payment scanner,18,18,true,false
+2025-07-06,QR code payment,47,47,true,false
+2025-07-06,UPI QR code,47,47,true,false
+2025-07-06,merchant QR code,12,12,true,false
+2025-07-06,scan and pay,18,18,true,false
+2025-07-06,payment scanner,19,19,true,false
+2025-07-13,QR code payment,49,49,true,false
+2025-07-13,UPI QR code,47,47,true,false
+2025-07-13,merchant QR code,11,11,true,false
+2025-07-13,scan and pay,20,20,true,false
+2025-07-13,payment scanner,23,23,true,false
+2025-07-20,QR code payment,53,53,true,false
+2025-07-20,UPI QR code,54,54,true,false
+2025-07-20,merchant QR code,14,14,true,false
+2025-07-20,scan and pay,20,20,true,false
+2025-07-20,payment scanner,28,28,true,false
+2025-07-27,QR code payment,47,47,true,false
+2025-07-27,UPI QR code,43,43,true,false
+2025-07-27,merchant QR code,9,9,true,false
+2025-07-27,scan and pay,15,15,true,false
+2025-07-27,payment scanner,18,18,true,false
+2025-08-03,QR code payment,40,40,true,false
+2025-08-03,UPI QR code,52,52,true,false
+2025-08-03,merchant QR code,16,16,true,false
+2025-08-03,scan and pay,24,24,true,false
+2025-08-03,payment scanner,23,23,true,false
+2025-08-10,QR code payment,48,48,true,false
+2025-08-10,UPI QR code,44,44,true,false
+2025-08-10,merchant QR code,13,13,true,false
+2025-08-10,scan and pay,22,22,true,false
+2025-08-10,payment scanner,24,24,true,false
+2025-08-17,QR code payment,45,45,true,false
+2025-08-17,UPI QR code,48,48,true,false
+2025-08-17,merchant QR code,12,12,true,false
+2025-08-17,scan and pay,22,22,true,false
+2025-08-17,payment scanner,19,19,true,false
+2025-08-24,QR code payment,39,39,true,false
+2025-08-24,UPI QR code,47,47,true,false
+2025-08-24,merchant QR code,15,15,true,false
+2025-08-24,scan and pay,21,21,true,false
+2025-08-24,payment scanner,22,22,true,false
+2025-08-31,QR code payment,45,45,true,false
+2025-08-31,UPI QR code,45,45,true,false
+2025-08-31,merchant QR code,16,16,true,false
+2025-08-31,scan and pay,19,19,true,false
+2025-08-31,payment scanner,21,21,true,false
+2025-09-07,QR code payment,48,48,true,false
+2025-09-07,UPI QR code,58,58,true,false
+2025-09-07,merchant QR code,19,19,true,false
+2025-09-07,scan and pay,15,15,true,false
+2025-09-07,payment scanner,21,21,true,false
+2025-09-14,QR code payment,43,43,true,false
+2025-09-14,UPI QR code,61,61,true,false
+2025-09-14,merchant QR code,22,22,true,false
+2025-09-14,scan and pay,21,21,true,false
+2025-09-14,payment scanner,25,25,true,false
+2025-09-21,QR code payment,38,38,true,false
+2025-09-21,UPI QR code,54,54,true,false
+2025-09-21,merchant QR code,13,13,true,false
+2025-09-21,scan and pay,25,25,true,false
+2025-09-21,payment scanner,18,18,true,false
+2025-09-28,QR code payment,45,45,true,false
+2025-09-28,UPI QR code,49,49,true,false
+2025-09-28,merchant QR code,14,14,true,false
+2025-09-28,scan and pay,21,21,true,false
+2025-09-28,payment scanner,25,25,true,false
+2025-10-05,QR code payment,53,53,true,false
+2025-10-05,UPI QR code,54,54,true,false
+2025-10-05,merchant QR code,14,14,true,false
+2025-10-05,scan and pay,24,24,true,false
+2025-10-05,payment scanner,21,21,true,false
+2025-10-12,QR code payment,42,42,true,false
+2025-10-12,UPI QR code,56,56,true,false
+2025-10-12,merchant QR code,16,16,true,false
+2025-10-12,scan and pay,28,28,true,false
+2025-10-12,payment scanner,19,19,true,false
+2025-10-19,QR code payment,35,35,true,false
+2025-10-19,UPI QR code,47,47,true,false
+2025-10-19,merchant QR code,12,12,true,false
+2025-10-19,scan and pay,19,19,true,false
+2025-10-19,payment scanner,18,18,true,false
+2025-10-26,QR code payment,49,49,true,false
+2025-10-26,UPI QR code,62,62,true,false
+2025-10-26,merchant QR code,19,19,true,false
+2025-10-26,scan and pay,27,27,true,false
+2025-10-26,payment scanner,28,28,true,false
+2025-11-02,QR code payment,56,56,true,false
+2025-11-02,UPI QR code,64,64,true,false
+2025-11-02,merchant QR code,20,20,true,false
+2025-11-02,scan and pay,29,29,true,false
+2025-11-02,payment scanner,24,24,true,false
+2025-11-09,QR code payment,57,57,true,false
+2025-11-09,UPI QR code,70,70,true,false
+2025-11-09,merchant QR code,18,18,true,false
+2025-11-09,scan and pay,26,26,true,false
+2025-11-09,payment scanner,23,23,true,false
+2025-11-16,QR code payment,49,49,true,false
+2025-11-16,UPI QR code,61,61,true,false
+2025-11-16,merchant QR code,16,16,true,false
+2025-11-16,scan and pay,19,19,true,false
+2025-11-16,payment scanner,29,29,true,false
+2025-11-23,QR code payment,58,58,true,false
+2025-11-23,UPI QR code,72,72,true,false
+2025-11-23,merchant QR code,17,17,true,false
+2025-11-23,scan and pay,34,34,true,false
+2025-11-23,payment scanner,33,33,true,false
+2025-11-30,QR code payment,63,63,true,false
+2025-11-30,UPI QR code,67,67,true,false
+2025-11-30,merchant QR code,18,18,true,false
+2025-11-30,scan and pay,31,31,true,false
+2025-11-30,payment scanner,30,30,true,false
+2025-12-07,QR code payment,66,66,true,false
+2025-12-07,UPI QR code,78,78,true,false
+2025-12-07,merchant QR code,15,15,true,false
+2025-12-07,scan and pay,33,33,true,false
+2025-12-07,payment scanner,38,38,true,false
+2025-12-14,QR code payment,62,62,true,false
+2025-12-14,UPI QR code,68,68,true,false
+2025-12-14,merchant QR code,18,18,true,false
+2025-12-14,scan and pay,31,31,true,false
+2025-12-14,payment scanner,29,29,true,false
+2025-12-21,QR code payment,57,57,true,false
+2025-12-21,UPI QR code,62,62,true,false
+2025-12-21,merchant QR code,16,16,true,false
+2025-12-21,scan and pay,23,23,true,false
+2025-12-21,payment scanner,22,22,true,false
+2025-12-28,QR code payment,59,59,true,false
+2025-12-28,UPI QR code,80,80,true,false
+2025-12-28,merchant QR code,18,18,true,false
+2025-12-28,scan and pay,33,33,true,false
+2025-12-28,payment scanner,32,32,true,false
+2026-01-04,QR code payment,69,69,true,false
+2026-01-04,UPI QR code,72,72,true,false
+2026-01-04,merchant QR code,18,18,true,false
+2026-01-04,scan and pay,26,26,true,false
+2026-01-04,payment scanner,29,29,true,false
+2026-01-11,QR code payment,56,56,true,false
+2026-01-11,UPI QR code,71,71,true,false
+2026-01-11,merchant QR code,16,16,true,false
+2026-01-11,scan and pay,28,28,true,false
+2026-01-11,payment scanner,27,27,true,false
+2026-01-18,QR code payment,66,66,true,false
+2026-01-18,UPI QR code,66,66,true,false
+2026-01-18,merchant QR code,19,19,true,false
+2026-01-18,scan and pay,32,32,true,false
+2026-01-18,payment scanner,31,31,true,false
+2026-01-25,QR code payment,65,65,true,false
+2026-01-25,UPI QR code,68,68,true,false
+2026-01-25,merchant QR code,12,12,true,false
+2026-01-25,scan and pay,26,26,true,false
+2026-01-25,payment scanner,29,29,true,false
+2026-02-01,QR code payment,64,64,true,false
+2026-02-01,UPI QR code,94,94,true,false
+2026-02-01,merchant QR code,23,23,true,false
+2026-02-01,scan and pay,28,28,true,false
+2026-02-01,payment scanner,34,34,true,false
+2026-02-08,QR code payment,63,63,true,false
+2026-02-08,UPI QR code,78,78,true,false
+2026-02-08,merchant QR code,25,25,true,false
+2026-02-08,scan and pay,27,27,true,false
+2026-02-08,payment scanner,37,37,true,false
+2026-02-15,QR code payment,55,55,true,false
+2026-02-15,UPI QR code,77,77,true,false
+2026-02-15,merchant QR code,17,17,true,false
+2026-02-15,scan and pay,20,20,true,false
+2026-02-15,payment scanner,27,27,true,false
+2026-02-22,QR code payment,59,59,true,false
+2026-02-22,UPI QR code,81,81,true,false
+2026-02-22,merchant QR code,19,19,true,false
+2026-02-22,scan and pay,16,16,true,false
+2026-02-22,payment scanner,32,32,true,false
+2026-03-01,QR code payment,52,52,true,false
+2026-03-01,UPI QR code,71,71,true,false
+2026-03-01,merchant QR code,12,12,true,false
+2026-03-01,scan and pay,21,21,true,false
+2026-03-01,payment scanner,29,29,true,false
+2026-03-08,QR code payment,55,55,true,false
+2026-03-08,UPI QR code,85,85,true,false
+2026-03-08,merchant QR code,13,13,true,false
+2026-03-08,scan and pay,23,23,true,false
+2026-03-08,payment scanner,34,34,true,false
+2026-03-15,QR code payment,62,62,true,false
+2026-03-15,UPI QR code,87,87,true,false
+2026-03-15,merchant QR code,19,19,true,false
+2026-03-15,scan and pay,16,16,true,false
+2026-03-15,payment scanner,42,42,true,false
+2026-03-22,QR code payment,62,62,true,false
+2026-03-22,UPI QR code,88,88,true,false
+2026-03-22,merchant QR code,12,12,true,false
+2026-03-22,scan and pay,19,19,true,false
+2026-03-22,payment scanner,35,35,true,false
+2026-03-29,QR code payment,61,61,true,false
+2026-03-29,UPI QR code,81,81,true,false
+2026-03-29,merchant QR code,16,16,true,false
+2026-03-29,scan and pay,22,22,true,false
+2026-03-29,payment scanner,36,36,true,false
+2026-04-05,QR code payment,66,66,true,false
+2026-04-05,UPI QR code,76,76,true,false
+2026-04-05,merchant QR code,12,12,true,false
+2026-04-05,scan and pay,27,27,true,false
+2026-04-05,payment scanner,30,30,true,false
+2026-04-12,QR code payment,58,58,true,false
+2026-04-12,UPI QR code,73,73,true,false
+2026-04-12,merchant QR code,12,12,true,false
+2026-04-12,scan and pay,19,19,true,false
+2026-04-12,payment scanner,26,26,true,false
+2026-04-19,QR code payment,52,52,true,false
+2026-04-19,UPI QR code,76,76,true,false
+2026-04-19,merchant QR code,16,16,true,false
+2026-04-19,scan and pay,16,16,true,false
+2026-04-19,payment scanner,32,32,true,false
+2026-04-26,QR code payment,59,59,true,false
+2026-04-26,UPI QR code,80,80,true,false
+2026-04-26,merchant QR code,16,16,true,false
+2026-04-26,scan and pay,24,24,true,false
+2026-04-26,payment scanner,31,31,true,false
+2026-05-03,QR code payment,45,45,true,false
+2026-05-03,UPI QR code,63,63,true,false
+2026-05-03,merchant QR code,14,14,true,false
+2026-05-03,scan and pay,17,17,true,false
+2026-05-03,payment scanner,32,32,true,false
+2026-05-10,QR code payment,57,57,true,false
+2026-05-10,UPI QR code,65,65,true,false
+2026-05-10,merchant QR code,17,17,true,false
+2026-05-10,scan and pay,20,20,true,false
+2026-05-10,payment scanner,32,32,true,false
+2026-05-17,QR code payment,54,54,true,false
+2026-05-17,UPI QR code,66,66,true,false
+2026-05-17,merchant QR code,19,19,true,false
+2026-05-17,scan and pay,15,15,true,false
+2026-05-17,payment scanner,31,31,true,false
+2026-05-24,QR code payment,48,48,true,false
+2026-05-24,UPI QR code,52,52,true,false
+2026-05-24,merchant QR code,14,14,true,false
+2026-05-24,scan and pay,25,25,true,false
+2026-05-24,payment scanner,31,31,true,false
+2026-05-31,QR code payment,59,59,true,false
+2026-05-31,UPI QR code,62,62,true,false
+2026-05-31,merchant QR code,17,17,true,false
+2026-05-31,scan and pay,21,21,true,false
+2026-05-31,payment scanner,35,35,true,false
+2026-06-07,QR code payment,64,64,true,false
+2026-06-07,UPI QR code,66,66,true,false
+2026-06-07,merchant QR code,20,20,true,false
+2026-06-07,scan and pay,23,23,true,false
+2026-06-07,payment scanner,41,41,true,false
+2026-06-14,QR code payment,55,55,true,false
+2026-06-14,UPI QR code,66,66,true,false
+2026-06-14,merchant QR code,12,12,true,false
+2026-06-14,scan and pay,25,25,true,false
+2026-06-14,payment scanner,36,36,true,false
+2026-06-21,QR code payment,53,53,true,false
+2026-06-21,UPI QR code,72,72,true,false
+2026-06-21,merchant QR code,16,16,true,false
+2026-06-21,scan and pay,27,27,true,false
+2026-06-21,payment scanner,27,27,true,false
+2026-06-28,QR code payment,67,67,true,false
+2026-06-28,UPI QR code,73,73,true,false
+2026-06-28,merchant QR code,18,18,true,false
+2026-06-28,scan and pay,27,27,true,false
+2026-06-28,payment scanner,44,44,true,false
+2026-07-05,QR code payment,74,74,true,false
+2026-07-05,UPI QR code,71,71,true,false
+2026-07-05,merchant QR code,17,17,true,false
+2026-07-05,scan and pay,24,24,true,false
+2026-07-05,payment scanner,34,34,true,false
+2026-07-12,QR code payment,63,63,true,false
+2026-07-12,UPI QR code,70,70,true,false
+2026-07-12,merchant QR code,19,19,true,false
+2026-07-12,scan and pay,22,22,true,false
+2026-07-12,payment scanner,42,42,true,false
+2026-07-19,QR code payment,54,54,true,false
+2026-07-19,UPI QR code,66,66,true,false
+2026-07-19,merchant QR code,14,14,true,false
+2026-07-19,scan and pay,23,23,true,false
+2026-07-19,payment scanner,39,39,true,false
+2026-07-26,QR code payment,63,63,true,false
+2026-07-26,UPI QR code,67,67,true,false
+2026-07-26,merchant QR code,14,14,true,false
+2026-07-26,scan and pay,19,19,true,false
+2026-07-26,payment scanner,39,39,true,false
+2026-08-02,QR code payment,64,64,true,false
+2026-08-02,UPI QR code,68,68,true,false
+2026-08-02,merchant QR code,17,17,true,false
+2026-08-02,scan and pay,21,21,true,false
+2026-08-02,payment scanner,39,39,true,false
+2026-08-09,QR code payment,60,60,true,false
+2026-08-09,UPI QR code,75,75,true,false
+2026-08-09,merchant QR code,14,14,true,false
+2026-08-09,scan and pay,16,16,true,false
+2026-08-09,payment scanner,33,33,true,false
+2026-08-16,QR code payment,62,62,true,false
+2026-08-16,UPI QR code,75,75,true,false
+2026-08-16,merchant QR code,12,12,true,false
+2026-08-16,scan and pay,20,20,true,false
+2026-08-16,payment scanner,39,39,true,false
+2026-08-23,QR code payment,65,65,true,false
+2026-08-23,UPI QR code,64,64,true,false
+2026-08-23,merchant QR code,14,14,true,false
+2026-08-23,scan and pay,23,23,true,false
+2026-08-23,payment scanner,40,40,true,false
+2026-08-30,QR code payment,82,82,true,false
+2026-08-30,UPI QR code,76,76,true,false
+2026-08-30,merchant QR code,16,16,true,false
+2026-08-30,scan and pay,23,23,true,false
+2026-08-30,payment scanner,45,45,true,false
+2026-09-06,QR code payment,67,67,true,false
+2026-09-06,UPI QR code,71,71,true,false
+2026-09-06,merchant QR code,15,15,true,false
+2026-09-06,scan and pay,23,23,true,false
+2026-09-06,payment scanner,40,40,true,false
+2026-09-13,QR code payment,77,77,true,false
+2026-09-13,UPI QR code,100,100,true,false
+2026-09-13,merchant QR code,30,30,true,false
+2026-09-13,scan and pay,25,25,true,false
+2026-09-13,payment scanner,35,35,true,false
+2026-09-20,QR code payment,55,55,true,false
+2026-09-20,UPI QR code,76,76,true,false
+2026-09-20,merchant QR code,21,21,true,false
+2026-09-20,scan and pay,27,27,true,false
+2026-09-20,payment scanner,37,37,true,false
+2026-09-27,QR code payment,71,71,true,false
+2026-09-27,UPI QR code,72,72,true,false
+2026-09-27,merchant QR code,20,20,true,false
+2026-09-27,scan and pay,21,21,true,false
+2026-09-27,payment scanner,39,39,true,false
+2026-10-04,QR code payment,62,62,true,false
+2026-10-04,UPI QR code,75,75,true,false
+2026-10-04,merchant QR code,19,19,true,false
+2026-10-04,scan and pay,24,24,true,false
+2026-10-04,payment scanner,39,39,true,false
+2026-10-11,QR code payment,72,72,true,false
+2026-10-11,UPI QR code,85,85,true,false
+2026-10-11,merchant QR code,19,19,true,false
+2026-10-11,scan and pay,23,23,true,false
+2026-10-11,payment scanner,40,40,true,false
+2026-10-18,QR code payment,62,62,true,false
+2026-10-18,UPI QR code,62,62,true,false
+2026-10-18,merchant QR code,13,13,true,false
+2026-10-18,scan and pay,25,25,true,false
+2026-10-18,payment scanner,43,43,true,false
+2026-10-25,QR code payment,63,63,true,false
+2026-10-25,UPI QR code,73,73,true,false
+2026-10-25,merchant QR code,18,18,true,false
+2026-10-25,scan and pay,19,19,true,false
+2026-10-25,payment scanner,38,38,true,false
+2026-11-01,QR code payment,64,64,true,false
+2026-11-01,UPI QR code,87,87,true,false
+2026-11-01,merchant QR code,21,21,true,false
+2026-11-01,scan and pay,30,30,true,false
+2026-11-01,payment scanner,44,44,true,false
+2026-11-08,QR code payment,67,67,true,false
+2026-11-08,UPI QR code,71,71,true,false
+2026-11-08,merchant QR code,18,18,true,false
+2026-11-08,scan and pay,13,13,true,false
+2026-11-08,payment scanner,37,37,true,false
+2026-11-15,QR code payment,58,58,true,false
+2026-11-15,UPI QR code,76,76,true,false
+2026-11-15,merchant QR code,18,18,true,false
+2026-11-15,scan and pay,21,21,true,false
+2026-11-15,payment scanner,32,32,true,false
+2026-11-22,QR code payment,59,59,true,false
+2026-11-22,UPI QR code,77,77,true,false
+2026-11-22,merchant QR code,14,14,true,false
+2026-11-22,scan and pay,19,19,true,false
+2026-11-22,payment scanner,37,37,true,false
